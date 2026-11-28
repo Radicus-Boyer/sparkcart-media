@@ -1,0 +1,500 @@
+{
+ "preset": "long",
+ "num": 1005,
+ "slug": "1005-gta-6-complete-story-long",
+ "file": "1005 GTA 6 - The Complete Story.mp4",
+ "title": "GTA 6: The Complete Story, From the Hack to a 99 on Metacritic",
+ "voice": "am_michael",
+ "speed": 1.02,
+ "accent": "#ff4081",
+ "mood": "happy",
+ "music_vol": 0.06,
+ "clip_vol": 0.1,
+ "pron": {
+  "GTA": "G T A",
+  "Rockstar": "Rock star",
+  "Metacritic": "Meta critic",
+  "Metascore": "Meta score",
+  "Take-Two": "Take Two",
+  "Cyberleek": "Cyber leek",
+  "Guinness": "Ginness"
+ },
+ "lines": [
+  {
+   "t": "",
+   "beat": 4.0,
+   "sc": {
+    "clip": "lf5-m1.mp4",
+    "start": 0,
+    "credit": "theRadBrad"
+   }
+  },
+  {
+   "t": "On November nineteenth, 2026, a video game came out that people had waited thirteen years for.",
+   "sc": {
+    "clip": "lf5-m1.mp4",
+    "start": 30,
+    "credit": "theRadBrad",
+    "big": "13 YEARS"
+   }
+  },
+  {
+   "t": "One estimate says it made one point eight four billion dollars by the end of launch day.",
+   "sc": {
+    "clip": "lf5-m1.mp4",
+    "start": 70,
+    "credit": "theRadBrad",
+    "big": "$1.84 BILLION",
+    "sub": "SENSOR TOWER ESTIMATE"
+   }
+  },
+  {
+   "t": "It scored a ninety nine on Metacritic, tied for the highest score ever.",
+   "sc": {
+    "clip": "lf5-m2.mp4",
+    "start": 40,
+    "credit": "theRadBrad",
+    "big": "99"
+   }
+  },
+  {
+   "t": "But before any of that, there was a hack, a leak, and two delays. This is the complete story of Grand Theft Auto six.",
+   "sc": {
+    "clip": "lf5-fr.mp4",
+    "start": 60,
+    "credit": "DubStepZz",
+    "big": "THE COMPLETE\nSTORY"
+   },
+   "say": "But before any of that, there was a hack, a leak, and two delays. This is the complete story of Grand Theft Auto six."
+  },
+  {
+   "t": "",
+   "beat": 4.0,
+   "sc": {
+    "clip": "lf5-fr.mp4",
+    "start": 90,
+    "credit": "DubStepZz"
+   }
+  },
+  {
+   "t": "Grand Theft Auto five came out on September seventeenth, 2013.",
+   "sc": {
+    "clip": "lf5-v5.mp4",
+    "start": 20,
+    "credit": "GTA Series V",
+    "chapter": "THE LONG WAIT",
+    "chn": 1
+   }
+  },
+  {
+   "t": "It went on to sell more than two hundred thirty million copies, and Rockstar kept it alive for years with GTA Online.",
+   "sc": {
+    "clip": "lf5-v5.mp4",
+    "start": 60,
+    "credit": "GTA Series V",
+    "big": "230 MILLION+",
+    "sub": "GTA V COPIES SOLD"
+   }
+  },
+  {
+   "t": "That left fans waiting. Thirteen years and two months passed between GTA five and GTA six.",
+   "sc": {
+    "clip": "lf5-v5.mp4",
+    "start": 110,
+    "credit": "GTA Series V",
+    "big": "13 YEARS\n2 MONTHS"
+   }
+  },
+  {
+   "t": "On February fourth, 2022, Rockstar finally confirmed that the next game was well underway.",
+   "sc": {
+    "clip": "lf5-v5.mp4",
+    "start": 160,
+    "credit": "GTA Series V",
+    "big": "FEB 4, 2022",
+    "sub": "IT'S REAL"
+   }
+  },
+  {
+   "t": "Fans had waited so long that every tiny hint became a headline.",
+   "sc": {
+    "clip": "lf5-v5.mp4",
+    "start": 200,
+    "credit": "GTA Series V"
+   }
+  },
+  {
+   "t": "Seven months later, something went wrong.",
+   "sc": {
+    "clip": "lf5-fr.mp4",
+    "start": 100,
+    "credit": "DubStepZz",
+    "chapter": "THE HACK",
+    "chn": 2,
+    "dark": 0.3
+   }
+  },
+  {
+   "t": "On September eighteenth, 2022, a hacker posted download links to roughly ninety clips from the game in development.",
+   "sc": {
+    "clip": "lf5-fr.mp4",
+    "start": 120,
+    "credit": "DubStepZz",
+    "big": "~90 CLIPS",
+    "sub": "SEPT 18, 2022"
+   }
+  },
+  {
+   "t": "That was about fifty minutes of unfinished footage, and it was called the biggest leak in video game history.",
+   "sc": {
+    "clip": "lf5-fr.mp4",
+    "start": 150,
+    "credit": "DubStepZz",
+    "big": "50 MINUTES"
+   }
+  },
+  {
+   "t": "Rockstar confirmed the leak, but said development would carry on as planned.",
+   "sc": {
+    "clip": "lf5-fr.mp4",
+    "start": 190,
+    "credit": "DubStepZz"
+   }
+  },
+  {
+   "t": "",
+   "beat": 4.0,
+   "sc": {
+    "clip": "lf5-fr.mp4",
+    "start": 220,
+    "credit": "DubStepZz"
+   }
+  },
+  {
+   "t": "Then, on November eighth, 2023, Rockstar announced that the first trailer was coming in early December.",
+   "sc": {
+    "clip": "lf5-m1.mp4",
+    "start": 100,
+    "credit": "theRadBrad",
+    "chapter": "TRAILER ONE",
+    "chn": 3
+   }
+  },
+  {
+   "t": "It was meant to premiere on December fifth. But the night before, it leaked online.",
+   "sc": {
+    "clip": "lf5-m1.mp4",
+    "start": 130,
+    "credit": "theRadBrad",
+    "big": "IT LEAKED"
+   }
+  },
+  {
+   "t": "Rockstar's answer was simple. They released the real trailer early, on December fourth.",
+   "sc": {
+    "clip": "lf5-m1.mp4",
+    "start": 160,
+    "credit": "theRadBrad",
+    "big": "DEC 4, 2023"
+   }
+  },
+  {
+   "t": "It was watched about ninety million times in twenty four hours, a Guinness World Record.",
+   "sc": {
+    "clip": "lf5-m1.mp4",
+    "start": 190,
+    "credit": "theRadBrad",
+    "big": "90 MILLION",
+    "sub": "VIEWS IN 24 HOURS"
+   }
+  },
+  {
+   "t": "The name, the setting and a release window of 2025 were all confirmed, for PlayStation five and Xbox Series X and S.",
+   "sc": {
+    "clip": "lf5-fr2.mp4",
+    "start": 30,
+    "credit": "DubStepZz",
+    "big": "2025",
+    "sub": "PS5 AND XBOX SERIES"
+   }
+  },
+  {
+   "t": "But 2025 did not happen.",
+   "sc": {
+    "clip": "lf5-m2.mp4",
+    "start": 90,
+    "credit": "theRadBrad",
+    "chapter": "THE DELAYS",
+    "chn": 4
+   }
+  },
+  {
+   "t": "On May second, 2025, Rockstar delayed the game to May twenty sixth, 2026.",
+   "sc": {
+    "clip": "lf5-m2.mp4",
+    "start": 120,
+    "credit": "theRadBrad",
+    "big": "DELAY 1",
+    "sub": "MAY 26, 2026"
+   }
+  },
+  {
+   "t": "Four days later, on May sixth, the second trailer arrived.",
+   "sc": {
+    "clip": "lf5-m2.mp4",
+    "start": 150,
+    "credit": "theRadBrad",
+    "big": "TRAILER 2"
+   }
+  },
+  {
+   "t": "Then, on November sixth, 2025, a second delay pushed the date to November nineteenth, 2026.",
+   "sc": {
+    "clip": "lf5-m2.mp4",
+    "start": 180,
+    "credit": "theRadBrad",
+    "big": "DELAY 2",
+    "sub": "NOV 19, 2026"
+   }
+  },
+  {
+   "t": "In August 2026, a leaker started posting gameplay clips. But Rockstar kept the date.",
+   "sc": {
+    "clip": "lf5-fr2.mp4",
+    "start": 90,
+    "credit": "DubStepZz",
+    "big": "THE DATE\nSTAYED"
+   }
+  },
+  {
+   "t": "",
+   "beat": 4.0,
+   "sc": {
+    "clip": "lf5-fr2.mp4",
+    "start": 120,
+    "credit": "DubStepZz"
+   }
+  },
+  {
+   "t": "The launch trailer came out on October fifteenth, 2026.",
+   "sc": {
+    "clip": "lf5-det.mp4",
+    "start": 20,
+    "credit": "GameBest",
+    "chapter": "THE FINAL STRETCH",
+    "chn": 5
+   }
+  },
+  {
+   "t": "Digital preloads opened on November tenth, and boxed copies were out from November twelfth.",
+   "sc": {
+    "clip": "lf5-det.mp4",
+    "start": 60,
+    "credit": "GameBest",
+    "big": "NOV 10",
+    "sub": "PRELOAD OPENS"
+   }
+  },
+  {
+   "t": "The game costs eighty dollars, or one hundred for the ultimate edition.",
+   "sc": {
+    "clip": "lf5-det.mp4",
+    "start": 110,
+    "credit": "GameBest",
+    "big": "$80",
+    "sub": "$100 ULTIMATE"
+   }
+  },
+  {
+   "t": "Take-Two's CEO called the pre-order numbers unprecedented and astonishing.",
+   "sc": {
+    "clip": "lf5-det.mp4",
+    "start": 160,
+    "credit": "GameBest",
+    "big": "PRE-ORDERS",
+    "sub": "UNPRECEDENTED"
+   }
+  },
+  {
+   "t": "Reviews went live on November eighteenth, the day before launch.",
+   "sc": {
+    "clip": "lf5-rev.mp4",
+    "start": 10,
+    "credit": "YongYea",
+    "chapter": "THE SCORE",
+    "chn": 6
+   }
+  },
+  {
+   "t": "GTA six scored a ninety nine on Metacritic, and every one of the critic reviews counted was positive.",
+   "sc": {
+    "clip": "lf5-rev.mp4",
+    "start": 50,
+    "credit": "YongYea",
+    "big": "99",
+    "sub": "METACRITIC"
+   }
+  },
+  {
+   "t": "Out of the first one hundred forty seven reviews, one hundred eighteen were perfect scores.",
+   "sc": {
+    "clip": "lf5-rev.mp4",
+    "start": 100,
+    "credit": "YongYea",
+    "big": "118 PERFECT\nSCORES"
+   }
+  },
+  {
+   "t": "That ties Ocarina of Time for the highest Metascore ever, and it beats GTA four's ninety eight.",
+   "sc": {
+    "clip": "lf5-rev.mp4",
+    "start": 150,
+    "credit": "YongYea",
+    "big": "TIES\nOCARINA OF TIME"
+   }
+  },
+  {
+   "t": "Critics did have small complaints, like a Vice City so packed with cars and people that it can slow missions down.",
+   "sc": {
+    "clip": "lf5-rev.mp4",
+    "start": 190,
+    "credit": "YongYea"
+   }
+  },
+  {
+   "t": "And Rockstar confirmed it runs at thirty frames per second on every console.",
+   "sc": {
+    "clip": "lf5-det.mp4",
+    "start": 200,
+    "credit": "GameBest",
+    "big": "30 FPS",
+    "sub": "EVERY CONSOLE"
+   }
+  },
+  {
+   "t": "Then came launch night. Fans lined up at midnight, and some companies gave staff a paid day off just to play.",
+   "sc": {
+    "clip": "lf5-fox.mp4",
+    "start": 10,
+    "credit": "FOX 5 New York",
+    "chapter": "LAUNCH NIGHT",
+    "chn": 7
+   }
+  },
+  {
+   "t": "Players in New Zealand and Australia got a head start, thanks to time zones.",
+   "sc": {
+    "clip": "lf5-fox.mp4",
+    "start": 60,
+    "credit": "FOX 5 New York",
+    "big": "HEAD START"
+   }
+  },
+  {
+   "t": "But it wasn't smooth. Within minutes of midnight Eastern, some players reported they couldn't sign in or start the game.",
+   "sc": {
+    "clip": "lf5-fox.mp4",
+    "start": 110,
+    "credit": "FOX 5 New York",
+    "big": "SIGN-IN\nPROBLEMS"
+   }
+  },
+  {
+   "t": "By Thursday, Sensor Tower estimated about nineteen million copies sold, and one point eight four billion dollars in revenue.",
+   "sc": {
+    "clip": "lf5-mid.mp4",
+    "start": 10,
+    "credit": "SBTV Games",
+    "big": "19 MILLION",
+    "sub": "ESTIMATED COPIES"
+   }
+  },
+  {
+   "t": "About seventy five percent of those sales were on PlayStation.",
+   "sc": {
+    "clip": "lf5-mid.mp4",
+    "start": 50,
+    "credit": "SBTV Games",
+    "big": "75%\nPLAYSTATION"
+   }
+  },
+  {
+   "t": "For comparison, GTA five made eight hundred fifteen million dollars in its first twenty four hours, a Guinness record, and hit one billion dollars in three days.",
+   "sc": {
+    "clip": "lf5-mid.mp4",
+    "start": 80,
+    "credit": "SBTV Games",
+    "big": "GTA V\n$815 MILLION",
+    "sub": "FIRST 24 HOURS"
+   }
+  },
+  {
+   "t": "Remember, these are Sensor Tower estimates. They are not official numbers from Take-Two.",
+   "sc": {
+    "clip": "lf5-fox.mp4",
+    "start": 150,
+    "credit": "FOX 5 New York",
+    "big": "ESTIMATES",
+    "sub": "NOT OFFICIAL"
+   }
+  },
+  {
+   "t": "And right now? GTA six fills six of the top fifteen trending gaming videos on YouTube in the US.",
+   "sc": {
+    "clip": "lf5-fr2.mp4",
+    "start": 150,
+    "credit": "DubStepZz",
+    "chapter": "RIGHT NOW",
+    "chn": 8
+   }
+  },
+  {
+   "t": "Wells Fargo has raised its forecast to sixty five million copies this financial year.",
+   "sc": {
+    "clip": "lf5-fr2.mp4",
+    "start": 190,
+    "credit": "DubStepZz",
+    "big": "65 MILLION",
+    "sub": "WELLS FARGO FORECAST"
+   }
+  },
+  {
+   "t": "Thirteen years, a hack, a leak, and two delays. And it still came out on a date Rockstar had already set.",
+   "sc": {
+    "clip": "lf5-m1.mp4",
+    "start": 215,
+    "credit": "theRadBrad",
+    "big": "WORTH\nTHE WAIT?"
+   }
+  },
+  {
+   "t": "",
+   "beat": 4.0,
+   "sc": {
+    "clip": "lf5-m2.mp4",
+    "start": 215,
+    "credit": "theRadBrad"
+   }
+  },
+  {
+   "t": "Was GTA six worth the wait? Tell me in the comments.",
+   "sc": {
+    "clip": "lf5-m2.mp4",
+    "start": 225,
+    "credit": "theRadBrad",
+    "big": "WORTH\nTHE WAIT?",
+    "bs": 110
+   }
+  },
+  {
+   "t": "And if you liked this story, subscribe. Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "clip": "lf5-m1.mp4",
+    "start": 225,
+    "credit": "theRadBrad",
+    "big": "SUBSCRIBE",
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ]
+}

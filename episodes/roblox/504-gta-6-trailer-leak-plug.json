@@ -1,0 +1,148 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 504,
+ "slug": "504-gta-6-trailer-leak-plug",
+ "file": "504 GTA 6 Trailer Leaked a Day Early and Broke a World Record.mp4",
+ "target": 0,
+ "accent": "#ff4081",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ff4081",
+  "cy": 1470
+ },
+ "pron": {
+  "GTA": "G T A",
+  "Rockstar": "Rock star",
+  "Metacritic": "Meta critic",
+  "Guinness": "Ginness"
+ },
+ "lines": [
+  {
+   "t": "The first GTA 6 trailer leaked online the night before it was meant to premiere.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: theRadBrad; DubStepZz; GameBest (YouTube)",
+     "clip": "tr106-gp-a.mp4",
+     "start": 0
+    },
+    "big": "IT\nLEAKED",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "GTA 6 TRAILER 1"
+   }
+  },
+  {
+   "t": "So Rockstar released the real one early, on December fourth, 2023.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: theRadBrad; DubStepZz; GameBest (YouTube)",
+     "clip": "tr106-gp-c.mp4",
+     "start": 0
+    },
+    "big": "DEC 4\n2023",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "RELEASED EARLY"
+   }
+  },
+  {
+   "t": "It was watched about ninety million times in twenty four hours, a Guinness World Record.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: theRadBrad; DubStepZz; GameBest (YouTube)",
+     "clip": "tr106-gp-b.mp4",
+     "start": 0
+    },
+    "big": "90 MILLION\nIN 24 HOURS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "GUINNESS RECORD"
+   }
+  },
+  {
+   "t": "After that came a hack, two delays, and a ninety nine on Metacritic.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: theRadBrad; DubStepZz; GameBest (YouTube)",
+     "clip": "tr106-gp-a.mp4",
+     "start": 7.0
+    },
+    "big": "DELAYS\nAND A 99",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "The full GTA 6 story is on our channel now, so go watch it.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: theRadBrad; DubStepZz; GameBest (YouTube)",
+     "clip": "tr106-gp-c.mp4",
+     "start": 3.0
+    },
+    "big": "FULL STORY\nON OUR CHANNEL",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "What was your favorite GTA 6 moment?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: theRadBrad; DubStepZz; GameBest (YouTube)",
+     "clip": "tr106-gp-b.mp4",
+     "start": 7.0
+    },
+    "big": "FAVORITE\nMOMENT?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: theRadBrad; DubStepZz; GameBest (YouTube)",
+     "clip": "tr106-gp-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GTA 6"
+}

@@ -1,0 +1,34 @@
+{
+ "batch": 106,
+ "note": "batch 106: plug Short for long-form #5 (GTA 6 complete story)",
+ "posting": "Z:/claudeprojects/roblox vids/batch-106/posting.txt",
+ "episodes": [
+  "episodes/roblox/504-gta-6-trailer-leak-plug.json"
+ ],
+ "clips": [
+  {
+   "name": "tr106-gp-a",
+   "url": "https://www.youtube.com/watch?v=mATQ5maJ234",
+   "backup": [],
+   "section": "*20:00-20:20",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr106-gp-b",
+   "url": "https://www.youtube.com/watch?v=foYHrm5PYME",
+   "backup": [],
+   "section": "*3:00-3:20",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr106-gp-c",
+   "url": "https://www.youtube.com/watch?v=ABKpn2q8tJg",
+   "backup": [],
+   "section": "*2:00-2:20",
+   "cut": 0,
+   "len": 13
+  }
+ ]
+}

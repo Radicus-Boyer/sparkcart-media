@@ -1,0 +1,91 @@
+{
+ "batch": 105,
+ "note": "LONG-FORM #5: GTA 6 complete story (16:9)",
+ "posting": "Z:/claudeprojects/roblox vids/batch-105/posting.txt",
+ "episodes": [
+  "episodes/long/1005-gta-6-complete-story-long.json"
+ ],
+ "clips": [
+  {
+   "name": "lf5-m1",
+   "url": "https://www.youtube.com/watch?v=mATQ5maJ234",
+   "backup": [],
+   "section": "*5:00-9:00",
+   "cut": 0,
+   "len": 240,
+   "w": 1920
+  },
+  {
+   "name": "lf5-m2",
+   "url": "https://www.youtube.com/watch?v=vZ4S0SHtXJ0",
+   "backup": [],
+   "section": "*10:00-14:00",
+   "cut": 0,
+   "len": 240,
+   "w": 1920
+  },
+  {
+   "name": "lf5-fr",
+   "url": "https://www.youtube.com/watch?v=foYHrm5PYME",
+   "backup": [],
+   "section": "*0:00-5:00",
+   "cut": 0,
+   "len": 300,
+   "w": 1920
+  },
+  {
+   "name": "lf5-fr2",
+   "url": "https://www.youtube.com/watch?v=XSkyhMLrLOE",
+   "backup": [],
+   "section": "*10:00-14:00",
+   "cut": 0,
+   "len": 240,
+   "w": 1920
+  },
+  {
+   "name": "lf5-v5",
+   "url": "https://www.youtube.com/watch?v=hEKdENf5kGk",
+   "backup": [],
+   "section": "*0:00-4:00",
+   "cut": 0,
+   "len": 240,
+   "w": 1920
+  },
+  {
+   "name": "lf5-det",
+   "url": "https://www.youtube.com/watch?v=ABKpn2q8tJg",
+   "backup": [],
+   "section": "*0:30-4:30",
+   "cut": 0,
+   "len": 240,
+   "w": 1920
+  },
+  {
+   "name": "lf5-rev",
+   "url": "https://www.youtube.com/watch?v=E-TXsQ8SLJg",
+   "backup": [],
+   "section": "*0:00-4:00",
+   "cut": 0,
+   "len": 240,
+   "w": 1920
+  },
+  {
+   "name": "lf5-fox",
+   "url": "https://www.youtube.com/watch?v=kBxrHVT2A5E",
+   "backup": [],
+   "section": "*0:00-3:00",
+   "cut": 0,
+   "len": 180,
+   "w": 1920
+  },
+  {
+   "name": "lf5-mid",
+   "url": "https://www.youtube.com/watch?v=KUKNCpSiSMI",
+   "backup": [],
+   "section": "*0:00-2:00",
+   "cut": 0,
+   "len": 120,
+   "w": 1920
+  }
+ ]
+}
