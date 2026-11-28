@@ -1,0 +1,146 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 498,
+ "slug": "498-clash-royale-4-9-billion",
+ "file": "498 Clash Royale Has Made Almost 5 Billion Dollars.mp4",
+ "target": 0,
+ "accent": "#00b0ff",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#00b0ff",
+  "cy": 1470
+ },
+ "pron": {
+  "Supercell": "Super sell",
+  "Clash": "Clash"
+ },
+ "lines": [
+  {
+   "t": "Clash Royale has made almost five billion dollars from players.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Ryley; Ian77; Rolex (YouTube)",
+     "clip": "tr53-cr-a.mp4",
+     "start": 0
+    },
+    "big": "$4.9 BILLION\nEARNED",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "CLASH ROYALE"
+   }
+  },
+  {
+   "t": "It launched worldwide on March second, 2016.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Ryley; Ian77; Rolex (YouTube)",
+     "clip": "tr53-cr-c.mp4",
+     "start": 0
+    },
+    "big": "MARCH 2\n2016",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "WORLDWIDE LAUNCH"
+   }
+  },
+  {
+   "t": "It passed one billion dollars in under a year.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Ryley; Ian77; Rolex (YouTube)",
+     "clip": "tr53-cr-b.mp4",
+     "start": 0
+    },
+    "big": "$1 BILLION\nIN 1 YEAR",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Only Clash of Clans has earned Supercell more.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Ryley; Ian77; Rolex (YouTube)",
+     "clip": "tr53-cr-a.mp4",
+     "start": 7.0
+    },
+    "big": "#2 AT\nSUPERCELL",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "In March 2026, it celebrated ten years.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Ryley; Ian77; Rolex (YouTube)",
+     "clip": "tr53-cr-c.mp4",
+     "start": 3.0
+    },
+    "big": "10 YEARS\nOLD",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MARCH 2026"
+   }
+  },
+  {
+   "t": "Do you still play Clash Royale?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Ryley; Ian77; Rolex (YouTube)",
+     "clip": "tr53-cr-b.mp4",
+     "start": 7.0
+    },
+    "big": "STILL\nPLAY IT?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Ryley; Ian77; Rolex (YouTube)",
+     "clip": "tr53-cr-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "CLASH ROYALE"
+}

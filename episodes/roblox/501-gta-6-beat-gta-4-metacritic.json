@@ -1,0 +1,146 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 501,
+ "slug": "501-gta-6-beat-gta-4-metacritic",
+ "file": "501 GTA 6 Beat Every Rockstar Game on Metacritic.mp4",
+ "target": 0,
+ "accent": "#ff4081",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ff4081",
+  "cy": 1470
+ },
+ "pron": {
+  "GTA": "G T A",
+  "Metacritic": "Meta critic",
+  "Rockstar": "Rock star"
+ },
+ "lines": [
+  {
+   "t": "GTA 6 launched with a ninety nine on Metacritic.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: theRadBrad; jacksepticeye (YouTube)",
+     "clip": "tr53-gt-a.mp4",
+     "start": 0
+    },
+    "big": "99 ON\nMETACRITIC",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "GTA 6"
+   }
+  },
+  {
+   "t": "Reviews went live on November eighteenth.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: theRadBrad; jacksepticeye (YouTube)",
+     "clip": "tr53-gt-c.mp4",
+     "start": 0
+    },
+    "big": "NOVEMBER 18",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "REVIEW DAY"
+   }
+  },
+  {
+   "t": "A hundred and eighteen critics gave it a perfect score.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: theRadBrad; jacksepticeye (YouTube)",
+     "clip": "tr53-gt-b.mp4",
+     "start": 0
+    },
+    "big": "118 PERFECT\nSCORES",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "That beat GTA 4, the old Rockstar best, at ninety eight.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: theRadBrad; jacksepticeye (YouTube)",
+     "clip": "tr53-gt-a.mp4",
+     "start": 7.0
+    },
+    "big": "BEAT\nGTA 4",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Rockstar says it runs at thirty frames per second on every console.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: theRadBrad; jacksepticeye (YouTube)",
+     "clip": "tr53-gt-c.mp4",
+     "start": 3.0
+    },
+    "big": "30 FPS\nEVERY CONSOLE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Does GTA 6 deserve a 99?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: theRadBrad; jacksepticeye (YouTube)",
+     "clip": "tr53-gt-b.mp4",
+     "start": 7.0
+    },
+    "big": "DESERVES\nA 99?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: theRadBrad; jacksepticeye (YouTube)",
+     "clip": "tr53-gt-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GTA 6"
+}

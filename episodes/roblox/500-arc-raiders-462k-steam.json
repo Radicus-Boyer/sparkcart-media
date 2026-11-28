@@ -1,0 +1,146 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 500,
+ "slug": "500-arc-raiders-462k-steam",
+ "file": "500 ARC Raiders Beat the Helldivers 2 Steam Record.mp4",
+ "target": 0,
+ "accent": "#ff6d00",
+ "voice": "am_fenrir",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ff6d00",
+  "cy": 1470
+ },
+ "pron": {
+  "ARC": "Arc",
+  "Helldivers": "Hell divers",
+  "Nexon": "Nex-on"
+ },
+ "lines": [
+  {
+   "t": "ARC Raiders launched on October thirtieth, 2025.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Tomographic; More Tfue (YouTube)",
+     "clip": "tr53-ar-a.mp4",
+     "start": 0
+    },
+    "big": "OCT 30\n2025",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "ARC RAIDERS"
+   }
+  },
+  {
+   "t": "It sold over four million copies in ten days.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Tomographic; More Tfue (YouTube)",
+     "clip": "tr53-ar-c.mp4",
+     "start": 0
+    },
+    "big": "4 MILLION\nIN 10 DAYS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "NEXON BIGGEST LAUNCH"
+   }
+  },
+  {
+   "t": "In November, it hit four hundred sixty two thousand players on Steam.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Tomographic; More Tfue (YouTube)",
+     "clip": "tr53-ar-b.mp4",
+     "start": 0
+    },
+    "big": "462,000\nON STEAM",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "That beat the record set by Helldivers 2.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Tomographic; More Tfue (YouTube)",
+     "clip": "tr53-ar-a.mp4",
+     "start": 7.0
+    },
+    "big": "BEAT\nHELLDIVERS 2",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Across all platforms, it passed seven hundred thousand at once.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Tomographic; More Tfue (YouTube)",
+     "clip": "tr53-ar-c.mp4",
+     "start": 3.0
+    },
+    "big": "700,000+\nALL PLATFORMS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Do you play ARC Raiders?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Tomographic; More Tfue (YouTube)",
+     "clip": "tr53-ar-b.mp4",
+     "start": 7.0
+    },
+    "big": "PLAY\nARC RAIDERS?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Tomographic; More Tfue (YouTube)",
+     "clip": "tr53-ar-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

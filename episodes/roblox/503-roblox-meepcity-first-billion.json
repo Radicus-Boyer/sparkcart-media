@@ -1,0 +1,145 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 503,
+ "slug": "503-roblox-meepcity-first-billion",
+ "file": "503 MeepCity Was the First Roblox Game to Hit 1 Billion Visits.mp4",
+ "target": 0,
+ "accent": "#76ff03",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#76ff03",
+  "cy": 1470
+ },
+ "pron": {
+  "MeepCity": "Meep City",
+  "Roblox": "Row-blocks"
+ },
+ "lines": [
+  {
+   "t": "MeepCity was the first Roblox game ever to reach one billion visits.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Milo; DanTDM; BigShine2 (YouTube)",
+     "clip": "tr53-mc-a.mp4",
+     "start": 0
+    },
+    "big": "1 BILLION\nVISITS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "FIRST EVER"
+   }
+  },
+  {
+   "t": "It happened in early 2018.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Milo; DanTDM; BigShine2 (YouTube)",
+     "clip": "tr53-mc-c.mp4",
+     "start": 0
+    },
+    "big": "EARLY\n2018",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "It launched in February 2016, so it took under two years.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Milo; DanTDM; BigShine2 (YouTube)",
+     "clip": "tr53-mc-b.mp4",
+     "start": 0
+    },
+    "big": "UNDER\n2 YEARS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "LAUNCHED FEB 2016"
+   }
+  },
+  {
+   "t": "MeepCity is a social game where players hang out and play minigames.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Milo; DanTDM; BigShine2 (YouTube)",
+     "clip": "tr53-mc-a.mp4",
+     "start": 7.0
+    },
+    "big": "HANG OUT\nAND PLAY",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Today it still has tens of thousands of players.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Milo; DanTDM; BigShine2 (YouTube)",
+     "clip": "tr53-mc-c.mp4",
+     "start": 3.0
+    },
+    "big": "STILL\nPLAYED",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Did you play MeepCity?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Milo; DanTDM; BigShine2 (YouTube)",
+     "clip": "tr53-mc-b.mp4",
+     "start": 7.0
+    },
+    "big": "PLAYED\nMEEPCITY?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Milo; DanTDM; BigShine2 (YouTube)",
+     "clip": "tr53-mc-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}

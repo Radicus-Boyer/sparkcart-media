@@ -1,0 +1,144 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 499,
+ "slug": "499-every-last-grain-desert-game",
+ "file": "499 Every Last Grain Is the Game About Emptying a Desert.mp4",
+ "target": 0,
+ "accent": "#ffab00",
+ "voice": "am_puck",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffab00",
+  "cy": 1470
+ },
+ "pron": {
+  "Kuso": "Koo-so"
+ },
+ "lines": [
+  {
+   "t": "There is a free game where you pick up every grain of sand in a desert.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Sonoket Gaming; DangerouslyFunny; ShadesOfNate (YouTube)",
+     "clip": "tr53-lg-a.mp4",
+     "start": 0
+    },
+    "big": "EVERY\nGRAIN",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "FREE BROWSER GAME"
+   }
+  },
+  {
+   "t": "It is called Every Last Grain, made by Oliver Kuso.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Sonoket Gaming; DangerouslyFunny; ShadesOfNate (YouTube)",
+     "clip": "tr53-lg-c.mp4",
+     "start": 0
+    },
+    "big": "EVERY LAST\nGRAIN",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "BY OLIVER KUSO"
+   }
+  },
+  {
+   "t": "You start by picking up sand with your bare hands.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Sonoket Gaming; DangerouslyFunny; ShadesOfNate (YouTube)",
+     "clip": "tr53-lg-b.mp4",
+     "start": 0
+    },
+    "big": "BARE\nHANDS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Then you melt it into glass and sell it for better tools.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Sonoket Gaming; DangerouslyFunny; ShadesOfNate (YouTube)",
+     "clip": "tr53-lg-a.mp4",
+     "start": 7.0
+    },
+    "big": "SAND TO\nGLASS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "One streamer says the desert holds one point six trillion grains.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Sonoket Gaming; DangerouslyFunny; ShadesOfNate (YouTube)",
+     "clip": "tr53-lg-c.mp4",
+     "start": 3.0
+    },
+    "big": "1.6 TRILLION\nGRAINS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Would you clear the whole desert?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Sonoket Gaming; DangerouslyFunny; ShadesOfNate (YouTube)",
+     "clip": "tr53-lg-b.mp4",
+     "start": 7.0
+    },
+    "big": "CLEAR THE\nDESERT?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Sonoket Gaming; DangerouslyFunny; ShadesOfNate (YouTube)",
+     "clip": "tr53-lg-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}
