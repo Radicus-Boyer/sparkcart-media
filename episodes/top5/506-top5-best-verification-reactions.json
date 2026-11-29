@@ -1,0 +1,133 @@
+{
+ "preset": "top5",
+ "num": 506,
+ "slug": "506-top5-best-verification-reactions",
+ "file": "506 Top 5 Best Geometry Dash Verification Reactions.mp4",
+ "title": "TOP 5 BEST GD\nVERIFICATION REACTIONS",
+ "accent": "#00e5ff",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "Doggie - Acheron",
+   "clip": "t5q-doggach.mp4",
+   "start": 72,
+   "len": 30,
+   "face": [
+    0,
+    0.76,
+    0.24,
+    0.24
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.76
+   ],
+   "credit": "Doggie (YouTube)"
+  },
+  {
+   "label": "Vortrox - Flamewall",
+   "clip": "t5q-flame.mp4",
+   "start": 112,
+   "len": 30,
+   "face": [
+    0.64,
+    0.58,
+    0.36,
+    0.42
+   ],
+   "game": [
+    0,
+    0,
+    0.82,
+    0.9
+   ],
+   "credit": "VortroxTwo (YouTube)"
+  },
+  {
+   "label": "Ken - Grief",
+   "clip": "t5z-kengrief.mp4",
+   "start": 138,
+   "len": 40,
+   "face": [
+    0,
+    0,
+    0.24,
+    0.38
+   ],
+   "game": [
+    0.21,
+    0.12,
+    0.45,
+    0.64
+   ],
+   "credit": "LevelLore (YouTube)"
+  },
+  {
+   "label": "Chat - Tidal Wave",
+   "clip": "t5q-zoink.mp4",
+   "start": 118,
+   "len": 28,
+   "face": [
+    0.67,
+    0.1,
+    0.29,
+    0.5
+   ],
+   "game": [
+    0.16,
+    0.08,
+    0.5,
+    0.52
+   ],
+   "credit": "Ubindy / Zoink (YouTube)"
+  },
+  {
+   "label": "Npesta - Grief",
+   "clip": "t5z-npesta.mp4",
+   "start": 27,
+   "len": 22,
+   "face": [
+    0.09,
+    0.73,
+    0.31,
+    0.27
+   ],
+   "game": [
+    0,
+    0,
+    0.62,
+    0.72
+   ],
+   "chat": [
+    0.64,
+    0.12,
+    0.24,
+    0.6
+   ],
+   "credit": "Npesta (YouTube)"
+  }
+ ],
+ "end": {
+  "say": "Which reaction was the best? Help a small creator hit 1000 subs by Christmas!",
+  "big": "BEST ONE?",
+  "clip": "t5z-kengrief.mp4",
+  "start": 150,
+  "len": 5,
+  "face": [
+   0,
+   0,
+   0.24,
+   0.38
+  ],
+  "game": [
+   0.21,
+   0.12,
+   0.45,
+   0.64
+  ],
+  "credit": "LevelLore (YouTube)"
+ }
+}

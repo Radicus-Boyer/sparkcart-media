@@ -1,0 +1,144 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 513,
+ "slug": "513-phantom-blade-zero-4-million",
+ "file": "513 Phantom Blade Zero Sold 4 Million in 72 Hours.mp4",
+ "target": 0,
+ "accent": "#ff1744",
+ "voice": "am_fenrir",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ff1744",
+  "cy": 1470
+ },
+ "pron": {
+  "S-Game": "S Game",
+  "Metacritic": "Meta critic"
+ },
+ "lines": [
+  {
+   "t": "Phantom Blade Zero launched on October twenty ninth, 2026.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: BleeeGMV; Andgame; RGisOnline (YouTube)",
+     "clip": "tr54-pb-a.mp4",
+     "start": 0
+    },
+    "big": "OCT 29\n2026",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "PHANTOM BLADE ZERO"
+   }
+  },
+  {
+   "t": "It sold over four million copies in just seventy two hours.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: BleeeGMV; Andgame; RGisOnline (YouTube)",
+     "clip": "tr54-pb-c.mp4",
+     "start": 0
+    },
+    "big": "4 MILLION\nIN 72 HOURS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "The developer, S-Game, announced it on November second.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: BleeeGMV; Andgame; RGisOnline (YouTube)",
+     "clip": "tr54-pb-b.mp4",
+     "start": 0
+    },
+    "big": "NOV 2\nANNOUNCED",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "On Steam, it peaked above eight hundred thirty thousand players.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: BleeeGMV; Andgame; RGisOnline (YouTube)",
+     "clip": "tr54-pb-a.mp4",
+     "start": 7.0
+    },
+    "big": "830,000+\nON STEAM",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Its Metacritic score is eighty eight.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: BleeeGMV; Andgame; RGisOnline (YouTube)",
+     "clip": "tr54-pb-c.mp4",
+     "start": 3.0
+    },
+    "big": "METACRITIC\n88",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Are you playing Phantom Blade Zero?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: BleeeGMV; Andgame; RGisOnline (YouTube)",
+     "clip": "tr54-pb-b.mp4",
+     "start": 7.0
+    },
+    "big": "PLAYING\nIT?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: BleeeGMV; Andgame; RGisOnline (YouTube)",
+     "clip": "tr54-pb-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

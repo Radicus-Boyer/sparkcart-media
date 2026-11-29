@@ -1,0 +1,162 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 509,
+ "slug": "509-gd-sakupen-circles-650k",
+ "file": "509 A Player Needed 650000 Attempts to Beat Sakupen Circles.mp4",
+ "target": 0,
+ "accent": "#d50000",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Demishio": "Deh-mee-shee-o",
+  "Kyouki": "Kyoh-kee",
+  "Vortrox": "Vor-trox",
+  "OniLink": "Oni Link",
+  "Netermind": "Neter-mind",
+  "Taiago": "Tie-ah-go",
+  "Exen": "Ex-en",
+  "ivyteal": "ivy teal",
+  "Servax": "Sir Vax",
+  "xStep": "X step",
+  "DJVI": "D J V I",
+  "Sakupen": "Sa-koo-pen",
+  "totalgd": "total G D",
+  "Unnerfed": "Un-nerfed"
+ },
+ "lines": [
+  {
+   "t": "A player called totalgd just beat Unnerfed Sakupen Circles.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: totalgd (YouTube)",
+     "clip": "gd54-sc-a.mp4",
+     "start": 0
+    },
+    "big": "[BEATEN]\nSAKUPEN CIRCLES",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It took about six hundred fifty thousand attempts.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: totalgd (YouTube)",
+     "clip": "gd54-sc-c.mp4",
+     "start": 0
+    },
+    "big": "650,000\nATTEMPTS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "That is roughly fifteen hundred hours over two years.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: totalgd (YouTube)",
+     "clip": "gd54-sc-b.mp4",
+     "start": 0
+    },
+    "big": "1,500 HOURS\n2 YEARS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Players rank it around sixth hardest among beaten levels.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: totalgd (YouTube)",
+     "clip": "gd54-sc-a.mp4",
+     "start": 7.0
+    },
+    "big": "[RANKED]\n~6TH HARDEST",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It is an extreme demon, the top difficulty tier.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: totalgd (YouTube)",
+     "clip": "gd54-sc-c.mp4",
+     "start": 3.0
+    },
+    "big": "[EXTREME]\nDEMON",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "How many attempts is too many?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: totalgd (YouTube)",
+     "clip": "gd54-sc-b.mp4",
+     "start": 7.0
+    },
+    "big": "TOO MANY\nATTEMPTS?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: totalgd (YouTube)",
+     "clip": "gd54-sc-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "gd_player": "RobTop",
+ "edition": "GEOMETRY DASH",
+ "mood": "spooky"
+}

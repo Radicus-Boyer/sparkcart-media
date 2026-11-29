@@ -55,6 +55,9 @@ def geometry(e, sw, sh):
     """Where each layer lands on the 1080x1920 canvas (also used to draw frames in the overlay)."""
     face = e.get("face")
     g = {}
+    if e.get("solo"):  # reaction-only source (no separate gameplay): one big box
+        g["game"] = (0, FACE_Y, W, GAME_Y + GAME_H - FACE_Y)
+        return g
     if face:
         _, a = crop_expr(face, sw, sh)
         fw = min(W, int(FACE_H * a))
@@ -62,7 +65,7 @@ def geometry(e, sw, sh):
     _, a = crop_expr(e.get("game") or [0, 0, 1, 1], sw, sh)
     gw, gh = (W, int(W / a)) if W / a <= GAME_H else (int(GAME_H * a), GAME_H)
     g["game"] = ((W - gw) // 2, GAME_Y + (GAME_H - gh) // 2, gw, gh)
-    if face and e.get("chat"):
+    if face and e.get("chat") and not e.get("solo"):
         _, ca = crop_expr(e["chat"], sw, sh)
         cw = min(int(g["face"][2] * 0.55), 380)
         ch = int(cw / ca)
@@ -113,6 +116,13 @@ def overlay_png(path, ep, idx, geo, credit, big=None):
     im.save(path)
 
 
+def fix_split(parts):
+    """First part splits the source into 4 branches; drop the ones the layout doesn't use (unused pads make ffmpeg fail)."""
+    rest = ";".join(parts[1:])
+    used = [x for x in ("s1", "s2", "s3", "s4") if f"[{x}]" in rest]
+    return f"[0:v]fps={FPS},split={len(used)}" + "".join(f"[{x}]" for x in used) + ";" + rest
+
+
 def segment(ep, e, idx, out, big=None, sheet=None):
     clip = ROOT + "episodes/assets/" + e["clip"]
     sw, sh = probe(clip)
@@ -122,6 +132,19 @@ def segment(ep, e, idx, out, big=None, sheet=None):
     n = round(e["len"] * FPS)
     parts = ["[0:v]fps=%d,split=4[s1][s2][s3][s4]" % FPS]
     gexpr, _ = crop_expr(e.get("game") or [0, 0, 1, 1], sw, sh)
+    if e.get("solo"):
+        gx, gy, gw, gh = geo["game"]
+        parts.append(f"[s1]{gexpr},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=34:3,eq=brightness=-0.28[bg]")
+        parts.append(f"[s3]{gexpr},scale={gw}:{gh}:force_original_aspect_ratio=increase,crop={gw}:{gh},setsar=1[gm]")
+        parts.append(f"[bg][gm]overlay={gx}:{gy}[v2]")
+        parts.append("[v2][1:v]overlay=0:0[vo]")
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", str(e.get("start", 0)), "-i", clip, "-loop", "1", "-i", ov, "-filter_complex", fix_split(parts), "-map", "[vo]"]
+        if sheet:
+            cmd += ["-ss", f"{e['len'] / 2:.2f}", "-frames:v", "1", sheet]
+        else:
+            cmd += ["-frames:v", str(n), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS), out]
+        subprocess.run(cmd, check=True)
+        return
     parts.append(f"[s1]{gexpr},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=34:3,eq=brightness=-0.28[bg]")
     cur = "[bg]"
     gx, gy, gw, gh = geo["game"]
@@ -141,7 +164,7 @@ def segment(ep, e, idx, out, big=None, sheet=None):
         parts.append(f"{cur}[ct]overlay={cx}:{cy}[v3]")
         cur = "[v3]"
     parts.append(f"{cur}[1:v]overlay=0:0[vo]")
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", str(e.get("start", 0)), "-i", clip, "-loop", "1", "-i", ov, "-filter_complex", ";".join(parts), "-map", "[vo]"]
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", str(e.get("start", 0)), "-i", clip, "-loop", "1", "-i", ov, "-filter_complex", fix_split(parts), "-map", "[vo]"]
     if sheet:
         cmd += ["-ss", f"{e['len'] / 2:.2f}", "-frames:v", "1", sheet]
     else:

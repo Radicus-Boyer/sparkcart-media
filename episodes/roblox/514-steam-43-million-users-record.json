@@ -1,0 +1,146 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 514,
+ "slug": "514-steam-43-million-users-record",
+ "file": "514 Steam Hit 43.5 Million Users at Once.mp4",
+ "target": 0,
+ "accent": "#00b0ff",
+ "voice": "am_puck",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#00b0ff",
+  "cy": 1470
+ },
+ "pron": {
+  "SteamDB": "Steam D B",
+  "Counter-Strike": "Counter Strike",
+  "Dota": "Doh-ta",
+  "Deadlock": "Dead lock"
+ },
+ "lines": [
+  {
+   "t": "Steam just set a new record with forty three point five million users online.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Pol0; Hytron (YouTube)",
+     "clip": "tr54-st-a.mp4",
+     "start": 0
+    },
+    "big": "43.5 MILLION\nUSERS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "STEAM"
+   }
+  },
+  {
+   "t": "SteamDB recorded it on Sunday, October eleventh, 2026.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Pol0; Hytron (YouTube)",
+     "clip": "tr54-st-c.mp4",
+     "start": 0
+    },
+    "big": "OCT 11\n2026",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Counter-Strike 2 led that weekend with one point four million players.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Pol0; Hytron (YouTube)",
+     "clip": "tr54-st-b.mp4",
+     "start": 0
+    },
+    "big": "COUNTER-STRIKE 2\n1.4 MILLION",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Dota 2 passed one million too.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Pol0; Hytron (YouTube)",
+     "clip": "tr54-st-a.mp4",
+     "start": 7.0
+    },
+    "big": "DOTA 2\n1 MILLION+",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Valve's Deadlock hit its own record of two hundred sixty two thousand.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Pol0; Hytron (YouTube)",
+     "clip": "tr54-st-c.mp4",
+     "start": 3.0
+    },
+    "big": "DEADLOCK\n262,000",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Which game do you play on Steam?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Pol0; Hytron (YouTube)",
+     "clip": "tr54-st-b.mp4",
+     "start": 7.0
+    },
+    "big": "YOUR MOST\nPLAYED?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Pol0; Hytron (YouTube)",
+     "clip": "tr54-st-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

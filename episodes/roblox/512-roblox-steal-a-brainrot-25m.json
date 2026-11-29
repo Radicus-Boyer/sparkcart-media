@@ -1,0 +1,144 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 512,
+ "slug": "512-roblox-steal-a-brainrot-25m",
+ "file": "512 Steal a Brainrot Beat the Grow a Garden Record.mp4",
+ "target": 0,
+ "accent": "#ff6d00",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ff6d00",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks",
+  "Brainrot": "Brain rot"
+ },
+ "lines": [
+  {
+   "t": "Steal a Brainrot beat the Grow a Garden player record in October 2025.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Dope Gameplay; Kayju (YouTube)",
+     "clip": "rb54-sb-a.mp4",
+     "start": 0
+    },
+    "big": "NEW RECORD\nOCT 2025",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "STEAL A BRAINROT"
+   }
+  },
+  {
+   "t": "It reached twenty five point two million players at once.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Dope Gameplay; Kayju (YouTube)",
+     "clip": "rb54-sb-c.mp4",
+     "start": 0
+    },
+    "big": "25.2 MILLION\nAT ONCE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Grow a Garden's old record was about twenty two point four million.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Dope Gameplay; Kayju (YouTube)",
+     "clip": "rb54-sb-b.mp4",
+     "start": 0
+    },
+    "big": "OLD RECORD\n22.4 MILLION",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "It became only the second Roblox game ever past twenty million.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Dope Gameplay; Kayju (YouTube)",
+     "clip": "rb54-sb-a.mp4",
+     "start": 7.0
+    },
+    "big": "2ND EVER\n20M+",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Grow a Garden still has more total visits, though.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Dope Gameplay; Kayju (YouTube)",
+     "clip": "rb54-sb-c.mp4",
+     "start": 3.0
+    },
+    "big": "[BUT]\nGARDEN HAS MORE VISITS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Is Steal a Brainrot better?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Dope Gameplay; Kayju (YouTube)",
+     "clip": "rb54-sb-b.mp4",
+     "start": 7.0
+    },
+    "big": "BRAINROT\nWINS?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Dope Gameplay; Kayju (YouTube)",
+     "clip": "rb54-sb-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}

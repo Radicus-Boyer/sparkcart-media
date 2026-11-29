@@ -1,0 +1,105 @@
+{
+ "preset": "top5",
+ "num": 505,
+ "slug": "505-top5-hardest-jynxzi-gd-verifications",
+ "file": "505 Top 5 Hardest Jynxzi Geometry Dash Verifications.mp4",
+ "title": "TOP 5 HARDEST\nJYNXZI GD VERIFICATIONS",
+ "accent": "#ffd400",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "Clutterfunk",
+   "clip": "t5w-trkend.mp4",
+   "start": 5,
+   "len": 12,
+   "solo": true,
+   "credit": "Trackety / Jynxzi (YouTube)"
+  },
+  {
+   "label": "Clubstep",
+   "clip": "t5v-clubfin2.mp4",
+   "start": 468,
+   "len": 50,
+   "face": [
+    0,
+    0.55,
+    0.34,
+    0.45
+   ],
+   "game": [
+    0.2,
+    0,
+    0.8,
+    0.95
+   ],
+   "credit": "Jynxzi (YouTube)"
+  },
+  {
+   "label": "Theory of Everything 2",
+   "clip": "t5y-toe2.mp4",
+   "start": 92,
+   "len": 32,
+   "face": [
+    0,
+    0.54,
+    0.34,
+    0.46
+   ],
+   "game": [
+    0.2,
+    0,
+    0.8,
+    0.95
+   ],
+   "credit": "Jynxzi (YouTube)"
+  },
+  {
+   "label": "Dash",
+   "clip": "t5y-dash.mp4",
+   "start": 38,
+   "len": 34,
+   "face": [
+    0,
+    0.56,
+    0.34,
+    0.44
+   ],
+   "game": [
+    0.2,
+    0,
+    0.8,
+    0.95
+   ],
+   "credit": "Jynxzi (YouTube)"
+  },
+  {
+   "label": "Blast Processing",
+   "clip": "t5w-tracket.mp4",
+   "start": 349,
+   "len": 8,
+   "solo": true,
+   "credit": "Trackety / Jynxzi (YouTube)"
+  }
+ ],
+ "end": {
+  "say": "Which of these verifications was the hardest to watch? Help a small creator hit 1000 subs by Christmas!",
+  "big": "YOUR PICK?",
+  "clip": "t5v-clubfin2.mp4",
+  "start": 470,
+  "len": 5,
+  "face": [
+   0,
+   0.55,
+   0.34,
+   0.45
+  ],
+  "game": [
+   0.2,
+   0,
+   0.8,
+   0.95
+  ],
+  "credit": "Jynxzi (YouTube)"
+ }
+}

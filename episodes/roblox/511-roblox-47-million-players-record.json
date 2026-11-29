@@ -1,0 +1,144 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 511,
+ "slug": "511-roblox-47-million-players-record",
+ "file": "511 Roblox Hit 47 Million Players at Once.mp4",
+ "target": 0,
+ "accent": "#76ff03",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#76ff03",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks",
+  "Brainrot": "Brain rot"
+ },
+ "lines": [
+  {
+   "t": "On August twenty third, 2025, Roblox set a record for players online at once.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Folix; Dope Gameplay (YouTube)",
+     "clip": "rb54-rec-a.mp4",
+     "start": 0
+    },
+    "big": "47.4 MILLION\nAT ONCE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "ROBLOX RECORD"
+   }
+  },
+  {
+   "t": "That beat the Steam record of forty one point two million at the time.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Folix; Dope Gameplay (YouTube)",
+     "clip": "rb54-rec-c.mp4",
+     "start": 0
+    },
+    "big": "BEAT\nSTEAM",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Grow a Garden alone peaked above twenty two million players.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Folix; Dope Gameplay (YouTube)",
+     "clip": "rb54-rec-b.mp4",
+     "start": 0
+    },
+    "big": "GROW A GARDEN\n22 MILLION",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Steal a Brainrot was close behind, with about fifteen to twenty million.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Folix; Dope Gameplay (YouTube)",
+     "clip": "rb54-rec-a.mp4",
+     "start": 7.0
+    },
+    "big": "STEAL A BRAINROT\n15-20 MILLION",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Those two games made up over three quarters of the total.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Folix; Dope Gameplay (YouTube)",
+     "clip": "rb54-rec-c.mp4",
+     "start": 3.0
+    },
+    "big": "OVER 3/4\nOF THE PEAK",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Which one did you play?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Folix; Dope Gameplay (YouTube)",
+     "clip": "rb54-rec-b.mp4",
+     "start": 7.0
+    },
+    "big": "GARDEN OR\nBRAINROT?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Folix; Dope Gameplay (YouTube)",
+     "clip": "rb54-rec-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}
