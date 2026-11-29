@@ -780,16 +780,34 @@ def clip_audio_track(ep, starts, end):
     return a[: int(end * sr)]
 
 
+_SFX = r"Z:\claudeprojects\sound effects for claude\blurr audio for clip cuts.m4a"
+
+
+def _cut_sfx(sr):
+    """User's clip-cut sound (Nov 29), peak-normalised because the file is very quiet. None if unavailable."""
+    if not os.path.exists(_SFX):
+        return None
+    r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", _SFX, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"], capture_output=True)
+    x = np.frombuffer(r.stdout, np.float32).copy()
+    if not len(x) or np.max(np.abs(x)) < 1e-6:
+        return None
+    return x / np.max(np.abs(x)) * 0.5
+
+
 def sfx_track(starts, end):
     sr = music.SR
     a = np.zeros(int((end + 1) * sr), np.float32)
+    u = _cut_sfx(sr)
     for i, s in enumerate(starts[1:]):
+        p = int(max(0, s - 0.08) * sr)
+        if u is not None:
+            a[p:p + len(u)] += u[: len(a) - p]
+            continue
         n = int(0.16 * sr)
         t = np.arange(n) / sr
         f = 500 + 900 * t / 0.16
         w = np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-t * 18) * 0.22
         nz = np.random.default_rng(i).uniform(-1, 1, n) * np.exp(-t * 30) * 0.05
-        p = int(max(0, s - 0.05) * sr)
         a[p:p + n] += (w + nz)[: len(a) - p]
     return a[: int(end * sr)]
 
@@ -951,6 +969,10 @@ if __name__ == "__main__":
         if json.load(open(path)).get("preset") == "long":
             # Long-form 16:9 deep dives (Nov 2026): engine/longform.py
             subprocess.run([sys.executable, D + "longform.py", path, "--out", OUT] + (["--sheet"] if a.sheet else []), check=True)
+            continue
+        if json.load(open(path)).get("preset") == "top5":
+            # TOP 5 MOMENTS preset (Nov 29, 2026): engine/top5.py
+            subprocess.run([sys.executable, D + "top5.py", path, "--out", OUT] + (["--sheet"] if a.sheet else []), check=True)
             continue
         if json.load(open(path)).get("preset") == "popular":
             # 'Most Popular Games of the Internet' preset: motion graphics, one visual theme per game
