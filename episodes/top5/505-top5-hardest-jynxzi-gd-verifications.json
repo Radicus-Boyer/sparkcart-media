@@ -2,8 +2,8 @@
  "preset": "top5",
  "num": 505,
  "slug": "505-top5-hardest-jynxzi-gd-verifications",
- "file": "505 Top 5 Hardest Jynxzi Geometry Dash Verifications.mp4",
- "title": "TOP 5 HARDEST\nJYNXZI GD VERIFICATIONS",
+ "file": "505 Top 4 Hardest Jynxzi Geometry Dash Verifications.mp4",
+ "title": "TOP 4 HARDEST\nJYNXZI GD VERIFICATIONS",
  "accent": "#ffd400",
  "voice": "narrator",
  "speed": 1.05,
@@ -48,20 +48,20 @@
   },
   {
    "label": "Theory of Everything 2",
-   "clip": "t5y-toe2.mp4",
-   "start": 92,
-   "len": 32,
+   "clip": "t5a-toe2.mp4",
+   "start": 18,
+   "len": 34,
    "face": [
-    0,
-    0.54,
-    0.34,
-    0.46
+    0.0,
+    0.52,
+    0.27,
+    0.48
    ],
    "game": [
-    0.2,
     0,
-    0.8,
-    0.95
+    0,
+    1,
+    1
    ],
    "credit": "Jynxzi (YouTube)"
   },
@@ -83,14 +83,6 @@
     0.95
    ],
    "credit": "Jynxzi (YouTube)"
-  },
-  {
-   "label": "Blast Processing",
-   "clip": "t5w-tracket.mp4",
-   "start": 349,
-   "len": 8,
-   "solo": true,
-   "credit": "Trackety / Jynxzi (YouTube)"
   }
  ],
  "end": {
