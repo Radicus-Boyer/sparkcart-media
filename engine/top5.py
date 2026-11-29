@@ -308,4 +308,9 @@ if __name__ == "__main__":
         OUT = os.path.abspath(a.out) + "/"
     e = json.load(open(a.episode))
     e.setdefault("slug", os.path.splitext(os.path.basename(a.episode))[0])
-    render(e, a.sheet)
+    try:
+        render(e, a.sheet)
+    except BaseException:
+        import traceback
+        open("Z:/claudeprojects/roblox vids/top5_trace.txt", "w", encoding="utf-8").write(traceback.format_exc()[-4000:])
+        raise
