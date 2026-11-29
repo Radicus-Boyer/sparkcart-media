@@ -116,6 +116,13 @@ def overlay_png(path, ep, idx, geo, credit, big=None):
     im.save(path)
 
 
+def run(cmd):
+    r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if r.returncode:
+        print("FFERR " + " ".join(r.stderr.split())[-600:] + " || clip=" + " ".join(a for a in cmd if "assets" in a).replace("\\", "/")[-90:], flush=True)
+        sys.exit(1)
+
+
 def fix_split(parts):
     """First part splits the source into 4 branches; drop the ones the layout doesn't use (unused pads make ffmpeg fail)."""
     rest = ";".join(parts[1:])
@@ -143,7 +150,7 @@ def segment(ep, e, idx, out, big=None, sheet=None):
             cmd += ["-ss", f"{e['len'] / 2:.2f}", "-frames:v", "1", sheet]
         else:
             cmd += ["-frames:v", str(n), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS), out]
-        subprocess.run(cmd, check=True)
+        run(cmd)
         return
     parts.append(f"[s1]{gexpr},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=34:3,eq=brightness=-0.28[bg]")
     cur = "[bg]"
@@ -169,7 +176,7 @@ def segment(ep, e, idx, out, big=None, sheet=None):
         cmd += ["-ss", f"{e['len'] / 2:.2f}", "-frames:v", "1", sheet]
     else:
         cmd += ["-frames:v", str(n), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS), out]
-    subprocess.run(cmd, check=True)
+    run(cmd)
 
 
 def clip_audio(e, dur):
