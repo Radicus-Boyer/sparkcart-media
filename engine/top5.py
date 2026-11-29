@@ -119,7 +119,7 @@ def overlay_png(path, ep, idx, geo, credit, big=None):
 def run(cmd):
     r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if r.returncode:
-        open(ROOT + "build/top5_err.txt", "w", encoding="utf-8").write(r.stderr[-6000:])
+        open("Z:/claudeprojects/roblox vids/top5_err.txt", "w", encoding="utf-8").write(r.stderr[-6000:])
         print("FFERR " + " ".join(r.stderr.split())[-600:] + " || clip=" + " ".join(a for a in cmd if "assets" in a).replace("\\", "/")[-90:], flush=True)
         sys.exit(1)
 
