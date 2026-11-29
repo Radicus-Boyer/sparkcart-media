@@ -97,7 +97,7 @@ def overlay_png(path, ep, idx, geo, credit, big=None):
             lab = txt(en["label"], 50, "#ffffff" if k == idx else "#c8c8d4", FONT, 5, 840)
             im.alpha_composite(lab, (170, int(cy - lab.height / 2)))
     # frames
-    for key, col in (("face", accent), ("game", "#ffffff"), ("chat", "#7cf")):
+    for key, col in (("face", accent), ("game", "#ffffff"), ("chat", "#77ccff")):
         if key in geo:
             x, y, w, h = geo[key]
             d.rectangle([x - 4, y - 4, x + w + 4, y + h + 4], outline=rgb(col) + (255,), width=4 if key != "chat" else 3)
