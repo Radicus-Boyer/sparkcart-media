@@ -599,6 +599,17 @@ class H(BaseHTTPRequestHandler):
             if p == "/api/schedule":
                 return self.send({"job": start_job(("Preview" if d.get("dry") else "Schedule") + f" batch {d['batch']}", job_schedule,
                                                    d["batch"], d["start"], (d["gap_min"], d["gap_max"]), d.get("dry", False), d.get("only")).id})
+            if p == "/api/unschedule":
+                from postiz import Postiz
+                c = cfg()
+                api = Postiz(c["postiz_url"], c["postiz_api_key"])
+                res = {}
+                for pid in d["ids"]:
+                    try:
+                        res[pid] = api.delete(pid)
+                    except Exception as ex:  # noqa
+                        res[pid] = str(ex)
+                return self.send({"result": res})
             if p == "/api/clean":
                 clean_clips(d["batch"])
                 return self.send({"ok": True})
