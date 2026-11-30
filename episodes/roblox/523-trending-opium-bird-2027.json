@@ -1,0 +1,127 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 523,
+ "slug": "523-trending-opium-bird-2027",
+ "file": "523 The Opium Bird Meme From 2027 Explained.mp4",
+ "target": 0,
+ "accent": "#b388ff",
+ "voice": "am_puck",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#b388ff",
+  "cy": 1470
+ },
+ "pron": {
+  "TikTok": "Tick Tock"
+ },
+ "lines": [
+  {
+   "t": "A bird creature meme said you will only understand it in 2027.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Meme Ben; Pronounce Nect; Rafci389 (YouTube)",
+     "clip": "tr55-ob-a.mp4",
+     "start": 0.0
+    },
+    "big": "MEME FROM\n2027",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "OPIUM BIRD"
+   }
+  },
+  {
+   "t": "It started in October 2023, when AI bird clips took over TikTok.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Meme Ben; Pronounce Nect; Rafci389 (YouTube)",
+     "clip": "tr55-ob-c.mp4",
+     "start": 0.0
+    },
+    "big": "STARTED\nOCTOBER 2023",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "The first clip said bird like beings were found in an Antarctic mountain range.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Meme Ben; Pronounce Nect; Rafci389 (YouTube)",
+     "clip": "tr55-ob-b.mp4",
+     "start": 0.0
+    },
+    "big": "FOUND IN\nANTARCTICA",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "A later video by the same creator called them Opium birds, and the trend took off.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Meme Ben; Pronounce Nect; Rafci389 (YouTube)",
+     "clip": "tr55-ob-a.mp4",
+     "start": 7.0
+    },
+    "big": "THE NAME\nOPIUM BIRD",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Do you understand it yet?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Meme Ben; Pronounce Nect; Rafci389 (YouTube)",
+     "clip": "tr55-ob-b.mp4",
+     "start": 7.0
+    },
+    "big": "UNDERSTAND\nIT YET?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Meme Ben; Pronounce Nect; Rafci389 (YouTube)",
+     "clip": "tr55-ob-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

@@ -1,0 +1,128 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 522,
+ "slug": "522-roblox-swing-obby-brainrots-200m",
+ "file": "522 Swing Obby for Brainrots Hit 200 Million Visits in Weeks.mp4",
+ "target": 0,
+ "accent": "#ff6d00",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ff6d00",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks",
+  "Brainrots": "Brain rots"
+ },
+ "lines": [
+  {
+   "t": "Swing Obby for Brainrots passed two hundred million visits in about five weeks.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: FoltynPlays; CashBlox; xt.. (YouTube)",
+     "clip": "rb55-so-a.mp4",
+     "start": 0.0
+    },
+    "big": "200 MILLION\nIN 5 WEEKS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "SWING OBBY"
+   }
+  },
+  {
+   "t": "It launched on February eighteenth, 2026.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: FoltynPlays; CashBlox; xt.. (YouTube)",
+     "clip": "rb55-so-c.mp4",
+     "start": 0.0
+    },
+    "big": "LAUNCHED\nFEB 18, 2026",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "The developer is called Hey Thats Mine.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: FoltynPlays; CashBlox; xt.. (YouTube)",
+     "clip": "rb55-so-b.mp4",
+     "start": 0.0
+    },
+    "big": "MADE BY\nHEY THATS MINE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "By July, it had passed three hundred eighty million visits.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: FoltynPlays; CashBlox; xt.. (YouTube)",
+     "clip": "rb55-so-a.mp4",
+     "start": 7.0
+    },
+    "big": "380 MILLION\nBY JULY",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Did you swing across the ropes?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: FoltynPlays; CashBlox; xt.. (YouTube)",
+     "clip": "rb55-so-b.mp4",
+     "start": 7.0
+    },
+    "big": "DID YOU\nSWING?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: FoltynPlays; CashBlox; xt.. (YouTube)",
+     "clip": "rb55-so-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}

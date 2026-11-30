@@ -1,0 +1,127 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 518,
+ "slug": "518-trending-polar-bear-2026",
+ "file": "518 The Polar Bear 2026 Meme Is Finally Here.mp4",
+ "target": 0,
+ "accent": "#00e5ff",
+ "voice": "am_fenrir",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#00e5ff",
+  "cy": 1470
+ },
+ "pron": {
+  "TikToker": "Tick Tocker"
+ },
+ "lines": [
+  {
+   "t": "A polar bear picture from 2023 claimed to be a meme from November 2026.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: NO FACE; shirokuma; Petrushka (YouTube)",
+     "clip": "tr55-pb-a.mp4",
+     "start": 0.0
+    },
+    "big": "POLAR BEAR\n2026",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME FROM THE FUTURE"
+   }
+  },
+  {
+   "t": "A TikToker posted it on March twenty seventh, 2023, and said you won't understand yet.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: NO FACE; shirokuma; Petrushka (YouTube)",
+     "clip": "tr55-pb-c.mp4",
+     "start": 0.0
+    },
+    "big": "POSTED\nMARCH 27, 2023",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "That first video got about three million plays in six months.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: NO FACE; shirokuma; Petrushka (YouTube)",
+     "clip": "tr55-pb-b.mp4",
+     "start": 0.0
+    },
+    "big": "3.1 MILLION\nPLAYS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "In 2026, an AI video of the bear singing Remember November 2026 is coming blew up.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: NO FACE; shirokuma; Petrushka (YouTube)",
+     "clip": "tr55-pb-a.mp4",
+     "start": 7.0
+    },
+    "big": "REMEMBER\nNOVEMBER 2026",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Do you get the joke yet?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: NO FACE; shirokuma; Petrushka (YouTube)",
+     "clip": "tr55-pb-b.mp4",
+     "start": 7.0
+    },
+    "big": "GET THE\nJOKE?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: NO FACE; shirokuma; Petrushka (YouTube)",
+     "clip": "tr55-pb-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

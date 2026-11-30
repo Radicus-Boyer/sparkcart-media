@@ -1,0 +1,133 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 516,
+ "slug": "516-gd-wpopoff-first-victor-grief",
+ "file": "516 wPopoff Is the First Victor of Grief.mp4",
+ "target": 0,
+ "accent": "#ff1744",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone"
+ },
+ "lines": [
+  {
+   "t": "wPopoff just became the first victor of Grief, the hardest demon in Geometry Dash.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: wPopoff; Doggie (YouTube)",
+     "clip": "gd55-wg-a.mp4",
+     "start": 0.0
+    },
+    "big": "[FIRST VICTOR]\nGRIEF",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Doggie verified Grief in October, so wPopoff is the first player to beat it after him.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: wPopoff; Doggie (YouTube)",
+     "clip": "gd55-wg-c.mp4",
+     "start": 0.0
+    },
+    "big": "[AFTER DOGGIE]\nFIRST VICTOR",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "On day seven of his grind, he fluked from thirty six to fifty seven percent.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: wPopoff; Doggie (YouTube)",
+     "clip": "gd55-wg-b.mp4",
+     "start": 0.0
+    },
+    "big": "[DAY 7]\n36% TO 57%",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "That run pushed him to keep going until he finally beat it.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: wPopoff; Doggie (YouTube)",
+     "clip": "gd55-wg-a.mp4",
+     "start": 7.0
+    },
+    "big": "[NEVER QUIT]\nFINALLY DONE",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Could you beat Grief?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: wPopoff; Doggie (YouTube)",
+     "clip": "gd55-wg-b.mp4",
+     "start": 7.0
+    },
+    "big": "COULD YOU\nBEAT GRIEF?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: wPopoff; Doggie (YouTube)",
+     "clip": "gd55-wg-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

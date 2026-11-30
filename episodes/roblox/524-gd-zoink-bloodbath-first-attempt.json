@@ -1,0 +1,133 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 524,
+ "slug": "524-gd-zoink-bloodbath-first-attempt",
+ "file": "524 Zoink Beat Bloodbath on His First Attempt for 100 Dollars.mp4",
+ "target": 0,
+ "accent": "#d500f9",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone"
+ },
+ "lines": [
+  {
+   "t": "A viewer offered to donate a hundred dollars if Zoink beat Bloodbath in seven attempts.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: ZoinkLIVE (YouTube)",
+     "clip": "gd55-bb-a.mp4",
+     "start": 0.0
+    },
+    "big": "[THE BET]\n$100 FOR 7 TRIES",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "The offer came in as a ninety nine dollar super chat on his stream.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: ZoinkLIVE (YouTube)",
+     "clip": "gd55-bb-b.mp4",
+     "start": 0.0
+    },
+    "big": "[SUPER CHAT]\n$99.99",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Zoink beat it on his very first attempt.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: ZoinkLIVE (YouTube)",
+     "clip": "gd55-bb-c.mp4",
+     "start": 0.0
+    },
+    "big": "[ATTEMPTS]\n1",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "The whole run took only one minute and fifty seven seconds.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: ZoinkLIVE (YouTube)",
+     "clip": "gd55-bb-a.mp4",
+     "start": 7.0
+    },
+    "big": "[TIME]\n1:57",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Would you take that bet?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: ZoinkLIVE (YouTube)",
+     "clip": "gd55-bb-b.mp4",
+     "start": 7.0
+    },
+    "big": "WOULD YOU\nTAKE IT?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: ZoinkLIVE (YouTube)",
+     "clip": "gd55-bb-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

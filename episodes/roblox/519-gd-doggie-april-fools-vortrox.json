@@ -1,0 +1,133 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 519,
+ "slug": "519-gd-doggie-april-fools-vortrox",
+ "file": "519 Doggie Secretly Played Grief on Vortrox's Stream.mp4",
+ "target": 0,
+ "accent": "#ff9100",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone"
+ },
+ "lines": [
+  {
+   "t": "For April Fools, Doggie secretly played Grief on Vortrox's stream.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Doggie (YouTube)",
+     "clip": "gd55-af-a.mp4",
+     "start": 0.0
+    },
+    "big": "[APRIL FOOLS]\nDOGGIE'S PRANK",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Vortrox had announced he was replacing Doggie as the verifier of Grief.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Doggie (YouTube)",
+     "clip": "gd55-af-c.mp4",
+     "start": 0.0
+    },
+    "big": "[SWITCHED]\nVERIFIER?",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "But Doggie was the one playing the whole time, and they revealed it live.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Doggie (YouTube)",
+     "clip": "gd55-af-b.mp4",
+     "start": 0.0
+    },
+    "big": "[REVEAL]\nIT WAS DOGGIE",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Doggie says something wild happened right after the reveal.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Doggie (YouTube)",
+     "clip": "gd55-af-a.mp4",
+     "start": 7.0
+    },
+    "big": "[AFTER THE REVEAL]\nSOMETHING WILD",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Would you have fallen for it?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Doggie (YouTube)",
+     "clip": "gd55-af-b.mp4",
+     "start": 7.0
+    },
+    "big": "WOULD YOU\nFALL FOR IT?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Doggie (YouTube)",
+     "clip": "gd55-af-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

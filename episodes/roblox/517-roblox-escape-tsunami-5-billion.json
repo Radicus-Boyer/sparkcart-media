@@ -1,0 +1,129 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 517,
+ "slug": "517-roblox-escape-tsunami-5-billion",
+ "file": "517 Escape Tsunami For Brainrots Passed 5 Billion Visits.mp4",
+ "target": 0,
+ "accent": "#00b0ff",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#00b0ff",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks",
+  "Brainrots": "Brain rots",
+  "Brainrot": "Brain rot"
+ },
+ "lines": [
+  {
+   "t": "Escape Tsunami For Brainrots passed five billion visits on Roblox.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Foltyn; JONA G. (YouTube)",
+     "clip": "rb55-et-a.mp4",
+     "start": 0.0
+    },
+    "big": "5 BILLION\nVISITS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "ESCAPE TSUNAMI"
+   }
+  },
+  {
+   "t": "It launched on December fifteenth, 2025.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Foltyn; JONA G. (YouTube)",
+     "clip": "rb55-et-c.mp4",
+     "start": 0.0
+    },
+    "big": "LAUNCHED\nDEC 15, 2025",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "It was made by a group called Wave of Brainrots.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Foltyn; JONA G. (YouTube)",
+     "clip": "rb55-et-b.mp4",
+     "start": 0.0
+    },
+    "big": "MADE BY\nWAVE OF BRAINROTS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "In March, it had about one hundred forty thousand players online at once.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Foltyn; JONA G. (YouTube)",
+     "clip": "rb55-et-a.mp4",
+     "start": 7.0
+    },
+    "big": "~140,000\nPLAYERS AT ONCE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Did you survive the tsunami?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Foltyn; JONA G. (YouTube)",
+     "clip": "rb55-et-b.mp4",
+     "start": 7.0
+    },
+    "big": "SURVIVED\nTHE WAVE?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Foltyn; JONA G. (YouTube)",
+     "clip": "rb55-et-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}
