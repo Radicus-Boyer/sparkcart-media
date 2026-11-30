@@ -115,14 +115,8 @@
   {
    "label": "#4 Tidal Wave - 92 attempts",
    "clip": "t5h-tw.mp4",
-   "start": 4,
-   "len": 30,
-   "face": [
-    0,
-    0.84,
-    0.24,
-    0.16
-   ],
+   "start": 0,
+   "len": 24,
    "game": [
     0,
     0,
@@ -132,21 +126,17 @@
    "credit": "Zoink (YouTube)",
    "subs": [
     [
-     7.2,
-     9.6,
+     11,
+     13.5,
      "YES!"
     ],
     [
-     14.4,
-     16.6,
-     "NO YOU DIDN'T!"
-    ],
-    [
-     16.6,
-     19,
-     "IT WAS FIVE MINUTES!"
+     19.5,
+     23.5,
+     "92 ATTEMPTS"
     ]
-   ]
+   ],
+   "solo": true
   },
   {
    "label": "#5 Thinking Space II - 235 attempts",
