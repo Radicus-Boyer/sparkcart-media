@@ -1,0 +1,205 @@
+{
+ "preset": "top5",
+ "num": 520,
+ "slug": "520-top5-gd-verifications-fewest-attempts",
+ "file": "520 Top 5 Geometry Dash Verifications With The Fewest Attempts.mp4",
+ "title": "TOP 5 GD VERIFICATIONS\nFEWEST ATTEMPTS",
+ "accent": "#ff3d71",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#1 Amethyst - 25 attempts",
+   "clip": "t5b-ame2.mp4",
+   "start": 78,
+   "len": 30,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "wPopoff (YouTube)",
+   "subs": [
+    [
+     19.2,
+     21.6,
+     "THAT'S CRAZY, BRO"
+    ],
+    [
+     22,
+     25,
+     "25 ATTEMPTS"
+    ]
+   ]
+  },
+  {
+   "label": "#2 Flamewall - 34 attempts",
+   "clip": "t5h-flm.mp4",
+   "start": 22,
+   "len": 28,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "CuatrocientosYT (YouTube)",
+   "subs": [
+    [
+     12,
+     14.4,
+     "WHAT?"
+    ],
+    [
+     18,
+     20,
+     "WHAT?!"
+    ],
+    [
+     20,
+     26,
+     "34 ATTEMPTS"
+    ]
+   ]
+  },
+  {
+   "label": "#3 Artemis 13 - 60 attempts",
+   "clip": "t5h-art.mp4",
+   "start": 16,
+   "len": 30,
+   "face": [
+    0.69,
+    0.68,
+    0.31,
+    0.32
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "chat": [
+    0.78,
+    0.2,
+    0.2,
+    0.45
+   ],
+   "credit": "Zoink (YouTube)",
+   "subs": [
+    [
+     7.2,
+     9.6,
+     "YES!"
+    ],
+    [
+     9.6,
+     12,
+     "LET'S GO! COME ON!"
+    ],
+    [
+     13.2,
+     15.5,
+     "I NEEDED THAT."
+    ],
+    [
+     25.2,
+     28.8,
+     "I'M OKAY."
+    ]
+   ]
+  },
+  {
+   "label": "#4 Tidal Wave - 92 attempts",
+   "clip": "t5h-tw.mp4",
+   "start": 4,
+   "len": 30,
+   "face": [
+    0,
+    0.84,
+    0.24,
+    0.16
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.55
+   ],
+   "credit": "Zoink (YouTube)",
+   "subs": [
+    [
+     7.2,
+     9.6,
+     "YES!"
+    ],
+    [
+     14.4,
+     16.6,
+     "NO YOU DIDN'T!"
+    ],
+    [
+     16.6,
+     19,
+     "IT WAS FIVE MINUTES!"
+    ]
+   ]
+  },
+  {
+   "label": "#5 Thinking Space II - 235 attempts",
+   "clip": "t5b-ts2.mp4",
+   "start": 48,
+   "len": 36,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Zoink (YouTube)",
+   "subs": [
+    [
+     24,
+     26.4,
+     "YES! YES! YES!"
+    ],
+    [
+     31.2,
+     33.6,
+     "I CAN'T BELIEVE IT!"
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "say": "Which one was the craziest? Help a small creator hit 1000 subs by Christmas!",
+  "big": "CRAZIEST?",
+  "clip": "t5h-art.mp4",
+  "start": 44,
+  "len": 5,
+  "face": [
+   0.69,
+   0.68,
+   0.31,
+   0.32
+  ],
+  "game": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "credit": "Zoink (YouTube)",
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH WAS CRAZIEST?"
+   ]
+  ]
+ }
+}

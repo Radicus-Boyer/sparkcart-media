@@ -1,0 +1,215 @@
+{
+ "preset": "top5",
+ "num": 515,
+ "slug": "515-top5-hardest-gd-levels-demon-list",
+ "file": "515 Top 5 Hardest Geometry Dash Levels Demon List.mp4",
+ "title": "TOP 5 HARDEST\nGD LEVELS (DEMON LIST)",
+ "accent": "#ff3d71",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#1 Demon List: Grief - Doggie",
+   "clip": "t5g-grf.mp4",
+   "start": 14,
+   "len": 30,
+   "face": [
+    0,
+    0.68,
+    0.27,
+    0.32
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Doggie (YouTube)",
+   "subs": [
+    [
+     9.6,
+     12,
+     "OH MY GOD, I'M TERRIFIED!"
+    ],
+    [
+     14.4,
+     16.8,
+     "BRO, I VERIFIED IT."
+    ],
+    [
+     19.2,
+     21.6,
+     "OH MY GOD."
+    ]
+   ]
+  },
+  {
+   "label": "#2 Demon List: Artemis 13 - Zoink",
+   "clip": "t5g-art.mp4",
+   "start": 16,
+   "len": 30,
+   "face": [
+    0,
+    0.66,
+    0.25,
+    0.34
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "chat": [
+    0.76,
+    0.5,
+    0.23,
+    0.4
+   ],
+   "credit": "Zoink (YouTube)",
+   "subs": [
+    [
+     9.6,
+     12,
+     "YES! LET'S GO!"
+    ],
+    [
+     14.4,
+     16.8,
+     "I NEEDED THAT SO MUCH"
+    ],
+    [
+     21.6,
+     24,
+     "OH MY GOD."
+    ],
+    [
+     24,
+     26.4,
+     "I'M OKAY."
+    ]
+   ]
+  },
+  {
+   "label": "#3 Demon List: Society - wPopoff",
+   "clip": "t5g-soc.mp4",
+   "start": 6,
+   "len": 30,
+   "face": [
+    0,
+    0,
+    0.25,
+    0.34
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "wPopoff (YouTube)",
+   "subs": [
+    [
+     11,
+     13.5,
+     "HOLY..."
+    ],
+    [
+     23.5,
+     25.5,
+     "TOP 1."
+    ],
+    [
+     26,
+     28.5,
+     "LET'S GO!"
+    ]
+   ]
+  },
+  {
+   "label": "#4 Demon List: Thinking Space II - Zoink",
+   "clip": "t5g-ts2.mp4",
+   "start": 18,
+   "len": 28,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Zoink (YouTube)",
+   "subs": [
+    [
+     14,
+     18,
+     "235 ATTEMPTS"
+    ],
+    [
+     18,
+     23,
+     "VERIFIED"
+    ]
+   ]
+  },
+  {
+   "label": "#5 Demon List: Amethyst - wPopoff",
+   "clip": "t5g-ame.mp4",
+   "start": 18,
+   "len": 28,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "wPopoff (YouTube)",
+   "subs": [
+    [
+     2,
+     4.5,
+     "THAT'S CRAZY, BRO"
+    ],
+    [
+     14,
+     16.4,
+     "WHAT?!"
+    ],
+    [
+     18.8,
+     21.2,
+     "WAIT, WHAT?"
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "say": "Which level is the scariest? Help a small creator hit 1000 subs by Christmas!",
+  "big": "SCARIEST?",
+  "clip": "t5g-grf.mp4",
+  "start": 36,
+  "len": 5,
+  "face": [
+   0,
+   0.68,
+   0.27,
+   0.32
+  ],
+  "game": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "credit": "Doggie (YouTube)",
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH ONE IS SCARIEST?"
+   ]
+  ]
+ }
+}

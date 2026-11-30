@@ -116,6 +116,26 @@ def overlay_png(path, ep, idx, geo, credit, big=None):
     im.save(path)
 
 
+SUB_Y = 1140  # centre of the small gap between facecam (ends 1130) and gameplay (starts 1150)
+
+
+def add_subs(e, out, parts, cur):
+    """Subtitles: e['subs'] = [[t0, t1, 'TEXT'], ...] (seconds into the entry). Returns (extra ffmpeg inputs, last label)."""
+    extra = []
+    k = 2
+    for i, (t0, t1, text) in enumerate(e.get("subs") or []):
+        im = Image.new("RGBA", (W, 150), (0, 0, 0, 0))
+        art.paste_center(im, txt(text.upper(), 66, "#ffffff", TITLE_FONT, 10, 1030), W / 2, 75)
+        pth = out[:-4] + f"_sub{i}.png"
+        im.save(pth)
+        extra += ["-loop", "1", "-i", pth]
+        nxt = f"[sb{i}]"
+        parts.append(f"{cur}[{k}:v]overlay=0:{SUB_Y - 75}:enable='between(t,{t0},{t1})'{nxt}")
+        cur = nxt
+        k += 1
+    return extra, cur
+
+
 def run(cmd):
     r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if r.returncode:
@@ -145,8 +165,10 @@ def segment(ep, e, idx, out, big=None, sheet=None):
         parts.append(f"[s1]{gexpr},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=34:3,eq=brightness=-0.28[bg]")
         parts.append(f"[s3]{gexpr},scale={gw}:{gh}:force_original_aspect_ratio=increase,crop={gw}:{gh},setsar=1[gm]")
         parts.append(f"[bg][gm]overlay={gx}:{gy}[v2]")
-        parts.append("[v2][1:v]overlay=0:0[vo]")
-        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", str(e.get("start", 0)), "-i", clip, "-loop", "1", "-i", ov, "-filter_complex", fix_split(parts), "-map", "[vo]"]
+        parts.append("[v2][1:v]overlay=0:0[vz]")
+        extra, last = add_subs(e, out, parts, "[vz]")
+        parts.append(f"{last}null[vo]")
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", str(e.get("start", 0)), "-i", clip, "-loop", "1", "-i", ov] + extra + ["-filter_complex", fix_split(parts), "-map", "[vo]"]
         if sheet:
             cmd += ["-ss", f"{e['len'] / 2:.2f}", "-frames:v", "1", sheet]
         else:
@@ -171,8 +193,10 @@ def segment(ep, e, idx, out, big=None, sheet=None):
         parts.append(f"[s4]{cexpr},scale={cw}:{ch},setsar=1[ct]")
         parts.append(f"{cur}[ct]overlay={cx}:{cy}[v3]")
         cur = "[v3]"
-    parts.append(f"{cur}[1:v]overlay=0:0[vo]")
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", str(e.get("start", 0)), "-i", clip, "-loop", "1", "-i", ov, "-filter_complex", fix_split(parts), "-map", "[vo]"]
+    parts.append(f"{cur}[1:v]overlay=0:0[vz]")
+    extra, last = add_subs(e, out, parts, "[vz]")
+    parts.append(f"{last}null[vo]")
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", str(e.get("start", 0)), "-i", clip, "-loop", "1", "-i", ov] + extra + ["-filter_complex", fix_split(parts), "-map", "[vo]"]
     if sheet:
         cmd += ["-ss", f"{e['len'] / 2:.2f}", "-frames:v", "1", sheet]
     else:
