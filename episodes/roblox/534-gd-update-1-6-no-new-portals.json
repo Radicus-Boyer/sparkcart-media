@@ -1,0 +1,133 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 534,
+ "slug": "534-gd-update-1-6-no-new-portals",
+ "file": "534 Geometry Dash 1.6 Was the Last Update With No New Portals.mp4",
+ "target": 0,
+ "accent": "#ff1744",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone"
+ },
+ "lines": [
+  {
+   "t": "Geometry Dash one point six was the last big update to add no new portals.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; JB (YouTube)",
+     "clip": "gd56-16-a.mp4",
+     "start": 0.0
+    },
+    "big": "[UPDATE 1.6]\nNO NEW PORTALS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It came out on March twenty fifth, 2014, for Android and iOS.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; JB (YouTube)",
+     "clip": "gd56-16-c.mp4",
+     "start": 0.0
+    },
+    "big": "[MAR 25, 2014]\nANDROID + IOS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It was also the first update to add more than one main level.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; JB (YouTube)",
+     "clip": "gd56-16-b.mp4",
+     "start": 0.0
+    },
+    "big": "[FIRST]\nMORE THAN 1 LEVEL",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Those two levels were Electroman Adventures and Clubstep.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; JB (YouTube)",
+     "clip": "gd56-16-a.mp4",
+     "start": 7.0
+    },
+    "big": "[NEW LEVELS]\nCLUBSTEP",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Did you ever beat Clubstep?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; JB (YouTube)",
+     "clip": "gd56-16-b.mp4",
+     "start": 7.0
+    },
+    "big": "BEAT\nCLUBSTEP?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; JB (YouTube)",
+     "clip": "gd56-16-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

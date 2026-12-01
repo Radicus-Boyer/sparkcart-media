@@ -1,0 +1,133 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 527,
+ "slug": "527-gd-update-2-0-two-levels",
+ "file": "527 Geometry Dash 2.0 Added Two Main Levels at Once.mp4",
+ "target": 0,
+ "accent": "#ff9100",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone"
+ },
+ "lines": [
+  {
+   "t": "Geometry Dash two point oh added two new main levels at the same time.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD; GuitarHeroStyles (YouTube)",
+     "clip": "gd56-20-a.mp4",
+     "start": 0.0
+    },
+    "big": "[UPDATE 2.0]\nTWO LEVELS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Geometrical Dominator and Deadlocked came out on August twenty sixth, 2015.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD; GuitarHeroStyles (YouTube)",
+     "clip": "gd56-20-b.mp4",
+     "start": 0.0
+    },
+    "big": "[AUG 26, 2015]\nDOMINATOR + DEADLOCKED",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It also added user coins, friends, messaging, and a secret vault.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD; GuitarHeroStyles (YouTube)",
+     "clip": "gd56-20-c.mp4",
+     "start": 0.0
+    },
+    "big": "[ALSO ADDED]\nUSER COINS + VAULT",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "The editor got a huge upgrade too, with many new tools for creators.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD; GuitarHeroStyles (YouTube)",
+     "clip": "gd56-20-a.mp4",
+     "start": 7.0
+    },
+    "big": "[EDITOR]\nHUGE UPGRADE",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Which two point oh level was harder for you?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD; GuitarHeroStyles (YouTube)",
+     "clip": "gd56-20-b.mp4",
+     "start": 7.0
+    },
+    "big": "HARDER\nFOR YOU?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD; GuitarHeroStyles (YouTube)",
+     "clip": "gd56-20-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

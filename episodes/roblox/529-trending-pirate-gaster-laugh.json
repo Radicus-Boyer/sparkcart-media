@@ -1,0 +1,128 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 529,
+ "slug": "529-trending-pirate-gaster-laugh",
+ "file": "529 The Pirate Gaster Meme Explained.mp4",
+ "target": 0,
+ "accent": "#ff6d00",
+ "voice": "am_fenrir",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ff6d00",
+  "cy": 1470
+ },
+ "pron": {
+  "Kwebbelkop": "Kweb-bel-kop",
+  "Gaster": "Gas-ter"
+ },
+ "lines": [
+  {
+   "t": "The Pirate Gaster meme blew up in July 2026.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Man music; crown-edit; Xeden Audio (YouTube)",
+     "clip": "tr56-pg-a.mp4",
+     "start": 0.0
+    },
+    "big": "PIRATE\nGASTER",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "It actually started going around in late 2025.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Man music; crown-edit; Xeden Audio (YouTube)",
+     "clip": "tr56-pg-c.mp4",
+     "start": 0.0
+    },
+    "big": "STARTED\nLATE 2025",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Its laugh became linked to the YouTuber Kwebbelkop.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Man music; crown-edit; Xeden Audio (YouTube)",
+     "clip": "tr56-pg-b.mp4",
+     "start": 0.0
+    },
+    "big": "THE LAUGH\nKWEBBELKOP",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "That tied it to goofy pictures of Kwebbelkop and his big hair.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Man music; crown-edit; Xeden Audio (YouTube)",
+     "clip": "tr56-pg-a.mp4",
+     "start": 5.0
+    },
+    "big": "GOOFY\nBIG HAIR EDITS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Did this one make you laugh?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Man music; crown-edit; Xeden Audio (YouTube)",
+     "clip": "tr56-pg-b.mp4",
+     "start": 7.0
+    },
+    "big": "MAKE YOU\nLAUGH?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Man music; crown-edit; Xeden Audio (YouTube)",
+     "clip": "tr56-pg-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

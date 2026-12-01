@@ -1,0 +1,133 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 531,
+ "slug": "531-gd-update-2-2-seven-year-wait",
+ "file": "531 Geometry Dash 2.2 Came After a Seven Year Wait.mp4",
+ "target": 0,
+ "accent": "#d500f9",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone"
+ },
+ "lines": [
+  {
+   "t": "Geometry Dash two point two finally arrived after a seven year wait.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD; GuitarHeroStyles (YouTube)",
+     "clip": "gd56-22-a.mp4",
+     "start": 0.0
+    },
+    "big": "[UPDATE 2.2]\n7 YEAR WAIT",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It launched on December nineteenth, 2023, on mobile and on Steam.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD; GuitarHeroStyles (YouTube)",
+     "clip": "gd56-22-c.mp4",
+     "start": 0.0
+    },
+    "big": "[DEC 19, 2023]\nMOBILE + STEAM",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It added a main level called Dash, and the new Swing game mode.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD; GuitarHeroStyles (YouTube)",
+     "clip": "gd56-22-b.mp4",
+     "start": 0.0
+    },
+    "big": "[NEW]\nDASH + SWING",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "On Steam, it instantly quintupled the game's previous player record.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD; GuitarHeroStyles (YouTube)",
+     "clip": "gd56-22-a.mp4",
+     "start": 7.0
+    },
+    "big": "[STEAM]\nPLAYER RECORD x5",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Is Swing your favorite game mode?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD; GuitarHeroStyles (YouTube)",
+     "clip": "gd56-22-b.mp4",
+     "start": 7.0
+    },
+    "big": "FAVORITE\nGAME MODE?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD; GuitarHeroStyles (YouTube)",
+     "clip": "gd56-22-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

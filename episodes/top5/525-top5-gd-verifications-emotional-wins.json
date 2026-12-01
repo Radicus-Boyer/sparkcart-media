@@ -1,0 +1,225 @@
+{
+ "preset": "top5",
+ "num": 525,
+ "slug": "525-top5-gd-verifications-emotional-wins",
+ "file": "525 Top 5 Geometry Dash Verifications With The Most Emotional Wins.mp4",
+ "title": "TOP 5 GD VERIFICATIONS\nMOST EMOTIONAL WINS",
+ "accent": "#ff3d71",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#1 Kenos - 952 attempts",
+   "clip": "s56k-knc.mp4",
+   "start": 5,
+   "len": 30,
+   "face": [
+    0,
+    0.7,
+    0.22,
+    0.3
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Kcite (YouTube)",
+   "subs": [
+    [
+     8,
+     11.5,
+     "CHAT: GO GO GO"
+    ],
+    [
+     12,
+     16,
+     "LEVEL VERIFIED!"
+    ],
+    [
+     19,
+     27,
+     "952 ATTEMPTS"
+    ]
+   ]
+  },
+  {
+   "label": "#2 Flamewall - 49 attempts",
+   "clip": "s56j-flm.mp4",
+   "start": 0,
+   "len": 28,
+   "face": [
+    0,
+    0.72,
+    0.2,
+    0.28
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Cuatrocientos (YouTube)",
+   "subs": [
+    [
+     5.5,
+     9.5,
+     "99.51 PERCENT"
+    ],
+    [
+     11,
+     15,
+     "LEVEL COMPLETE!"
+    ],
+    [
+     18,
+     26,
+     "49 ATTEMPTS"
+    ]
+   ]
+  },
+  {
+   "label": "#3 Orbit - 45 attempts",
+   "clip": "s56k-orb.mp4",
+   "start": 12,
+   "len": 28,
+   "face": [
+    0,
+    0.66,
+    0.23,
+    0.34
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Zoink (YouTube)",
+   "subs": [
+    [
+     10,
+     14.5,
+     "LEVEL COMPLETE!"
+    ],
+    [
+     17,
+     26,
+     "45 ATTEMPTS"
+    ]
+   ]
+  },
+  {
+   "label": "#4 Artemis 13 - 60 attempts",
+   "clip": "t5h-art.mp4",
+   "start": 16,
+   "len": 30,
+   "face": [
+    0.69,
+    0.68,
+    0.31,
+    0.32
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "chat": [
+    0.78,
+    0.2,
+    0.2,
+    0.45
+   ],
+   "credit": "Zoink (YouTube)",
+   "subs": [
+    [
+     7.2,
+     9.6,
+     "YES!"
+    ],
+    [
+     9.6,
+     12,
+     "LET'S GO! COME ON!"
+    ],
+    [
+     13.2,
+     15.5,
+     "I NEEDED THAT."
+    ],
+    [
+     25.2,
+     28.8,
+     "I'M OKAY."
+    ]
+   ]
+  },
+  {
+   "label": "#5 Grief - Doggie",
+   "clip": "t5g-grf.mp4",
+   "start": 14,
+   "len": 30,
+   "face": [
+    0,
+    0.68,
+    0.27,
+    0.32
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Doggie (YouTube)",
+   "subs": [
+    [
+     9.6,
+     12,
+     "OH MY GOD, I'M TERRIFIED!"
+    ],
+    [
+     14.4,
+     16.8,
+     "BRO, I VERIFIED IT."
+    ],
+    [
+     19.2,
+     21.6,
+     "OH MY GOD."
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "say": "Which win hit hardest? Help a small creator hit 1000 subs by Christmas!",
+  "big": "HIT HARDEST?",
+  "clip": "t5g-grf.mp4",
+  "start": 36,
+  "len": 5,
+  "face": [
+   0,
+   0.68,
+   0.27,
+   0.32
+  ],
+  "game": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "credit": "Doggie (YouTube)",
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH WIN HIT HARDEST?"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 532,
+ "slug": "532-roblox-80-percent-top-100-use-ai",
+ "file": "532 Over 80 Percent of Roblox's Top 100 Games Used AI.mp4",
+ "target": 0,
+ "accent": "#76ff03",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#76ff03",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks"
+ },
+ "lines": [
+  {
+   "t": "More than eighty percent of Roblox's top one hundred games used AI tools to build.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Foltyn; KTG Gaming; Bemmy (YouTube)",
+     "clip": "rb56-ai-a.mp4",
+     "start": 0.0
+    },
+    "big": "80%+ USED AI",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "TOP 100 GAMES"
+   }
+  },
+  {
+   "t": "That comes from Roblox's third quarter report, ranked by hours played.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Foltyn; KTG Gaming; Bemmy (YouTube)",
+     "clip": "rb56-ai-c.mp4",
+     "start": 0.0
+    },
+    "big": "Q3 2026\nREPORT",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Two games made almost entirely with AI reached the top twenty by players online.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Foltyn; KTG Gaming; Bemmy (YouTube)",
+     "clip": "rb56-ai-b.mp4",
+     "start": 0.0
+    },
+    "big": "2 GAMES\nIN THE TOP 20",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "They were Break and Steal an Egg, and Huss Valley.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Foltyn; KTG Gaming; Bemmy (YouTube)",
+     "clip": "rb56-ai-a.mp4",
+     "start": 7.0
+    },
+    "big": "BREAK AND\nSTEAL AN EGG",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Would you play an AI made game?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Foltyn; KTG Gaming; Bemmy (YouTube)",
+     "clip": "rb56-ai-b.mp4",
+     "start": 7.0
+    },
+    "big": "PLAY AN\nAI GAME?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Foltyn; KTG Gaming; Bemmy (YouTube)",
+     "clip": "rb56-ai-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}

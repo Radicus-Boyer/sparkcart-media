@@ -1,0 +1,133 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 526,
+ "slug": "526-gd-update-1-8-dual-mode",
+ "file": "526 Geometry Dash 1.8 Added Dual Mode and Hexagon Force.mp4",
+ "target": 0,
+ "accent": "#00e676",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone"
+ },
+ "lines": [
+  {
+   "t": "Geometry Dash update one point eight added dual mode, where you control two icons at once.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD (YouTube)",
+     "clip": "gd56-18-a.mp4",
+     "start": 0.0
+    },
+    "big": "[UPDATE 1.8]\nDUAL MODE",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It came out on August seventh, 2014, and brought a new level called Hexagon Force.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD (YouTube)",
+     "clip": "gd56-18-c.mp4",
+     "start": 0.0
+    },
+    "big": "[AUG 7, 2014]\nHEXAGON FORCE",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "The same update added slopes, and let you play test your levels right inside the editor.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD (YouTube)",
+     "clip": "gd56-18-b.mp4",
+     "start": 0.0
+    },
+    "big": "[ALSO ADDED]\nSLOPES + PLAYTEST",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "You could even make two player levels to play on the same device.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD (YouTube)",
+     "clip": "gd56-18-a.mp4",
+     "start": 7.0
+    },
+    "big": "[NEW]\n2 PLAYER LEVELS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "What is your favorite dual mode level?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD (YouTube)",
+     "clip": "gd56-18-b.mp4",
+     "start": 7.0
+    },
+    "big": "FAVORITE\nDUAL LEVEL?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Nexus GD (YouTube)",
+     "clip": "gd56-18-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

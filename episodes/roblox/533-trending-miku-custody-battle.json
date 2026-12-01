@@ -1,0 +1,129 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 533,
+ "slug": "533-trending-miku-custody-battle",
+ "file": "533 The Hatsune Miku Custody Battle Meme Explained.mp4",
+ "target": 0,
+ "accent": "#00e5ff",
+ "voice": "am_puck",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#00e5ff",
+  "cy": 1470
+ },
+ "pron": {
+  "Hatsune": "Hot-soo-neh",
+  "Miku": "Mee-koo",
+  "Vocaloid": "Voh-ka-loid"
+ },
+ "lines": [
+  {
+   "t": "The Hatsune Miku Custody Battle meme came from the 2026 World Cup.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MarvyMiku (YouTube)",
+     "clip": "tr56-mk-a.mp4",
+     "start": 0.0
+    },
+    "big": "MIKU\nCUSTODY BATTLE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "WORLD CUP MEME"
+   }
+  },
+  {
+   "t": "It treated each match like a battle for custody of a Vocaloid.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MarvyMiku (YouTube)",
+     "clip": "tr56-mk-c.mp4",
+     "start": 0.0
+    },
+    "big": "EACH GAME\nA CUSTODY FIGHT",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Know Your Meme says it placed fourth in July's Meme of the Month vote.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MarvyMiku (YouTube)",
+     "clip": "tr56-mk-b.mp4",
+     "start": 0.0
+    },
+    "big": "4TH PLACE\nJULY 2026",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "It took about seven and a half percent of the votes.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MarvyMiku (YouTube)",
+     "clip": "tr56-mk-a.mp4",
+     "start": 5.0
+    },
+    "big": "7.5%\nOF THE VOTES",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Which team should get custody?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MarvyMiku (YouTube)",
+     "clip": "tr56-mk-b.mp4",
+     "start": 7.0
+    },
+    "big": "WHICH TEAM\nWINS MIKU?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MarvyMiku (YouTube)",
+     "clip": "tr56-mk-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

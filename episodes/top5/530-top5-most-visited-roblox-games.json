@@ -1,0 +1,144 @@
+{
+ "preset": "top5",
+ "num": 530,
+ "slug": "530-top5-most-visited-roblox-games",
+ "file": "530 Top 5 Most Visited Roblox Games of All Time.mp4",
+ "title": "TOP 5 MOST VISITED\nROBLOX GAMES",
+ "accent": "#00b0ff",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#1 Brookhaven - 80B+ visits",
+   "clip": "s56r-bh.mp4",
+   "start": 0,
+   "len": 24,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "DJHatesGames (YouTube)",
+   "subs": [
+    [
+     1,
+     6,
+     "80 BILLION+ VISITS"
+    ],
+    [
+     14,
+     20,
+     "MOST VISITED ON ROBLOX"
+    ]
+   ]
+  },
+  {
+   "label": "#2 Steal a Brainrot - 60B+ visits",
+   "clip": "s56r-sab.mp4",
+   "start": 4,
+   "len": 24,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Dope Gameplay (YouTube)",
+   "subs": [
+    [
+     1,
+     6,
+     "60 BILLION+ VISITS"
+    ]
+   ]
+  },
+  {
+   "label": "#3 Blox Fruits - 55B+ visits",
+   "clip": "s56r-bf.mp4",
+   "start": 2,
+   "len": 24,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "FoltynPlays (YouTube)",
+   "subs": [
+    [
+     1,
+     6,
+     "55 BILLION+ VISITS"
+    ]
+   ]
+  },
+  {
+   "label": "#4 Adopt Me - 35B+ visits",
+   "clip": "s56r-am.mp4",
+   "start": 4,
+   "len": 24,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Alaska Violet (YouTube)",
+   "subs": [
+    [
+     1,
+     6,
+     "35 BILLION+ VISITS"
+    ]
+   ]
+  },
+  {
+   "label": "#5 Tower of Hell - 25B+ visits",
+   "clip": "s56r-toh.mp4",
+   "start": 4,
+   "len": 24,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Grave (YouTube)",
+   "subs": [
+    [
+     1,
+     6,
+     "25 BILLION+ VISITS"
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "say": "Which one have you played the most? Help a small creator hit 1000 subs by Christmas!",
+  "big": "PLAYED MOST?",
+  "clip": "s56r-bh.mp4",
+  "start": 28,
+  "len": 5,
+  "solo": true,
+  "game": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "credit": "DJHatesGames (YouTube)",
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH DO YOU PLAY MOST?"
+   ]
+  ]
+ }
+}
