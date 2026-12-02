@@ -1,0 +1,127 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 542,
+ "slug": "542-roblox-reality-ai-upscaler",
+ "file": "542 Roblox Is Building an AI Photorealism Upscaler.mp4",
+ "target": 0,
+ "accent": "#76ff03",
+ "voice": "am_fenrir",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#76ff03",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks"
+ },
+ "lines": [
+  {
+   "t": "Roblox is building an AI upscaler called Roblox Reality.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: BachaBlox; Laughability; FoltynPlays (YouTube)",
+     "clip": "rb57-re-a.mp4",
+     "start": 0.0
+    },
+    "big": "ROBLOX\nREALITY",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "AI UPSCALER"
+   }
+  },
+  {
+   "t": "It turns blocky Roblox games into photorealistic ones.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: BachaBlox; Laughability; FoltynPlays (YouTube)",
+     "clip": "rb57-re-c.mp4",
+     "start": 0.0
+    },
+    "big": "BLOCKY TO\nPHOTOREAL",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Roblox says a first version could launch in late 2026 or early 2027.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: BachaBlox; Laughability; FoltynPlays (YouTube)",
+     "clip": "rb57-re-b.mp4",
+     "start": 0.0
+    },
+    "big": "LATE 2026\nOR EARLY 2027",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "The CEO says three people could build a photorealistic game in one week.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: BachaBlox; Laughability; FoltynPlays (YouTube)",
+     "clip": "rb57-re-a.mp4",
+     "start": 7.0
+    },
+    "big": "3 PEOPLE\n1 WEEK",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Would you play photorealistic Roblox?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: BachaBlox; Laughability; FoltynPlays (YouTube)",
+     "clip": "rb57-re-b.mp4",
+     "start": 7.0
+    },
+    "big": "PLAY\nPHOTOREAL?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: BachaBlox; Laughability; FoltynPlays (YouTube)",
+     "clip": "rb57-re-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}

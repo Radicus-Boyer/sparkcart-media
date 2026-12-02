@@ -1,0 +1,130 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 538,
+ "slug": "538-trending-la-peace-meme",
+ "file": "538 The La Peace Meme Explained.mp4",
+ "target": 0,
+ "accent": "#ffd600",
+ "voice": "am_puck",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffd600",
+  "cy": 1470
+ },
+ "pron": {
+  "Cenat": "Sen-ay",
+  "IShowSpeed": "I Show Speed",
+  "lapis": "lap-iss",
+  "lazuli": "laz-you-lee"
+ },
+ "lines": [
+  {
+   "t": "La Peace is a meme that comes from Kai Cenat saying the word lapis wrong.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: budgetz; Speed Finds; Ya BegituLive (YouTube)",
+     "clip": "tr57-lp-a.mp4",
+     "start": 0.0
+    },
+    "big": "LA PEACE\nMEME",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "IShowSpeed found a block in Minecraft that he thought was diamonds.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: budgetz; Speed Finds; Ya BegituLive (YouTube)",
+     "clip": "tr57-lp-c.mp4",
+     "start": 0.0
+    },
+    "big": "SPEED FOUND\nDIAMONDS?",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Kai said it was lapis, but said it as la peace, and Speed asked if it was Greek.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: budgetz; Speed Finds; Ya BegituLive (YouTube)",
+     "clip": "tr57-lp-b.mp4",
+     "start": 0.0
+    },
+    "big": "IT'S\nLA PEACE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "An edit of the clip passed four million views in five days, then took second place for August's Meme of the Month.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: budgetz; Speed Finds; Ya BegituLive (YouTube)",
+     "clip": "tr57-lp-a.mp4",
+     "start": 5.0
+    },
+    "big": "4.2M VIEWS\n5 DAYS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Do you say lapis or la peace?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: budgetz; Speed Finds; Ya BegituLive (YouTube)",
+     "clip": "tr57-lp-b.mp4",
+     "start": 7.0
+    },
+    "big": "LAPIS OR\nLA PEACE?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: budgetz; Speed Finds; Ya BegituLive (YouTube)",
+     "clip": "tr57-lp-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

@@ -1,0 +1,128 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 537,
+ "slug": "537-roblox-plus-pays-creators",
+ "file": "537 Roblox Plus Pays Creators for Private Server Time.mp4",
+ "target": 0,
+ "accent": "#00b0ff",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#00b0ff",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks",
+  "Robux": "Row-bucks"
+ },
+ "lines": [
+  {
+   "t": "Roblox Plus pays creators when subscribers spend time in paid private servers.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Insightspeep; highlywanted; ItzVexo (YouTube)",
+     "clip": "rb57-pl-a.mp4",
+     "start": 0.0
+    },
+    "big": "ROBLOX PLUS\nPAYS CREATORS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "4.99 A MONTH"
+   }
+  },
+  {
+   "t": "It launched on April thirtieth, 2026, for four ninety nine a month.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Insightspeep; highlywanted; ItzVexo (YouTube)",
+     "clip": "rb57-pl-c.mp4",
+     "start": 0.0
+    },
+    "big": "LAUNCHED\nAPRIL 30, 2026",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Creators earn up to one hundred Robux per subscriber who plays sixty minutes in thirty days.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Insightspeep; highlywanted; ItzVexo (YouTube)",
+     "clip": "rb57-pl-b.mp4",
+     "start": 0.0
+    },
+    "big": "UP TO 100\nROBUX EACH",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "It replaced Roblox Premium, and gives subscribers free private servers.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Insightspeep; highlywanted; ItzVexo (YouTube)",
+     "clip": "rb57-pl-a.mp4",
+     "start": 7.0
+    },
+    "big": "REPLACED\nPREMIUM",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Would you pay for Roblox Plus?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Insightspeep; highlywanted; ItzVexo (YouTube)",
+     "clip": "rb57-pl-b.mp4",
+     "start": 7.0
+    },
+    "big": "PAY FOR\nROBLOX PLUS?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Insightspeep; highlywanted; ItzVexo (YouTube)",
+     "clip": "rb57-pl-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}

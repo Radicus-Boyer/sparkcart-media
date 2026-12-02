@@ -1,0 +1,127 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 543,
+ "slug": "543-trending-great-fandom-truce",
+ "file": "543 The Great Fandom Truce of 2026 Explained.mp4",
+ "target": 0,
+ "accent": "#ff4081",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ff4081",
+  "cy": 1470
+ },
+ "pron": {
+  "Hazbin": "Haz-bin"
+ },
+ "lines": [
+  {
+   "t": "The Great Fandom Truce of 2026 united rival fandoms against one movie.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Firey The Multifandom Guy; Viltrum Panther (YouTube)",
+     "clip": "tr57-ft-a.mp4",
+     "start": 0.0
+    },
+    "big": "FANDOM\nTRUCE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "It started in August 2026, after the 2025 Australian film Lesbian Space Princess went viral.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Firey The Multifandom Guy; Viltrum Panther (YouTube)",
+     "clip": "tr57-ft-c.mp4",
+     "start": 0.0
+    },
+    "big": "STARTED\nAUGUST 2026",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Fans of normally rival fandoms posted their characters teaming up against it.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Firey The Multifandom Guy; Viltrum Panther (YouTube)",
+     "clip": "tr57-ft-b.mp4",
+     "start": 0.0
+    },
+    "big": "RIVALS\nTEAM UP",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Know Your Meme named it August's Meme of the Month.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Firey The Multifandom Guy; Viltrum Panther (YouTube)",
+     "clip": "tr57-ft-a.mp4",
+     "start": 5.0
+    },
+    "big": "MEME OF\nTHE MONTH",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Which fandom would you team up with?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Firey The Multifandom Guy; Viltrum Panther (YouTube)",
+     "clip": "tr57-ft-b.mp4",
+     "start": 7.0
+    },
+    "big": "TEAM UP\nWITH WHO?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Firey The Multifandom Guy; Viltrum Panther (YouTube)",
+     "clip": "tr57-ft-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

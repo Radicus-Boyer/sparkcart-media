@@ -1,0 +1,139 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 539,
+ "slug": "539-gd-erebus-40803-attempts",
+ "file": "539 Geometry Dash Erebus Took 40803 Attempts to Verify.mp4",
+ "target": 0,
+ "accent": "#ff1744",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "Erebus": "Error-bus",
+  "BoldStep": "Bold step",
+  "ILRELL": "I L R E L L",
+  "Rustam": "Roostam",
+  "Zobros": "Zo-bros",
+  "Sakupen": "Sa-koo-pen"
+ },
+ "lines": [
+  {
+   "t": "The Geometry Dash level Erebus took one player forty thousand eight hundred and three attempts to verify.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Just a GD player; BoldStep (YouTube)",
+     "clip": "gd57-er-a.mp4",
+     "start": 0.0
+    },
+    "big": "[EREBUS]\n40,803 ATTEMPTS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "BoldStep finally verified it in 2017, after more than three months.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Just a GD player; BoldStep (YouTube)",
+     "clip": "gd57-er-c.mp4",
+     "start": 0.0
+    },
+    "big": "[2017]\n3+ MONTHS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Erebus was made by Rustam and ILRELL, and was one of the hardest Demons at the time.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Just a GD player; BoldStep (YouTube)",
+     "clip": "gd57-er-b.mp4",
+     "start": 0.0
+    },
+    "big": "[BY RUSTAM\n+ ILRELL]",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It is the twenty fifth level to ever hold the top spot on the Demon list.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Just a GD player; BoldStep (YouTube)",
+     "clip": "gd57-er-a.mp4",
+     "start": 7.0
+    },
+    "big": "[DEMON LIST]\n25TH FORMER #1",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Would you grind forty thousand attempts?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Just a GD player; BoldStep (YouTube)",
+     "clip": "gd57-er-b.mp4",
+     "start": 7.0
+    },
+    "big": "GRIND\n40,000?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Just a GD player; BoldStep (YouTube)",
+     "clip": "gd57-er-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

@@ -1,0 +1,215 @@
+{
+ "preset": "top5",
+ "num": 535,
+ "slug": "535-top5-gd-verifications-by-attempts",
+ "file": "535 Top 5 Geometry Dash Verifications by Attempts.mp4",
+ "title": "TOP 5 GD VERIFICATIONS\nBY ATTEMPTS",
+ "accent": "#ff9100",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#1 xo - 451 attempts",
+   "clip": "s57d-xo.mp4",
+   "start": 0,
+   "len": 24,
+   "face": [
+    0,
+    0.72,
+    0.2,
+    0.28
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "npesta (YouTube)",
+   "subs": [
+    [
+     0.3,
+     3,
+     "FINAL SECONDS"
+    ],
+    [
+     3,
+     9,
+     "LEVEL COMPLETE!"
+    ],
+    [
+     10,
+     20,
+     "451 ATTEMPTS"
+    ]
+   ]
+  },
+  {
+   "label": "#2 WOW - 247 attempts",
+   "clip": "s57e-wow.mp4",
+   "start": 0,
+   "len": 26,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "npesta (YouTube)",
+   "subs": [
+    [
+     1,
+     6,
+     "ALMOST THERE"
+    ],
+    [
+     7,
+     13,
+     "LEVEL COMPLETE!"
+    ],
+    [
+     14,
+     25,
+     "247 ATTEMPTS"
+    ]
+   ]
+  },
+  {
+   "label": "#3 Unearthed - 15 attempts",
+   "clip": "s57e-unea.mp4",
+   "start": 14,
+   "len": 26,
+   "face": [
+    0,
+    0.72,
+    0.2,
+    0.28
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "npesta (YouTube)",
+   "subs": [
+    [
+     2,
+     8,
+     "FINAL STRETCH"
+    ],
+    [
+     10,
+     16,
+     "LEVEL COMPLETE!"
+    ],
+    [
+     17,
+     25,
+     "15 ATTEMPTS"
+    ]
+   ]
+  },
+  {
+   "label": "#4 Bang Gang - 14 attempts",
+   "clip": "s57c-bang.mp4",
+   "start": 8,
+   "len": 28,
+   "face": [
+    0,
+    0.7,
+    0.22,
+    0.3
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "chat": [
+    0.8,
+    0.15,
+    0.2,
+    0.6
+   ],
+   "credit": "Technical (YouTube)",
+   "subs": [
+    [
+     3,
+     9,
+     "FINAL SECTION"
+    ],
+    [
+     10,
+     16,
+     "LEVEL VERIFIED!"
+    ],
+    [
+     17,
+     27,
+     "14 ATTEMPTS"
+    ]
+   ]
+  },
+  {
+   "label": "#5 Deimos - 5 attempts",
+   "clip": "s57d-deim.mp4",
+   "start": 8,
+   "len": 28,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "npesta (YouTube)",
+   "subs": [
+    [
+     2,
+     7,
+     "FINAL JUMPS"
+    ],
+    [
+     8,
+     14,
+     "LEVEL COMPLETE!"
+    ],
+    [
+     15,
+     27,
+     "5 ATTEMPTS"
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "say": "Which grind would you try? Help a small creator hit 1000 subs by Christmas!",
+  "big": "WHICH GRIND?",
+  "clip": "s57c-bang.mp4",
+  "start": 22,
+  "len": 5,
+  "face": [
+   0,
+   0.7,
+   0.22,
+   0.3
+  ],
+  "game": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "credit": "Technical (YouTube)",
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH GRIND WOULD YOU TRY?"
+   ]
+  ]
+ }
+}

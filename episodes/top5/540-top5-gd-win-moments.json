@@ -1,0 +1,200 @@
+{
+ "preset": "top5",
+ "num": 540,
+ "slug": "540-top5-gd-win-moments",
+ "file": "540 Top 5 Geometry Dash Win Moments.mp4",
+ "title": "TOP 5 GD\nWIN MOMENTS",
+ "accent": "#00e676",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#1 Injury - Doggie",
+   "clip": "s57a-inj.mp4",
+   "start": 14,
+   "len": 28,
+   "face": [
+    0,
+    0.7,
+    0.22,
+    0.3
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Doggie (YouTube)",
+   "subs": [
+    [
+     3,
+     12,
+     "FINAL JUMPS!"
+    ],
+    [
+     13,
+     22,
+     "LEVEL COMPLETE!"
+    ]
+   ]
+  },
+  {
+   "label": "#2 Cycles X - 1 attempt",
+   "clip": "s57c-cyc.mp4",
+   "start": 0,
+   "len": 22,
+   "face": [
+    0.72,
+    0,
+    0.28,
+    0.45
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "chat": [
+    0.82,
+    0.3,
+    0.18,
+    0.4
+   ],
+   "credit": "Vortrox (YouTube)",
+   "subs": [
+    [
+     1,
+     7,
+     "LEVEL COMPLETE!"
+    ],
+    [
+     8,
+     18,
+     "ON ATTEMPT 1"
+    ]
+   ]
+  },
+  {
+   "label": "#3 Extremegeist - 2 attempts",
+   "clip": "s57d-geist.mp4",
+   "start": 22,
+   "len": 28,
+   "face": [
+    0.74,
+    0.72,
+    0.26,
+    0.28
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Vortrox LIVE (YouTube)",
+   "subs": [
+    [
+     3,
+     12,
+     "FINAL SECTION"
+    ],
+    [
+     13,
+     20,
+     "LEVEL COMPLETE!"
+    ],
+    [
+     21,
+     27,
+     "ONLY 2 ATTEMPTS"
+    ]
+   ]
+  },
+  {
+   "label": "#4 Altered Ascent - npesta",
+   "clip": "s57d-alt.mp4",
+   "start": 24,
+   "len": 30,
+   "face": [
+    0,
+    0.7,
+    0.22,
+    0.3
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "npesta (YouTube)",
+   "subs": [
+    [
+     4,
+     15,
+     "FINAL SECTION"
+    ],
+    [
+     16,
+     26,
+     "LEVEL COMPLETE!"
+    ]
+   ]
+  },
+  {
+   "label": "#5 Thinking Space II - Trick",
+   "clip": "s57e-trick.mp4",
+   "start": 38,
+   "len": 26,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Trick (YouTube)",
+   "subs": [
+    [
+     3,
+     11,
+     "FINAL STRETCH"
+    ],
+    [
+     12,
+     22,
+     "LEVEL COMPLETE!"
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "say": "Which win was the cleanest? Help a small creator hit 1000 subs by Christmas!",
+  "big": "CLEANEST WIN?",
+  "clip": "s57a-inj.mp4",
+  "start": 42,
+  "len": 5,
+  "face": [
+   0,
+   0.7,
+   0.22,
+   0.3
+  ],
+  "game": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "credit": "Doggie (YouTube)",
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH WIN WAS CLEANEST?"
+   ]
+  ]
+ }
+}

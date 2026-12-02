@@ -1,0 +1,139 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 544,
+ "slug": "544-gd-weekly-demon-update-2-1",
+ "file": "544 Geometry Dash Added a New Weekly Demon in Update 2.1.mp4",
+ "target": 0,
+ "accent": "#ff6d00",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "Erebus": "Error-bus",
+  "BoldStep": "Bold step",
+  "ILRELL": "I L R E L L",
+  "Rustam": "Roostam",
+  "Zobros": "Zo-bros",
+  "Sakupen": "Sa-koo-pen"
+ },
+ "lines": [
+  {
+   "t": "Geometry Dash added a Demon challenge that you can play every single week.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Hema GD; Mango (YouTube)",
+     "clip": "gd57-wd-a.mp4",
+     "start": 0.0
+    },
+    "big": "[WEEKLY DEMON]\nNEW CHALLENGE",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It arrived with update two point one, and it has its own spot in the online menu.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Hema GD; Mango (YouTube)",
+     "clip": "gd57-wd-c.mp4",
+     "start": 0.0
+    },
+    "big": "[UPDATE 2.1]\nONLINE MENU",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "The Weekly Demon is also in Geometry Dash Lite and Geometry Dash World.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Hema GD; Mango (YouTube)",
+     "clip": "gd57-wd-b.mp4",
+     "start": 0.0
+    },
+    "big": "[ALSO IN]\nLITE + WORLD",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "That makes it one of the easiest ways to try a Demon level.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Hema GD; Mango (YouTube)",
+     "clip": "gd57-wd-a.mp4",
+     "start": 7.0
+    },
+    "big": "[EVERY WEEK]\nTRY A DEMON",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Have you beaten a Weekly Demon?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Hema GD; Mango (YouTube)",
+     "clip": "gd57-wd-b.mp4",
+     "start": 7.0
+    },
+    "big": "BEAT A\nWEEKLY DEMON?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Hema GD; Mango (YouTube)",
+     "clip": "gd57-wd-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}
