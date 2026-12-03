@@ -17,25 +17,25 @@
  "clips": [
   {
    "name": "gd58-dt-a",
-   "url": "https://www.youtube.com/watch?v=gjOpxTCfZMk",
+   "url": "https://www.youtube.com/watch?v=gxV_w6zf68k",
    "backup": [],
-   "section": "*0:10-0:35",
+   "section": "*0:20-0:45",
    "cut": 0,
    "len": 13
   },
   {
    "name": "gd58-dt-b",
-   "url": "https://www.youtube.com/watch?v=zZ0EyahnB34",
+   "url": "https://www.youtube.com/watch?v=cRCSQOQflrc",
    "backup": [],
-   "section": "*0:02-0:27",
+   "section": "*0:15-0:40",
    "cut": 0,
    "len": 13
   },
   {
    "name": "gd58-dt-c",
-   "url": "https://www.youtube.com/watch?v=gjOpxTCfZMk",
+   "url": "https://www.youtube.com/watch?v=gxV_w6zf68k",
    "backup": [],
-   "section": "*3:00-3:25",
+   "section": "*1:00-1:25",
    "cut": 0,
    "len": 13
   },
@@ -99,7 +99,7 @@
    "name": "gd58-hb-b",
    "url": "https://www.youtube.com/watch?v=7DCTehuqQ4U",
    "backup": [],
-   "section": "*0:30-0:55",
+   "section": "*2:00-2:25",
    "cut": 0,
    "len": 13
   },
