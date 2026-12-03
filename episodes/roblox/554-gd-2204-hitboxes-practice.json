@@ -1,0 +1,133 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 554,
+ "slug": "554-gd-2204-hitboxes-practice",
+ "file": "554 Geometry Dash 2.204 Lets You See Hitboxes in Practice Mode.mp4",
+ "target": 0,
+ "accent": "#ff6d00",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone"
+ },
+ "lines": [
+  {
+   "t": "Geometry Dash two point two oh four lets you see your hitbox in practice mode.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GDMods; DoublePosition; subscribe (YouTube)",
+     "clip": "gd58-hb-a.mp4",
+     "start": 0.0
+    },
+    "big": "[UPDATE 2.204]\nHITBOXES",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It arrived on Steam on January twelfth, 2024.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GDMods; DoublePosition; subscribe (YouTube)",
+     "clip": "gd58-hb-c.mp4",
+     "start": 0.0
+    },
+    "big": "[JAN 2024]\nON STEAM",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It also added borderless fullscreen and an extra orb frame.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GDMods; DoublePosition; subscribe (YouTube)",
+     "clip": "gd58-hb-b.mp4",
+     "start": 0.0
+    },
+    "big": "[ALSO ADDED]\nBORDERLESS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Now you can see exactly what you clipped.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GDMods; DoublePosition; subscribe (YouTube)",
+     "clip": "gd58-hb-a.mp4",
+     "start": 7.0
+    },
+    "big": "[PRACTICE MODE]\nSEE THE HITBOX",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Do you play with hitboxes on?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GDMods; DoublePosition; subscribe (YouTube)",
+     "clip": "gd58-hb-b.mp4",
+     "start": 7.0
+    },
+    "big": "HITBOXES\nON?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GDMods; DoublePosition; subscribe (YouTube)",
+     "clip": "gd58-hb-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

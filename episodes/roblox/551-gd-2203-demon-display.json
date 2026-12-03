@@ -1,0 +1,133 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 551,
+ "slug": "551-gd-2203-demon-display",
+ "file": "551 Geometry Dash 2.203 Added a Demon Display to Profiles.mp4",
+ "target": 0,
+ "accent": "#aa00ff",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone"
+ },
+ "lines": [
+  {
+   "t": "Geometry Dash two point two oh three added an in depth Demon display to profiles.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Doggie; EricVanWilderman (YouTube)",
+     "clip": "gd58-dd-a.mp4",
+     "start": 0.0
+    },
+    "big": "[UPDATE 2.203]\nDEMON DISPLAY",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It reached Steam on January eleventh, 2024.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Doggie; EricVanWilderman (YouTube)",
+     "clip": "gd58-dd-c.mp4",
+     "start": 0.0
+    },
+    "big": "[JAN 2024]\nON STEAM",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It also added object scaling and half grid movement to the editor.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Doggie; EricVanWilderman (YouTube)",
+     "clip": "gd58-dd-b.mp4",
+     "start": 0.0
+    },
+    "big": "[EDITOR]\nNEW TOOLS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Now your Demon wins show up in detail for everyone to see.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Doggie; EricVanWilderman (YouTube)",
+     "clip": "gd58-dd-a.mp4",
+     "start": 7.0
+    },
+    "big": "[YOUR PROFILE]\nDEMON WINS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "How many Demons have you beaten?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Doggie; EricVanWilderman (YouTube)",
+     "clip": "gd58-dd-b.mp4",
+     "start": 7.0
+    },
+    "big": "DEMONS\nBEATEN?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Doggie; EricVanWilderman (YouTube)",
+     "clip": "gd58-dd-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

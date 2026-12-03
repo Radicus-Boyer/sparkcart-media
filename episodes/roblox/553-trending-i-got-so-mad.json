@@ -1,0 +1,125 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 553,
+ "slug": "553-trending-i-got-so-mad",
+ "file": "553 The I Got So Mad Trend Explained.mp4",
+ "target": 0,
+ "accent": "#ff4081",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ff4081",
+  "cy": 1470
+ },
+ "pron": {},
+ "lines": [
+  {
+   "t": "The I Got So Mad trend took over TikTok in November twenty twenty six.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: FoolyBob; Sensei KL (YouTube)",
+     "clip": "tr58-sm-a.mp4",
+     "start": 0.0
+    },
+    "big": "I GOT\nSO MAD",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "People share absurd stories about extreme things they did after losing their temper.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: FoolyBob; Sensei KL (YouTube)",
+     "clip": "tr58-sm-c.mp4",
+     "start": 0.0
+    },
+    "big": "ABSURD\nSTORIES",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Know Your Meme says the format kept growing through the middle of November.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: FoolyBob; Sensei KL (YouTube)",
+     "clip": "tr58-sm-b.mp4",
+     "start": 0.0
+    },
+    "big": "STILL\nGROWING",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "The joke is that harmless inconveniences set everyone off.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: FoolyBob; Sensei KL (YouTube)",
+     "clip": "tr58-sm-a.mp4",
+     "start": 5.0
+    },
+    "big": "HARMLESS\nTRIGGERS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "What made you the maddest?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: FoolyBob; Sensei KL (YouTube)",
+     "clip": "tr58-sm-b.mp4",
+     "start": 7.0
+    },
+    "big": "WHAT MADE\nYOU MAD?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: FoolyBob; Sensei KL (YouTube)",
+     "clip": "tr58-sm-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

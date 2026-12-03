@@ -1,0 +1,130 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 548,
+ "slug": "548-trending-jupiter-incident-2011",
+ "file": "548 The Jupiter Incident 2011 Meme Explained.mp4",
+ "target": 0,
+ "accent": "#ffd600",
+ "voice": "am_puck",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffd600",
+  "cy": 1470
+ },
+ "pron": {
+  "IShowSpeed": "I Show Speed",
+  "CaseOh": "Case oh",
+  "KreekCraft": "Kreek craft",
+  "Jupiter": "Joo-pitter"
+ },
+ "lines": [
+  {
+   "t": "The Jupiter Incident twenty eleven was named November's Meme of the Month.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: AI Shenanigans; Ya Begitu (YouTube)",
+     "clip": "tr58-ju-a.mp4",
+     "start": 0.0
+    },
+    "big": "JUPITER\nINCIDENT",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "It started on TikTok, with a fake black box tape made from old streamer audio.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: AI Shenanigans; Ya Begitu (YouTube)",
+     "clip": "tr58-ju-c.mp4",
+     "start": 0.0
+    },
+    "big": "FAKE BLACK\nBOX TAPE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "The tape follows IShowSpeed, CaseOh and KreekCraft on a doomed trip to Jupiter.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: AI Shenanigans; Ya Begitu (YouTube)",
+     "clip": "tr58-ju-b.mp4",
+     "start": 0.0
+    },
+    "big": "DOOMED TRIP\nTO JUPITER",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "The crew is attacked by alien keys, a nod to the O Algo Keys meme.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: AI Shenanigans; Ya Begitu (YouTube)",
+     "clip": "tr58-ju-a.mp4",
+     "start": 5.0
+    },
+    "big": "ALIEN KEYS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Would you fly to Jupiter?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: AI Shenanigans; Ya Begitu (YouTube)",
+     "clip": "tr58-ju-b.mp4",
+     "start": 7.0
+    },
+    "big": "FLY TO\nJUPITER?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: AI Shenanigans; Ya Begitu (YouTube)",
+     "clip": "tr58-ju-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

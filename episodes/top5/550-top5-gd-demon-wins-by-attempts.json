@@ -1,0 +1,221 @@
+{
+ "preset": "top5",
+ "num": 550,
+ "slug": "550-top5-gd-demon-wins-by-attempts",
+ "file": "550 Top 5 Geometry Dash Demon Wins by Attempts.mp4",
+ "title": "TOP 5 GD DEMON WINS\nBY ATTEMPTS",
+ "accent": "#00e676",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#1 Cycles X - 1 attempt",
+   "clip": "s57c-cyc.mp4",
+   "start": 0,
+   "len": 22,
+   "face": [
+    0.72,
+    0,
+    0.28,
+    0.45
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "chat": [
+    0.82,
+    0.3,
+    0.18,
+    0.4
+   ],
+   "credit": "Vortrox (YouTube)",
+   "subs": [
+    [
+     1,
+     7,
+     "LEVEL COMPLETE!"
+    ],
+    [
+     8,
+     18,
+     "ON ATTEMPT 1"
+    ]
+   ]
+  },
+  {
+   "label": "#2 Bang Gang - 14 attempts",
+   "clip": "s57c-bang.mp4",
+   "start": 8,
+   "len": 28,
+   "face": [
+    0,
+    0.7,
+    0.22,
+    0.3
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "chat": [
+    0.8,
+    0.15,
+    0.2,
+    0.6
+   ],
+   "credit": "Technical (YouTube)",
+   "subs": [
+    [
+     3,
+     9,
+     "FINAL SECTION"
+    ],
+    [
+     10,
+     16,
+     "LEVEL VERIFIED!"
+    ],
+    [
+     17,
+     27,
+     "14 ATTEMPTS"
+    ]
+   ]
+  },
+  {
+   "label": "#3 JackAttack - 21 attempts",
+   "clip": "s58b-jack.mp4",
+   "start": 16,
+   "len": 28,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "GD players (YouTube)",
+   "subs": [
+    [
+     1,
+     10,
+     "FINAL RUN"
+    ],
+    [
+     11,
+     16,
+     "LEVEL COMPLETE!"
+    ],
+    [
+     17,
+     27,
+     "21 ATTEMPTS"
+    ]
+   ]
+  },
+  {
+   "label": "#4 Four Seasons - 145 attempts",
+   "clip": "s58b-four.mp4",
+   "start": 20,
+   "len": 28,
+   "face": [
+    0.76,
+    0,
+    0.24,
+    0.3
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "GD players (YouTube)",
+   "subs": [
+    [
+     1,
+     10,
+     "FINAL SECTION"
+    ],
+    [
+     11,
+     17,
+     "LEVEL COMPLETE!"
+    ],
+    [
+     18,
+     27,
+     "145 ATTEMPTS"
+    ]
+   ]
+  },
+  {
+   "label": "#5 Injury - 237 attempts",
+   "clip": "s57a-inj.mp4",
+   "start": 14,
+   "len": 28,
+   "face": [
+    0,
+    0.7,
+    0.22,
+    0.3
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Doggie (YouTube)",
+   "subs": [
+    [
+     2,
+     10,
+     "FINAL SECTION"
+    ],
+    [
+     11,
+     17,
+     "LEVEL COMPLETE!"
+    ],
+    [
+     18,
+     27,
+     "237 ATTEMPTS"
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "say": "Which win was the cleanest? Help a small creator hit 1000 subs by Christmas!",
+  "big": "CLEANEST WIN?",
+  "clip": "s57c-bang.mp4",
+  "start": 22,
+  "len": 5,
+  "face": [
+   0,
+   0.7,
+   0.22,
+   0.3
+  ],
+  "game": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "credit": "Technical (YouTube)",
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH WIN WAS CLEANEST?"
+   ]
+  ]
+ }
+}

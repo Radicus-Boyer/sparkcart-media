@@ -1,0 +1,211 @@
+{
+ "batch": 58,
+ "note": "batch 58: 2 Top 5 (newest demon verifications, demon wins by attempts), 4 GD, 2 Roblox, 2 trending",
+ "posting": "Z:/claudeprojects/roblox vids/batch-58/posting.txt",
+ "episodes": [
+  "episodes/top5/545-top5-newest-gd-demon-verifications.json",
+  "episodes/roblox/546-gd-wave-renamed-dart.json",
+  "episodes/roblox/547-roblox-games-standalone-apps.json",
+  "episodes/roblox/548-trending-jupiter-incident-2011.json",
+  "episodes/roblox/549-gd-mana-orbs-per-level.json",
+  "episodes/top5/550-top5-gd-demon-wins-by-attempts.json",
+  "episodes/roblox/551-gd-2203-demon-display.json",
+  "episodes/roblox/552-roblox-chrome-no-install.json",
+  "episodes/roblox/553-trending-i-got-so-mad.json",
+  "episodes/roblox/554-gd-2204-hitboxes-practice.json"
+ ],
+ "clips": [
+  {
+   "name": "gd58-dt-a",
+   "url": "https://www.youtube.com/watch?v=gjOpxTCfZMk",
+   "backup": [],
+   "section": "*0:10-0:35",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd58-dt-b",
+   "url": "https://www.youtube.com/watch?v=zZ0EyahnB34",
+   "backup": [],
+   "section": "*0:02-0:27",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd58-dt-c",
+   "url": "https://www.youtube.com/watch?v=gjOpxTCfZMk",
+   "backup": [],
+   "section": "*3:00-3:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd58-mo-a",
+   "url": "https://www.youtube.com/watch?v=jpDHYlbLc-c",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd58-mo-b",
+   "url": "https://www.youtube.com/watch?v=MNTp3vdZKxg",
+   "backup": [],
+   "section": "*0:10-0:35",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd58-mo-c",
+   "url": "https://www.youtube.com/watch?v=jpDHYlbLc-c",
+   "backup": [],
+   "section": "*5:00-5:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd58-dd-a",
+   "url": "https://www.youtube.com/watch?v=mwb4JObNNyk",
+   "backup": [],
+   "section": "*5:00-5:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd58-dd-b",
+   "url": "https://www.youtube.com/watch?v=-tLzLvkviBQ",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd58-dd-c",
+   "url": "https://www.youtube.com/watch?v=mwb4JObNNyk",
+   "backup": [],
+   "section": "*10:00-10:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd58-hb-a",
+   "url": "https://www.youtube.com/watch?v=LZVAmgSWqHw",
+   "backup": [],
+   "section": "*0:05-0:30",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd58-hb-b",
+   "url": "https://www.youtube.com/watch?v=7DCTehuqQ4U",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd58-hb-c",
+   "url": "https://www.youtube.com/watch?v=W1-9QesXYYM",
+   "backup": [],
+   "section": "*0:10-0:35",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb58-ev-a",
+   "url": "https://www.youtube.com/watch?v=8pfg2fThuic",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb58-ev-b",
+   "url": "https://www.youtube.com/watch?v=lPiiIlAPqNI",
+   "backup": [],
+   "section": "*0:05-0:30",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb58-ev-c",
+   "url": "https://www.youtube.com/watch?v=8pfg2fThuic",
+   "backup": [],
+   "section": "*3:00-3:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb58-ch-a",
+   "url": "https://www.youtube.com/watch?v=B4An38XoVS4",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb58-ch-b",
+   "url": "https://www.youtube.com/watch?v=8pfg2fThuic",
+   "backup": [],
+   "section": "*5:00-5:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb58-ch-c",
+   "url": "https://www.youtube.com/watch?v=lPiiIlAPqNI",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr58-ju-a",
+   "url": "https://www.youtube.com/watch?v=opHe7ElRcI8",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr58-ju-b",
+   "url": "https://www.youtube.com/watch?v=pcG2vXZI7VM",
+   "backup": [],
+   "section": "*0:05-0:30",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr58-ju-c",
+   "url": "https://www.youtube.com/watch?v=opHe7ElRcI8",
+   "backup": [],
+   "section": "*1:30-1:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr58-sm-a",
+   "url": "https://www.youtube.com/watch?v=EDJEB8GWSTk",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr58-sm-b",
+   "url": "https://www.youtube.com/watch?v=c068bTbFf7Q",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr58-sm-c",
+   "url": "https://www.youtube.com/watch?v=EDJEB8GWSTk",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  }
+ ]
+}

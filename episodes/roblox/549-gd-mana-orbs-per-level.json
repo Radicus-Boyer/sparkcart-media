@@ -1,0 +1,133 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 549,
+ "slug": "549-gd-mana-orbs-per-level",
+ "file": "549 Geometry Dash 2.1 Pays You Mana Orbs for Every Level.mp4",
+ "target": 0,
+ "accent": "#ff9100",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone"
+ },
+ "lines": [
+  {
+   "t": "Geometry Dash two point one started paying you Mana Orbs for beating levels.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mulpan; Marlo (YouTube)",
+     "clip": "gd58-mo-a.mp4",
+     "start": 0.0
+    },
+    "big": "[UPDATE 2.1]\nMANA ORBS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Easy levels pay fifty orbs each, but Demon levels pay five hundred.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mulpan; Marlo (YouTube)",
+     "clip": "gd58-mo-c.mp4",
+     "start": 0.0
+    },
+    "big": "[EASY: 50]\n[DEMON: 500]",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "You spend them in the shop on icons, colors, trails and death effects.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mulpan; Marlo (YouTube)",
+     "clip": "gd58-mo-b.mp4",
+     "start": 0.0
+    },
+    "big": "[THE SHOP]\nICONS + TRAILS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "So the harder the level, the faster you can shop.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mulpan; Marlo (YouTube)",
+     "clip": "gd58-mo-a.mp4",
+     "start": 7.0
+    },
+    "big": "[HARDER LEVEL]\nFASTER SHOPPING",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "What did you buy first?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mulpan; Marlo (YouTube)",
+     "clip": "gd58-mo-b.mp4",
+     "start": 7.0
+    },
+    "big": "BOUGHT\nFIRST?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mulpan; Marlo (YouTube)",
+     "clip": "gd58-mo-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

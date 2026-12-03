@@ -1,0 +1,127 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 552,
+ "slug": "552-roblox-chrome-no-install",
+ "file": "552 Roblox Will Soon Run in Chrome With No Install.mp4",
+ "target": 0,
+ "accent": "#76ff03",
+ "voice": "am_fenrir",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#76ff03",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks"
+ },
+ "lines": [
+  {
+   "t": "Soon you will be able to play Roblox without installing Roblox.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: RodyTheRoblox; Mays; Roblox Jeff (YouTube)",
+     "clip": "rb58-ch-a.mp4",
+     "start": 0.0
+    },
+    "big": "NO INSTALL\nNEEDED",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "PLAY IN CHROME"
+   }
+  },
+  {
+   "t": "By the end of 2026, Chrome users can launch a game right from its page.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: RodyTheRoblox; Mays; Roblox Jeff (YouTube)",
+     "clip": "rb58-ch-c.mp4",
+     "start": 0.0
+    },
+    "big": "CHROME\nBY END OF 2026",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Offline solo play is coming too, with a full release planned for mid 2027.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: RodyTheRoblox; Mays; Roblox Jeff (YouTube)",
+     "clip": "rb58-ch-b.mp4",
+     "start": 0.0
+    },
+    "big": "OFFLINE PLAY\nMID 2027",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Other browsers are planned to follow Chrome later.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: RodyTheRoblox; Mays; Roblox Jeff (YouTube)",
+     "clip": "rb58-ch-a.mp4",
+     "start": 7.0
+    },
+    "big": "MORE\nBROWSERS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Would you play Roblox in your browser?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: RodyTheRoblox; Mays; Roblox Jeff (YouTube)",
+     "clip": "rb58-ch-b.mp4",
+     "start": 7.0
+    },
+    "big": "PLAY IN\nYOUR BROWSER?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: RodyTheRoblox; Mays; Roblox Jeff (YouTube)",
+     "clip": "rb58-ch-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}

@@ -1,0 +1,127 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 547,
+ "slug": "547-roblox-games-standalone-apps",
+ "file": "547 Roblox Games Are Becoming Standalone Apps.mp4",
+ "target": 0,
+ "accent": "#00b0ff",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#00b0ff",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks"
+ },
+ "lines": [
+  {
+   "t": "Roblox games are about to become standalone apps.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mays; Roblox Jeff (YouTube)",
+     "clip": "rb58-ev-a.mp4",
+     "start": 0.0
+    },
+    "big": "STANDALONE\nAPPS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "ROBLOX EVERYWHERE"
+   }
+  },
+  {
+   "t": "Roblox announced Roblox Everywhere at its twentieth anniversary developers conference.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mays; Roblox Jeff (YouTube)",
+     "clip": "rb58-ev-c.mp4",
+     "start": 0.0
+    },
+    "big": "ROBLOX\nEVERYWHERE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Creators will be able to release their games as apps on mobile, PC and consoles.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mays; Roblox Jeff (YouTube)",
+     "clip": "rb58-ev-b.mp4",
+     "start": 0.0
+    },
+    "big": "MOBILE, PC\nCONSOLE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Cross play with the main Roblox app will be turned on by default.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mays; Roblox Jeff (YouTube)",
+     "clip": "rb58-ev-a.mp4",
+     "start": 7.0
+    },
+    "big": "CROSS PLAY\nBY DEFAULT",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Would you download a Roblox game as an app?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mays; Roblox Jeff (YouTube)",
+     "clip": "rb58-ev-b.mp4",
+     "start": 7.0
+    },
+    "big": "DOWNLOAD\nAS AN APP?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mays; Roblox Jeff (YouTube)",
+     "clip": "rb58-ev-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}

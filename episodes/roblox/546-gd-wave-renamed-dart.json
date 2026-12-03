@@ -1,0 +1,133 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 546,
+ "slug": "546-gd-wave-renamed-dart",
+ "file": "546 Geometry Dash 2.0 Briefly Renamed the Wave to the Dart.mp4",
+ "target": 0,
+ "accent": "#00e5ff",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone"
+ },
+ "lines": [
+  {
+   "t": "Geometry Dash two point oh briefly renamed the wave to the dart.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Caggmoney; Beneficial (YouTube)",
+     "clip": "gd58-dt-a.mp4",
+     "start": 0.0
+    },
+    "big": "[UPDATE 2.0]\nWAVE RENAMED?",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Update two point oh came out on August twenty sixth, 2015.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Caggmoney; Beneficial (YouTube)",
+     "clip": "gd58-dt-c.mp4",
+     "start": 0.0
+    },
+    "big": "[AUG 2015]\nUPDATE 2.0",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Players criticized the new name, so the next patch, two point oh one, changed it back.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Caggmoney; Beneficial (YouTube)",
+     "clip": "gd58-dt-b.mp4",
+     "start": 0.0
+    },
+    "big": "[PATCH 2.01]\nCHANGED BACK",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "That same patch also added two new cubes and one new wave icon.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Caggmoney; Beneficial (YouTube)",
+     "clip": "gd58-dt-a.mp4",
+     "start": 7.0
+    },
+    "big": "[2.01]\nNEW ICONS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Do you call it the wave or the dart?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Caggmoney; Beneficial (YouTube)",
+     "clip": "gd58-dt-b.mp4",
+     "start": 7.0
+    },
+    "big": "WAVE OR\nDART?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Caggmoney; Beneficial (YouTube)",
+     "clip": "gd58-dt-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

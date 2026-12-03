@@ -1,0 +1,189 @@
+{
+ "preset": "top5",
+ "num": 545,
+ "slug": "545-top5-newest-gd-demon-verifications",
+ "file": "545 Top 5 Newest Geometry Dash Demon Verifications.mp4",
+ "title": "TOP 5 NEWEST GD\nDEMON VERIFICATIONS",
+ "accent": "#ff1744",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#1 TON 618 - PaxL",
+   "clip": "s58c-ton.mp4",
+   "start": 8,
+   "len": 19,
+   "face": [
+    0.76,
+    0,
+    0.24,
+    0.3
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "PaxL (YouTube)",
+   "subs": [
+    [
+     1,
+     8,
+     "THE LAST SECTION"
+    ],
+    [
+     9,
+     18,
+     "THE NEW TOP 1"
+    ]
+   ]
+  },
+  {
+   "label": "#2 Silent Circles - PaxL",
+   "clip": "s58c-sil.mp4",
+   "start": 14,
+   "len": 18,
+   "face": [
+    0.76,
+    0,
+    0.24,
+    0.3
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "PaxL (YouTube)",
+   "subs": [
+    [
+     1,
+     8,
+     "THE FINAL WAVE"
+    ],
+    [
+     9,
+     17,
+     "ONE MISTAKE = RESTART"
+    ]
+   ]
+  },
+  {
+   "label": "#3 Blue Slaughterhouse - 3 attempts",
+   "clip": "s58a-blue.mp4",
+   "start": 26,
+   "len": 24,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "GD players (YouTube)",
+   "subs": [
+    [
+     1,
+     16,
+     "FINAL STRETCH"
+    ],
+    [
+     17,
+     23.5,
+     "LEVEL VERIFIED!"
+    ]
+   ]
+  },
+  {
+   "label": "#4 Bright Horizon - 17 attempts",
+   "clip": "s58a-bh.mp4",
+   "start": 8,
+   "len": 28,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "xenderX3 (Twitch/YouTube)",
+   "subs": [
+    [
+     1,
+     8,
+     "FINAL SECTION"
+    ],
+    [
+     9,
+     15,
+     "LEVEL COMPLETE!"
+    ],
+    [
+     16,
+     27,
+     "17 ATTEMPTS"
+    ]
+   ]
+  },
+  {
+   "label": "#5 It Means Everything - 12 attempts",
+   "clip": "s58a-mean.mp4",
+   "start": 0,
+   "len": 20,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "GD players (YouTube)",
+   "subs": [
+    [
+     0.3,
+     4.5,
+     "THE FINAL JUMPS"
+    ],
+    [
+     5,
+     12,
+     "LEVEL COMPLETE!"
+    ],
+    [
+     12.5,
+     19,
+     "12 ATTEMPTS"
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "say": "Which level would you try first? Help a small creator hit 1000 subs by Christmas!",
+  "big": "TRY FIRST?",
+  "clip": "s58c-ton.mp4",
+  "start": 14,
+  "len": 5,
+  "face": [
+   0.76,
+   0,
+   0.24,
+   0.3
+  ],
+  "game": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "credit": "PaxL (YouTube)",
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH WOULD YOU TRY?"
+   ]
+  ]
+ }
+}
