@@ -1,0 +1,200 @@
+{
+ "preset": "top5",
+ "num": 555,
+ "slug": "555-top5-streamer-rage-gd",
+ "file": "555 Top 5 Streamer Rage Moments in Geometry Dash.mp4",
+ "title": "TOP 5 STREAMER RAGE\nMOMENTS IN GD",
+ "accent": "#ff1744",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#1 Acheron - 1%",
+   "clip": "s59a-tw6.mp4",
+   "start": 20,
+   "len": 22,
+   "face": [
+    0,
+    0.55,
+    0.3,
+    0.45
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "IShowSpeed (YouTube)",
+   "subs": [
+    [
+     1,
+     9,
+     "SO CLOSE!"
+    ],
+    [
+     10,
+     21,
+     "THE FACE SAYS IT ALL"
+    ]
+   ]
+  },
+  {
+   "label": "#2 World's Hardest Jump - 74%",
+   "clip": "s59b-rg2.mp4",
+   "start": 0,
+   "len": 24,
+   "face": [
+    0,
+    0.5,
+    0.32,
+    0.5
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "IShowSpeed (YouTube)",
+   "subs": [
+    [
+     1,
+     9,
+     "ATTEMPT 3"
+    ],
+    [
+     10,
+     23,
+     "NOT AGAIN!"
+    ]
+   ]
+  },
+  {
+   "label": "#3 Black Blizzard - 98%",
+   "clip": "s59b-rg1.mp4",
+   "start": 26,
+   "len": 20,
+   "face": [
+    0,
+    0.68,
+    0.28,
+    0.32
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "chat": [
+    0.7,
+    0.7,
+    0.3,
+    0.3
+   ],
+   "credit": "GD streamers (YouTube)",
+   "subs": [
+    [
+     1,
+     9,
+     "98%..."
+    ],
+    [
+     10,
+     19,
+     "CHAT SAW IT COMING"
+    ]
+   ]
+  },
+  {
+   "label": "#4 Altered Ascent",
+   "clip": "s59b-rg3.mp4",
+   "start": 8,
+   "len": 22,
+   "face": [
+    0,
+    0.55,
+    0.3,
+    0.45
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Npesta (YouTube)",
+   "subs": [
+    [
+     1,
+     10,
+     "ONE LAST TRY"
+    ],
+    [
+     11,
+     21,
+     "FULL MELTDOWN"
+    ]
+   ]
+  },
+  {
+   "label": "#5 Bloodbath",
+   "clip": "s59b-rg3.mp4",
+   "start": 42,
+   "len": 17,
+   "face": [
+    0,
+    0.55,
+    0.25,
+    0.45
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "GD streamers (YouTube)",
+   "subs": [
+    [
+     1,
+     8,
+     "BLOODBATH"
+    ],
+    [
+     9,
+     16,
+     "PURE RAGE"
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "say": "Whose rage was the funniest? Help a small creator hit 1000 subs by Christmas!",
+  "big": "FUNNIEST\nRAGE?",
+  "clip": "s59b-rg2.mp4",
+  "start": 12,
+  "len": 5,
+  "face": [
+   0,
+   0.5,
+   0.32,
+   0.5
+  ],
+  "game": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "credit": "IShowSpeed (YouTube)",
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHOSE RAGE WAS FUNNIEST?"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 564,
+ "slug": "564-trending-snow-leopard-paws",
+ "file": "564 The Snow Leopard Paw Meme Explained.mp4",
+ "target": 0,
+ "accent": "#ff4081",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ff4081",
+  "cy": 1470
+ },
+ "pron": {},
+ "lines": [
+  {
+   "t": "A snow leopard reaching out its paw became a meme.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mei Mei fans (YouTube)",
+     "clip": "tr59-sn-a.mp4",
+     "start": 0.0
+    },
+    "big": "SNOW LEOPARD\nPAW",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "It is the Mei Mei snow leopard, and it went viral in October 2026.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mei Mei fans (YouTube)",
+     "clip": "tr59-sn-c.mp4",
+     "start": 0.0
+    },
+    "big": "MEI MEI\nOCT 2026",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "The caption is usually, let's game together.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mei Mei fans (YouTube)",
+     "clip": "tr59-sn-b.mp4",
+     "start": 0.0
+    },
+    "big": "LET'S GAME\nTOGETHER",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "It also placed third in a Meme of the Month poll.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mei Mei fans (YouTube)",
+     "clip": "tr59-sn-a.mp4",
+     "start": 5.0
+    },
+    "big": "3RD IN MEME\nOF THE MONTH",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Would you game with the snow leopard?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mei Mei fans (YouTube)",
+     "clip": "tr59-sn-b.mp4",
+     "start": 7.0
+    },
+    "big": "GAME WITH\nTHE LEOPARD?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Mei Mei fans (YouTube)",
+     "clip": "tr59-sn-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

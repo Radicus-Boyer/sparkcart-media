@@ -1,0 +1,136 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 563,
+ "slug": "563-gd-spider-added-2-1",
+ "file": "563 The Geometry Dash Spider Did Not Exist Until Update 2.1.mp4",
+ "target": 0,
+ "accent": "#76ff03",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "OniLink": "Oh nee link",
+  "Avernus": "Ah-ver-nus",
+  "Tidal": "Tie-dull"
+ },
+ "lines": [
+  {
+   "t": "The Geometry Dash spider did not exist until update two point one.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd59-sp-a.mp4",
+     "start": 0.0
+    },
+    "big": "[GAME MODE]\nSPIDER ADDED",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Update two point one launched in January 2017.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd59-sp-c.mp4",
+     "start": 0.0
+    },
+    "big": "[JAN 2017]\nUPDATE 2.1",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Its new level, Fingerdash, introduced the spider, plus black orbs and dash orbs.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd59-sp-b.mp4",
+     "start": 0.0
+    },
+    "big": "[FINGERDASH]\nSPIDER + ORBS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "The update also added daily levels, quests and gauntlets.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd59-sp-a.mp4",
+     "start": 7.0
+    },
+    "big": "[ALSO ADDED]\nDAILIES + QUESTS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Is the spider your favorite game mode?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd59-sp-b.mp4",
+     "start": 7.0
+    },
+    "big": "FAVORITE\nMODE?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd59-sp-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

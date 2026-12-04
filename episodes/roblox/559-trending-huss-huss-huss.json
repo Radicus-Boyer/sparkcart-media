@@ -1,0 +1,128 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 559,
+ "slug": "559-trending-huss-huss-huss",
+ "file": "559 The Huss Huss Huss Roblox Meme Explained.mp4",
+ "target": 0,
+ "accent": "#ffd600",
+ "voice": "am_puck",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffd600",
+  "cy": 1470
+ },
+ "pron": {
+  "Huss": "Hus",
+  "Roblox": "Row-blocks"
+ },
+ "lines": [
+  {
+   "t": "A Roblox animation about staying home took over TikTok.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox animators (YouTube)",
+     "clip": "tr59-hu-a.mp4",
+     "start": 0.0
+    },
+    "big": "HUSS HUSS\nHUSS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "It was posted on November thirteenth, 2026, with the caption, while they are out partying.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox animators (YouTube)",
+     "clip": "tr59-hu-c.mp4",
+     "start": 0.0
+    },
+    "big": "WHILE THEY\nARE PARTYING",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "It hit thirty six million views in just six days.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox animators (YouTube)",
+     "clip": "tr59-hu-b.mp4",
+     "start": 0.0
+    },
+    "big": "36 MILLION\nIN 6 DAYS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "It then placed fourth in Know Your Meme's Meme of the Month poll.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox animators (YouTube)",
+     "clip": "tr59-hu-a.mp4",
+     "start": 5.0
+    },
+    "big": "4TH IN MEME\nOF THE MONTH",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Would you rather stay home?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox animators (YouTube)",
+     "clip": "tr59-hu-b.mp4",
+     "start": 7.0
+    },
+    "big": "STAY HOME\nOR PARTY?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox animators (YouTube)",
+     "clip": "tr59-hu-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

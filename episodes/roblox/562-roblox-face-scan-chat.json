@@ -1,0 +1,127 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 562,
+ "slug": "562-roblox-face-scan-chat",
+ "file": "562 Roblox Now Makes You Scan Your Face to Chat.mp4",
+ "target": 0,
+ "accent": "#ff9100",
+ "voice": "am_fenrir",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ff9100",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks"
+ },
+ "lines": [
+  {
+   "t": "Roblox now makes players scan their face to use chat.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MuttonChi (YouTube)",
+     "clip": "rb59-ag-a.mp4",
+     "start": 0.0
+    },
+    "big": "FACE SCAN\nTO CHAT",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "ROBLOX AGE CHECK"
+   }
+  },
+  {
+   "t": "The global facial age check became required in January 2026.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MuttonChi (YouTube)",
+     "clip": "rb59-ag-c.mp4",
+     "start": 0.0
+    },
+    "big": "JAN 2026\nREQUIRED",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Players are sorted into six age bands, and kids under nine need a parent's consent to chat.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MuttonChi (YouTube)",
+     "clip": "rb59-ag-b.mp4",
+     "start": 0.0
+    },
+    "big": "6 AGE BANDS\nUNDER 9: PARENTS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "So who you can talk to now depends on your age check.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MuttonChi (YouTube)",
+     "clip": "rb59-ag-a.mp4",
+     "start": 7.0
+    },
+    "big": "AGE CHECK\nDECIDES CHAT",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Did you do the face scan?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MuttonChi (YouTube)",
+     "clip": "rb59-ag-b.mp4",
+     "start": 7.0
+    },
+    "big": "DID YOU\nSCAN?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MuttonChi (YouTube)",
+     "clip": "rb59-ag-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}

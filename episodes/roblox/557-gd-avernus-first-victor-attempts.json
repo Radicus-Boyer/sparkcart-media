@@ -1,0 +1,136 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 557,
+ "slug": "557-gd-avernus-first-victor-attempts",
+ "file": "557 The First Person to Beat Avernus Needed 8x More Attempts Than Its Verifier.mp4",
+ "target": 0,
+ "accent": "#ff1744",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "OniLink": "Oh nee link",
+  "Avernus": "Ah-ver-nus",
+  "Tidal": "Tie-dull"
+ },
+ "lines": [
+  {
+   "t": "The first person to beat Avernus needed eight times more attempts than the person who verified it.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Diamond; Trick (YouTube)",
+     "clip": "gd59-av-a.mp4",
+     "start": 0.0
+    },
+    "big": "[AVERNUS]\n8x MORE ATTEMPTS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Zoink verified Avernus on March twenty second, 2023.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Diamond; Trick (YouTube)",
+     "clip": "gd59-av-c.mp4",
+     "start": 0.0
+    },
+    "big": "[MAR 2023]\nZOINK VERIFIES",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "The first victor, Diamond, needed two hundred thirty three thousand attempts in January 2024.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Diamond; Trick (YouTube)",
+     "clip": "gd59-av-b.mp4",
+     "start": 0.0
+    },
+    "big": "[DIAMOND]\n233,000 ATTEMPTS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "That is more than eight times the attempts Zoink needed.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Diamond; Trick (YouTube)",
+     "clip": "gd59-av-a.mp4",
+     "start": 7.0
+    },
+    "big": "[8x]\nMORE ATTEMPTS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Could you grind two hundred thousand attempts?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Diamond; Trick (YouTube)",
+     "clip": "gd59-av-b.mp4",
+     "start": 7.0
+    },
+    "big": "200,000\nATTEMPTS?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Diamond; Trick (YouTube)",
+     "clip": "gd59-av-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

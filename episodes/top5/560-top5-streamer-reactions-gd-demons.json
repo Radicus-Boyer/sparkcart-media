@@ -1,0 +1,208 @@
+{
+ "preset": "top5",
+ "num": 560,
+ "slug": "560-top5-streamer-reactions-gd-demons",
+ "file": "560 Top 5 Streamer Reactions to Geometry Dash Demons.mp4",
+ "title": "TOP 5 STREAMER REACTIONS\nTO GD DEMONS",
+ "accent": "#00e676",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#1 Tidal Wave - live reaction",
+   "clip": "s59a-tw3.mp4",
+   "start": 5,
+   "len": 24,
+   "face": [
+    0,
+    0,
+    0.27,
+    0.34
+   ],
+   "game": [
+    0.27,
+    0,
+    0.73,
+    0.82
+   ],
+   "chat": [
+    0,
+    0.34,
+    0.27,
+    0.3
+   ],
+   "credit": "GD streamers (YouTube)",
+   "subs": [
+    [
+     1,
+     9,
+     "CHAT IS WATCHING"
+    ],
+    [
+     10,
+     23,
+     "HIS FACE SAYS IT ALL"
+    ]
+   ]
+  },
+  {
+   "label": "#2 Hardest levels - xQc style reaction",
+   "clip": "s59a-tw5.mp4",
+   "start": 22,
+   "len": 24,
+   "face": [
+    0,
+    0.6,
+    0.25,
+    0.4
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "chat": [
+    0,
+    0.05,
+    0.2,
+    0.5
+   ],
+   "credit": "GD streamers (YouTube)",
+   "subs": [
+    [
+     1,
+     10,
+     "PURE FOCUS"
+    ],
+    [
+     11,
+     23,
+     "THEN IT HITS"
+    ]
+   ]
+  },
+  {
+   "label": "#3 Change of Scene - chat reacts",
+   "clip": "s59a-tw7.mp4",
+   "start": 8,
+   "len": 22,
+   "face": [
+    0.72,
+    0,
+    0.28,
+    0.22
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "chat": [
+    0.7,
+    0.22,
+    0.3,
+    0.78
+   ],
+   "credit": "GD streamers (YouTube)",
+   "subs": [
+    [
+     1,
+     10,
+     "CHAT GOES WILD"
+    ],
+    [
+     11,
+     21,
+     "INSANE LEVEL"
+    ]
+   ]
+  },
+  {
+   "label": "#4 Reaction with chat",
+   "clip": "s59b-rg4.mp4",
+   "start": 28,
+   "len": 20,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Conix (YouTube)",
+   "subs": [
+    [
+     1,
+     9,
+     "WHAT IS HAPPENING"
+    ],
+    [
+     10,
+     19,
+     "CHAT CAN'T BELIEVE IT"
+    ]
+   ]
+  },
+  {
+   "label": "#5 Chat in disbelief",
+   "clip": "s59b-rg4.mp4",
+   "start": 46,
+   "len": 14,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "JumpmanNick1 (YouTube)",
+   "subs": [
+    [
+     1,
+     7,
+     "CHAT IS SPAMMING"
+    ],
+    [
+     8,
+     13,
+     "UNREAL"
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "say": "Which reaction was the best? Help a small creator hit 1000 subs by Christmas!",
+  "big": "BEST\nREACTION?",
+  "clip": "s59a-tw3.mp4",
+  "start": 20,
+  "len": 5,
+  "face": [
+   0,
+   0,
+   0.27,
+   0.34
+  ],
+  "game": [
+   0.27,
+   0,
+   0.73,
+   0.82
+  ],
+  "chat": [
+   0,
+   0.34,
+   0.27,
+   0.3
+  ],
+  "credit": "GD streamers (YouTube)",
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH WAS BEST?"
+   ]
+  ]
+ }
+}

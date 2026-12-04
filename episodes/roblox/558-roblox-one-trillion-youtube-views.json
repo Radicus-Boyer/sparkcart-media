@@ -1,0 +1,127 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 558,
+ "slug": "558-roblox-one-trillion-youtube-views",
+ "file": "558 Roblox Videos Passed 1 Trillion Views on YouTube.mp4",
+ "target": 0,
+ "accent": "#00b0ff",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#00b0ff",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks"
+ },
+ "lines": [
+  {
+   "t": "Roblox videos have passed one trillion views on YouTube.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: NortyBlox; Omzfan277 (YouTube)",
+     "clip": "rb59-tr-a.mp4",
+     "start": 0.0
+    },
+    "big": "1 TRILLION\nYOUTUBE VIEWS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "ROBLOX MILESTONE"
+   }
+  },
+  {
+   "t": "Roblox shared the milestone in its year in review, called Roblox Replay.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: NortyBlox; Omzfan277 (YouTube)",
+     "clip": "rb59-tr-c.mp4",
+     "start": 0.0
+    },
+    "big": "ROBLOX\nREPLAY",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "The same recap said players spent eighty eight point seven billion hours on Roblox.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: NortyBlox; Omzfan277 (YouTube)",
+     "clip": "rb59-tr-b.mp4",
+     "start": 0.0
+    },
+    "big": "88.7 BILLION\nHOURS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "That is a trillion views of people watching Roblox, not just playing it.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: NortyBlox; Omzfan277 (YouTube)",
+     "clip": "rb59-tr-a.mp4",
+     "start": 7.0
+    },
+    "big": "WATCHING\nNOT PLAYING",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "What is your favorite Roblox video?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: NortyBlox; Omzfan277 (YouTube)",
+     "clip": "rb59-tr-b.mp4",
+     "start": 7.0
+    },
+    "big": "FAVORITE\nVIDEO?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: NortyBlox; Omzfan277 (YouTube)",
+     "clip": "rb59-tr-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}

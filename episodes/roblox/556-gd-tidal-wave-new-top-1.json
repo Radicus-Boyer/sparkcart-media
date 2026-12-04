@@ -1,0 +1,136 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 556,
+ "slug": "556-gd-tidal-wave-new-top-1",
+ "file": "556 Tidal Wave Took the Top 1 Spot From Acheron.mp4",
+ "target": 0,
+ "accent": "#00e5ff",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "OniLink": "Oh nee link",
+  "Avernus": "Ah-ver-nus",
+  "Tidal": "Tie-dull"
+ },
+ "lines": [
+  {
+   "t": "Tidal Wave just knocked Acheron off the number one spot on the Demon List.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Zoink; Swaresider (YouTube)",
+     "clip": "gd59-tw-a.mp4",
+     "start": 0.0
+    },
+    "big": "[DEMON LIST]\nNEW TOP 1",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Tidal Wave was made by OniLink.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Zoink; Swaresider (YouTube)",
+     "clip": "gd59-tw-c.mp4",
+     "start": 0.0
+    },
+    "big": "[CREATOR]\nONILINK",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Zoink verified it, which means he was the first player ever to beat it.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Zoink; Swaresider (YouTube)",
+     "clip": "gd59-tw-b.mp4",
+     "start": 0.0
+    },
+    "big": "[VERIFIED BY]\nZOINK",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "That pushed Acheron down to number two.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Zoink; Swaresider (YouTube)",
+     "clip": "gd59-tw-a.mp4",
+     "start": 7.0
+    },
+    "big": "[ACHERON]\nNOW #2",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Is Tidal Wave harder than Acheron?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Zoink; Swaresider (YouTube)",
+     "clip": "gd59-tw-b.mp4",
+     "start": 7.0
+    },
+    "big": "HARDER THAN\nACHERON?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Zoink; Swaresider (YouTube)",
+     "clip": "gd59-tw-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}
