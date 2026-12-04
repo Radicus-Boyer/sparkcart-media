@@ -12,7 +12,7 @@
    "label": "#1 Acheron - 1%",
    "clip": "s59a-tw6.mp4",
    "start": 20,
-   "len": 22,
+   "len": 14,
    "face": [
     0,
     0.55,
@@ -29,12 +29,12 @@
    "subs": [
     [
      1,
-     9,
+     6,
      "SO CLOSE!"
     ],
     [
-     10,
-     21,
+     7,
+     13,
      "THE FACE SAYS IT ALL"
     ]
    ]
@@ -45,10 +45,10 @@
    "start": 0,
    "len": 24,
    "face": [
-    0,
-    0.5,
-    0.32,
-    0.5
+    0.2,
+    0.3,
+    0.4,
+    0.7
    ],
    "game": [
     0,
@@ -71,52 +71,15 @@
    ]
   },
   {
-   "label": "#3 Black Blizzard - 98%",
-   "clip": "s59b-rg1.mp4",
-   "start": 26,
-   "len": 20,
-   "face": [
-    0,
-    0.68,
-    0.28,
-    0.32
-   ],
-   "game": [
-    0,
-    0,
-    1,
-    1
-   ],
-   "chat": [
-    0.7,
-    0.7,
-    0.3,
-    0.3
-   ],
-   "credit": "GD streamers (YouTube)",
-   "subs": [
-    [
-     1,
-     9,
-     "98%..."
-    ],
-    [
-     10,
-     19,
-     "CHAT SAW IT COMING"
-    ]
-   ]
-  },
-  {
-   "label": "#4 Altered Ascent",
+   "label": "#3 Altered Ascent",
    "clip": "s59b-rg3.mp4",
    "start": 8,
    "len": 22,
    "face": [
     0,
-    0.55,
-    0.3,
-    0.45
+    0.65,
+    0.28,
+    0.35
    ],
    "game": [
     0,
@@ -139,15 +102,15 @@
    ]
   },
   {
-   "label": "#5 Bloodbath",
-   "clip": "s59b-rg3.mp4",
-   "start": 42,
-   "len": 17,
+   "label": "#4 Red demon - 74%",
+   "clip": "s59a-tw5.mp4",
+   "start": 26,
+   "len": 16,
    "face": [
     0,
-    0.55,
-    0.25,
-    0.45
+    0.6,
+    0.3,
+    0.4
    ],
    "game": [
     0,
@@ -155,17 +118,49 @@
     1,
     1
    ],
+   "chat": [
+    0,
+    0,
+    0.23,
+    0.25
+   ],
    "credit": "GD streamers (YouTube)",
    "subs": [
     [
      1,
      8,
-     "BLOODBATH"
+     "CHAT IS WATCHING"
     ],
     [
      9,
-     16,
-     "PURE RAGE"
+     15,
+     "PURE FOCUS"
+    ]
+   ]
+  },
+  {
+   "label": "#5 Chat vs the level",
+   "clip": "s59b-rg4.mp4",
+   "start": 40,
+   "len": 14,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "JumpmanNick1 (YouTube)",
+   "subs": [
+    [
+     1,
+     7,
+     "CHAT IS SPAMMING"
+    ],
+    [
+     8,
+     13,
+     "UNREAL"
     ]
    ]
   }
@@ -177,10 +172,10 @@
   "start": 12,
   "len": 5,
   "face": [
-   0,
-   0.5,
-   0.32,
-   0.5
+   0.2,
+   0.3,
+   0.4,
+   0.7
   ],
   "game": [
    0,

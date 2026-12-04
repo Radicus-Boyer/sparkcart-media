@@ -13,24 +13,6 @@
    "clip": "s59a-tw3.mp4",
    "start": 5,
    "len": 24,
-   "face": [
-    0,
-    0,
-    0.27,
-    0.34
-   ],
-   "game": [
-    0.27,
-    0,
-    0.73,
-    0.82
-   ],
-   "chat": [
-    0,
-    0.34,
-    0.27,
-    0.3
-   ],
    "credit": "GD streamers (YouTube)",
    "subs": [
     [
@@ -43,54 +25,35 @@
      23,
      "HIS FACE SAYS IT ALL"
     ]
-   ]
-  },
-  {
-   "label": "#2 Hardest levels - live reaction",
-   "clip": "s59a-tw5.mp4",
-   "start": 22,
-   "len": 24,
+   ],
    "face": [
     0,
-    0.6,
-    0.25,
-    0.4
+    0.26,
+    0.27,
+    0.3
    ],
    "game": [
+    0.27,
     0,
-    0,
-    1,
-    1
+    0.71,
+    0.78
    ],
    "chat": [
     0,
-    0.05,
-    0.2,
-    0.5
-   ],
-   "credit": "GD streamers (YouTube)",
-   "subs": [
-    [
-     1,
-     10,
-     "PURE FOCUS"
-    ],
-    [
-     11,
-     23,
-     "THEN IT HITS"
-    ]
+    0.56,
+    0.27,
+    0.2
    ]
   },
   {
-   "label": "#3 Change of Scene - chat reacts",
+   "label": "#2 Change of Scene - chat reacts",
    "clip": "s59a-tw7.mp4",
    "start": 8,
    "len": 22,
    "face": [
-    0.72,
+    0.73,
     0,
-    0.28,
+    0.27,
     0.22
    ],
    "game": [
@@ -100,10 +63,10 @@
     1
    ],
    "chat": [
-    0.7,
-    0.22,
-    0.3,
-    0.78
+    0.72,
+    0.31,
+    0.28,
+    0.35
    ],
    "credit": "GD streamers (YouTube)",
    "subs": [
@@ -120,10 +83,31 @@
    ]
   },
   {
-   "label": "#4 Reaction with chat",
+   "label": "#3 Zoink reacts",
+   "clip": "s59b-rg4.mp4",
+   "start": 18,
+   "len": 10,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Zoink (YouTube)",
+   "subs": [
+    [
+     1,
+     9,
+     "WHAT IS HAPPENING"
+    ]
+   ]
+  },
+  {
+   "label": "#4 Conix reacts - chat",
    "clip": "s59b-rg4.mp4",
    "start": 28,
-   "len": 20,
+   "len": 14,
    "solo": true,
    "game": [
     0,
@@ -135,38 +119,49 @@
    "subs": [
     [
      1,
-     9,
-     "WHAT IS HAPPENING"
+     7,
+     "HE CAN'T BELIEVE IT"
     ],
     [
-     10,
-     19,
-     "CHAT CAN'T BELIEVE IT"
+     8,
+     13,
+     "CHAT IS LOSING IT"
     ]
    ]
   },
   {
-   "label": "#5 Chat in disbelief",
-   "clip": "s59b-rg4.mp4",
-   "start": 46,
-   "len": 14,
-   "solo": true,
+   "label": "#5 Streamer + chat",
+   "clip": "s59a-tw6.mp4",
+   "start": 48,
+   "len": 12,
+   "face": [
+    0.72,
+    0,
+    0.28,
+    0.28
+   ],
    "game": [
     0,
     0,
     1,
     1
    ],
-   "credit": "JumpmanNick1 (YouTube)",
+   "chat": [
+    0.72,
+    0.28,
+    0.28,
+    0.4
+   ],
+   "credit": "GD streamers (YouTube)",
    "subs": [
     [
      1,
-     7,
-     "CHAT IS SPAMMING"
+     6,
+     "CHAT SAW IT"
     ],
     [
-     8,
-     13,
+     7,
+     11,
      "UNREAL"
     ]
    ]
@@ -178,24 +173,6 @@
   "clip": "s59a-tw3.mp4",
   "start": 20,
   "len": 5,
-  "face": [
-   0,
-   0,
-   0.27,
-   0.34
-  ],
-  "game": [
-   0.27,
-   0,
-   0.73,
-   0.82
-  ],
-  "chat": [
-   0,
-   0.34,
-   0.27,
-   0.3
-  ],
   "credit": "GD streamers (YouTube)",
   "subs": [
    [
@@ -203,6 +180,24 @@
     4.6,
     "WHICH WAS BEST?"
    ]
+  ],
+  "face": [
+   0,
+   0.26,
+   0.27,
+   0.3
+  ],
+  "game": [
+   0.27,
+   0,
+   0.71,
+   0.78
+  ],
+  "chat": [
+   0,
+   0.56,
+   0.27,
+   0.2
   ]
  }
 }
