@@ -157,20 +157,20 @@
    ]
   },
   {
-   "label": "#1 One attempt, new level",
-   "clip": "s60b-z5.mp4",
+   "label": "#1 Locked in on stream",
+   "clip": "s60b-z3.mp4",
    "start": 34,
    "len": 20,
    "subs": [
     [
      1,
      9,
-     "NEXT LEVEL"
+     "NEXT ATTEMPT"
     ],
     [
      10,
      19,
-     "ONE LIFE"
+     "STAY FOCUSED"
     ]
    ],
    "credit": "Zoink (YouTube)",
