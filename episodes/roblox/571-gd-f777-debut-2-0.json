@@ -1,0 +1,135 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 571,
+ "slug": "571-gd-f777-debut-2-0",
+ "file": "571 An EDM Artist Made His Geometry Dash Debut in Update 2.0.mp4",
+ "target": 0,
+ "accent": "#aa00ff",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "F-777": "F seven seven",
+  "Clubstep": "Club step"
+ },
+ "lines": [
+  {
+   "t": "An EDM artist made his Geometry Dash music debut in update two point oh.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles (YouTube)",
+     "clip": "gd60-ff-a.mp4",
+     "start": 0.0
+    },
+    "big": "[MUSIC DEBUT]\nF-777",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Update two point oh came out in August 2015.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles (YouTube)",
+     "clip": "gd60-ff-c.mp4",
+     "start": 0.0
+    },
+    "big": "[AUG 2015]\nUPDATE 2.0",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "His song Deadlocked became the music of a brand new Demon level.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles (YouTube)",
+     "clip": "gd60-ff-b.mp4",
+     "start": 0.0
+    },
+    "big": "[NEW DEMON]\nDEADLOCKED",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It was one of two new main levels, alongside Geometrical Dominator.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles (YouTube)",
+     "clip": "gd60-ff-a.mp4",
+     "start": 7.0
+    },
+    "big": "[2 NEW LEVELS]\nDOMINATOR TOO",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Is Deadlocked your favorite F-777 track?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles (YouTube)",
+     "clip": "gd60-ff-b.mp4",
+     "start": 7.0
+    },
+    "big": "FAVORITE\nF-777 TRACK?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles (YouTube)",
+     "clip": "gd60-ff-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

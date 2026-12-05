@@ -1,0 +1,135 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 566,
+ "slug": "566-gd-mirror-portal-1-1",
+ "file": "566 Geometry Dash Added a Portal That Flips the Whole Level.mp4",
+ "target": 0,
+ "accent": "#00e5ff",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "F-777": "F seven seven",
+  "Clubstep": "Club step"
+ },
+ "lines": [
+  {
+   "t": "Geometry Dash added a portal that flips your whole level backwards.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: bigspike (YouTube)",
+     "clip": "gd60-mi-a.mp4",
+     "start": 0.0
+    },
+    "big": "[NEW PORTAL]\nMIRROR PORTAL",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It arrived in update one point one, in October 2013.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: bigspike (YouTube)",
+     "clip": "gd60-mi-c.mp4",
+     "start": 0.0
+    },
+    "big": "[OCT 2013]\nUPDATE 1.1",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It reverses the direction of the level, so everything scrolls the other way.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: bigspike (YouTube)",
+     "clip": "gd60-mi-b.mp4",
+     "start": 0.0
+    },
+    "big": "[REVERSED]\nLEVEL DIRECTION",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "That update also added Time Machine as the eighth official level.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: bigspike (YouTube)",
+     "clip": "gd60-mi-a.mp4",
+     "start": 7.0
+    },
+    "big": "[ALSO ADDED]\nTIME MACHINE",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Do you like mirrored levels?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: bigspike (YouTube)",
+     "clip": "gd60-mi-b.mp4",
+     "start": 7.0
+    },
+    "big": "MIRRORED\nLEVELS?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: bigspike (YouTube)",
+     "clip": "gd60-mi-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

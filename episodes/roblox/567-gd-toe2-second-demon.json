@@ -1,0 +1,135 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 567,
+ "slug": "567-gd-toe2-second-demon",
+ "file": "567 Theory of Everything 2 Was Only the Second Official Demon Level.mp4",
+ "target": 0,
+ "accent": "#ff1744",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "F-777": "F seven seven",
+  "Clubstep": "Club step"
+ },
+ "lines": [
+  {
+   "t": "Theory of Everything two was only the second official Demon level in Geometry Dash.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; RodrigoYiyo (YouTube)",
+     "clip": "gd60-te-a.mp4",
+     "start": 0.0
+    },
+    "big": "[SECOND DEMON]\nTOE 2",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It arrived in update one point nine, in 2014.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; RodrigoYiyo (YouTube)",
+     "clip": "gd60-te-c.mp4",
+     "start": 0.0
+    },
+    "big": "[2014]\nUPDATE 1.9",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "The first official Demon was Clubstep, so Theory of Everything two followed it.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; RodrigoYiyo (YouTube)",
+     "clip": "gd60-te-b.mp4",
+     "start": 0.0
+    },
+    "big": "[FIRST DEMON]\nCLUBSTEP",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "That same update also added wave mode.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; RodrigoYiyo (YouTube)",
+     "clip": "gd60-te-a.mp4",
+     "start": 7.0
+    },
+    "big": "[ALSO ADDED]\nWAVE MODE",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Did you ever beat Theory of Everything two?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; RodrigoYiyo (YouTube)",
+     "clip": "gd60-te-b.mp4",
+     "start": 7.0
+    },
+    "big": "BEAT\nTOE 2?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; RodrigoYiyo (YouTube)",
+     "clip": "gd60-te-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

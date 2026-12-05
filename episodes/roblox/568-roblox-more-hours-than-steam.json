@@ -1,0 +1,127 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 568,
+ "slug": "568-roblox-more-hours-than-steam",
+ "file": "568 Roblox Players Spend More Hours Than Steam, PlayStation and Fortnite Combined.mp4",
+ "target": 0,
+ "accent": "#00b0ff",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#00b0ff",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks"
+ },
+ "lines": [
+  {
+   "t": "Roblox players now spend more time on it than on Steam, PlayStation and Fortnite combined, an analyst says.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb60-hr-a.mp4",
+     "start": 0.0
+    },
+    "big": "MORE THAN STEAM\nAND PLAYSTATION",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "ROBLOX 2025"
+   }
+  },
+  {
+   "t": "The estimate is roughly ten billion hours a month in 2025.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb60-hr-c.mp4",
+     "start": 0.0
+    },
+    "big": "10 BILLION\nHOURS A MONTH",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Roblox alone made up sixty seven percent of the games industry's growth outside China that year.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb60-hr-b.mp4",
+     "start": 0.0
+    },
+    "big": "67% OF\nINDUSTRY GROWTH",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Most of the games on it are made by creators.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb60-hr-a.mp4",
+     "start": 7.0
+    },
+    "big": "MADE BY\nCREATORS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "How many hours a week do you play?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb60-hr-b.mp4",
+     "start": 7.0
+    },
+    "big": "HOURS\nPER WEEK?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb60-hr-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}

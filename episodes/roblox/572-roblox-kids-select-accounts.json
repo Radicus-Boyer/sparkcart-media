@@ -1,0 +1,127 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 572,
+ "slug": "572-roblox-kids-select-accounts",
+ "file": "572 Roblox Now Has Special Accounts Just for Kids.mp4",
+ "target": 0,
+ "accent": "#ff9100",
+ "voice": "am_fenrir",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ff9100",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks"
+ },
+ "lines": [
+  {
+   "t": "Roblox now has special accounts made just for kids.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MLA; Roblox players (YouTube)",
+     "clip": "rb60-ks-a.mp4",
+     "start": 0.0
+    },
+    "big": "KIDS\nACCOUNTS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "ROBLOX SAFETY"
+   }
+  },
+  {
+   "t": "Roblox rolled out Kids and Select accounts in June 2026.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MLA; Roblox players (YouTube)",
+     "clip": "rb60-ks-c.mp4",
+     "start": 0.0
+    },
+    "big": "JUNE 2026\nROLLOUT",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "They come with tighter age based controls.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MLA; Roblox players (YouTube)",
+     "clip": "rb60-ks-b.mp4",
+     "start": 0.0
+    },
+    "big": "TIGHTER\nAGE CONTROLS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Games available to those accounts must pass additional review first.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MLA; Roblox players (YouTube)",
+     "clip": "rb60-ks-a.mp4",
+     "start": 7.0
+    },
+    "big": "EXTRA REVIEW\nFOR GAMES",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Do you have a Kids account?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MLA; Roblox players (YouTube)",
+     "clip": "rb60-ks-b.mp4",
+     "start": 7.0
+    },
+    "big": "KIDS\nACCOUNT?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: MLA; Roblox players (YouTube)",
+     "clip": "rb60-ks-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}

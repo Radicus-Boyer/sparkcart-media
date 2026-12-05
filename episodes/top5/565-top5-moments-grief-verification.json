@@ -1,0 +1,203 @@
+{
+ "preset": "top5",
+ "num": 565,
+ "slug": "565-top5-moments-grief-verification",
+ "file": "565 Top 5 Moments From Grief's Verification Stream.mp4",
+ "title": "TOP 5 MOMENTS FROM\nGRIEF'S VERIFICATION",
+ "accent": "#ff1744",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#5 Deep in the grind",
+   "clip": "s60a-g1.mp4",
+   "start": 12,
+   "len": 22,
+   "face": [
+    0,
+    0.7,
+    0.18,
+    0.3
+   ],
+   "game": [
+    0,
+    0,
+    0.74,
+    0.7
+   ],
+   "chat": [
+    0.74,
+    0,
+    0.26,
+    1.0
+   ],
+   "credit": "Doggie (YouTube)",
+   "subs": [
+    [
+     1,
+     10,
+     "HOURS INTO THE GRIND"
+    ],
+    [
+     11,
+     21,
+     "CHAT IS LOCKED IN"
+    ]
+   ]
+  },
+  {
+   "label": "#4 Chat on every attempt",
+   "clip": "s60a-g2.mp4",
+   "start": 8,
+   "len": 22,
+   "face": [
+    0,
+    0.7,
+    0.28,
+    0.3
+   ],
+   "game": [
+    0,
+    0,
+    0.75,
+    0.7
+   ],
+   "chat": [
+    0.76,
+    0,
+    0.24,
+    1.0
+   ],
+   "credit": "Doggie (YouTube)",
+   "subs": [
+    [
+     1,
+     10,
+     "ONE MISTAKE"
+    ],
+    [
+     11,
+     21,
+     "BACK TO THE START"
+    ]
+   ]
+  },
+  {
+   "label": "#3 Subs gifted on stream",
+   "clip": "s60a-g3.mp4",
+   "start": 0,
+   "len": 12,
+   "face": [
+    0,
+    0.78,
+    0.22,
+    0.22
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.78
+   ],
+   "credit": "Doggie (YouTube)",
+   "subs": [
+    [
+     1,
+     11,
+     "RobTopGames GIFTS 200 SUBS"
+    ]
+   ]
+  },
+  {
+   "label": "#2 Streamers react",
+   "clip": "s60a-g4.mp4",
+   "start": 8,
+   "len": 18,
+   "face": [
+    0,
+    0.78,
+    0.2,
+    0.22
+   ],
+   "game": [
+    0,
+    0,
+    0.75,
+    0.78
+   ],
+   "chat": [
+    0.78,
+    0.1,
+    0.22,
+    0.8
+   ],
+   "credit": "GD streamers (YouTube)",
+   "subs": [
+    [
+     1,
+     9,
+     "LEVEL COMPLETE!"
+    ],
+    [
+     10,
+     17,
+     "CHAT EXPLODES"
+    ]
+   ]
+  },
+  {
+   "label": "#1 The face after",
+   "clip": "s60a-g3.mp4",
+   "start": 50,
+   "len": 9,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Doggie (YouTube)",
+   "subs": [
+    [
+     1,
+     8,
+     "THE SMILE SAYS IT ALL"
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "say": "Which moment was the best? Help a small creator hit 1000 subs by Christmas!",
+  "big": "BEST\nMOMENT?",
+  "clip": "s60a-g2.mp4",
+  "start": 30,
+  "len": 5,
+  "face": [
+   0,
+   0.7,
+   0.28,
+   0.3
+  ],
+  "game": [
+   0,
+   0,
+   0.75,
+   0.7
+  ],
+  "chat": [
+   0.76,
+   0,
+   0.24,
+   1.0
+  ],
+  "credit": "Doggie (YouTube)",
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH WAS BEST?"
+   ]
+  ]
+ }
+}

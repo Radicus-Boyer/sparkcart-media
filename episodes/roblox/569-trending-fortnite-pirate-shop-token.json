@@ -1,0 +1,128 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 569,
+ "slug": "569-trending-fortnite-pirate-shop-token",
+ "file": "569 The Fortnite Pirate Shop Token Meme Explained.mp4",
+ "target": 0,
+ "accent": "#ffd600",
+ "voice": "am_puck",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffd600",
+  "cy": 1470
+ },
+ "pron": {
+  "Fortnite": "Fort-night",
+  "V-Bucks": "V bucks"
+ },
+ "lines": [
+  {
+   "t": "One Fortnite chest drop can make the entire Item Shop free.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JCM; Ali-A (YouTube)",
+     "clip": "tr60-pt-a.mp4",
+     "start": 0.0
+    },
+    "big": "FREE ITEM\nSHOP",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "It is the Pirate Shop Token, and Epic confirmed the odds at one in one hundred thirty seven thousand five hundred per chest.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JCM; Ali-A (YouTube)",
+     "clip": "tr60-pt-c.mp4",
+     "start": 0.0
+    },
+    "big": "1 IN 137,500\nPER CHEST",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Activate it, and every V-Bucks item in the shop is free for fourteen days.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JCM; Ali-A (YouTube)",
+     "clip": "tr60-pt-b.mp4",
+     "start": 0.0
+    },
+    "big": "FREE FOR\n14 DAYS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "It even placed fifth in Know Your Meme's Meme of the Month poll for November.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JCM; Ali-A (YouTube)",
+     "clip": "tr60-pt-a.mp4",
+     "start": 5.0
+    },
+    "big": "5TH IN MEME\nOF THE MONTH",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Would you open chests all day for it?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JCM; Ali-A (YouTube)",
+     "clip": "tr60-pt-b.mp4",
+     "start": 7.0
+    },
+    "big": "OPEN CHESTS\nALL DAY?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JCM; Ali-A (YouTube)",
+     "clip": "tr60-pt-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

@@ -1,0 +1,230 @@
+{
+ "preset": "top5",
+ "num": 570,
+ "slug": "570-top5-zoink-stream-moments",
+ "file": "570 Top 5 Zoink Stream Moments in Geometry Dash.mp4",
+ "title": "TOP 5 ZOINK STREAM\nMOMENTS IN GD",
+ "accent": "#00e676",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#5 Injury - first victor",
+   "clip": "s60b-z2.mp4",
+   "start": 34,
+   "len": 22,
+   "subs": [
+    [
+     1,
+     10,
+     "THE FINAL STRETCH"
+    ],
+    [
+     11,
+     21,
+     "LEVEL COMPLETE!"
+    ]
+   ],
+   "credit": "Zoink (YouTube)",
+   "face": [
+    0,
+    0.78,
+    0.27,
+    0.22
+   ],
+   "chat": [
+    0.6,
+    0.84,
+    0.4,
+    0.16
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.8
+   ]
+  },
+  {
+   "label": "#4 Bloodbath - $100 challenge",
+   "clip": "s60b-z1.mp4",
+   "start": 34,
+   "len": 24,
+   "subs": [
+    [
+     1,
+     12,
+     "ONE MISTAKE = RESTART"
+    ],
+    [
+     13,
+     23,
+     "CHAT IS WATCHING"
+    ]
+   ],
+   "credit": "Zoink (YouTube)",
+   "face": [
+    0,
+    0.78,
+    0.27,
+    0.22
+   ],
+   "chat": [
+    0.6,
+    0.84,
+    0.4,
+    0.16
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.8
+   ]
+  },
+  {
+   "label": "#3 Extreme demon run",
+   "clip": "s60b-z3.mp4",
+   "start": 4,
+   "len": 22,
+   "subs": [
+    [
+     1,
+     10,
+     "LOCKED IN"
+    ],
+    [
+     11,
+     21,
+     "PURE FOCUS"
+    ]
+   ],
+   "credit": "Zoink (YouTube)",
+   "face": [
+    0,
+    0.78,
+    0.27,
+    0.22
+   ],
+   "chat": [
+    0.6,
+    0.84,
+    0.4,
+    0.16
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.8
+   ]
+  },
+  {
+   "label": "#2 One attempt per extreme demon",
+   "clip": "s60b-z5.mp4",
+   "start": 6,
+   "len": 20,
+   "subs": [
+    [
+     1,
+     9,
+     "ONE ATTEMPT ONLY"
+    ],
+    [
+     10,
+     19,
+     "NO PRACTICE"
+    ]
+   ],
+   "credit": "Zoink (YouTube)",
+   "face": [
+    0,
+    0.78,
+    0.27,
+    0.22
+   ],
+   "chat": [
+    0.6,
+    0.84,
+    0.4,
+    0.16
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.8
+   ]
+  },
+  {
+   "label": "#1 One attempt, new level",
+   "clip": "s60b-z5.mp4",
+   "start": 34,
+   "len": 20,
+   "subs": [
+    [
+     1,
+     9,
+     "NEXT LEVEL"
+    ],
+    [
+     10,
+     19,
+     "ONE LIFE"
+    ]
+   ],
+   "credit": "Zoink (YouTube)",
+   "face": [
+    0,
+    0.78,
+    0.27,
+    0.22
+   ],
+   "chat": [
+    0.6,
+    0.84,
+    0.4,
+    0.16
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.8
+   ]
+  }
+ ],
+ "end": {
+  "say": "Which Zoink moment was the best? Help a small creator hit 1000 subs by Christmas!",
+  "big": "BEST\nMOMENT?",
+  "clip": "s60b-z1.mp4",
+  "start": 10,
+  "len": 5,
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH WAS BEST?"
+   ]
+  ],
+  "credit": "Zoink (YouTube)",
+  "face": [
+   0,
+   0.78,
+   0.27,
+   0.22
+  ],
+  "chat": [
+   0.6,
+   0.84,
+   0.4,
+   0.16
+  ],
+  "game": [
+   0,
+   0,
+   1,
+   0.8
+  ]
+ }
+}

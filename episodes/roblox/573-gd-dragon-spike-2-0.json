@@ -1,0 +1,135 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 573,
+ "slug": "573-gd-dragon-spike-2-0",
+ "file": "573 Geometry Dash 2.0 Added a Spike That Chomps at You.mp4",
+ "target": 0,
+ "accent": "#76ff03",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "F-777": "F seven seven",
+  "Clubstep": "Club step"
+ },
+ "lines": [
+  {
+   "t": "Geometry Dash once added a spike that bites you.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Nexus [GD]; JaimeSan (YouTube)",
+     "clip": "gd60-ds-a.mp4",
+     "start": 0.0
+    },
+    "big": "[NEW HAZARD]\nDRAGON SPIKE",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "The dragon spike chomps at the player, and it came with update two point oh in August 2015.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Nexus [GD]; JaimeSan (YouTube)",
+     "clip": "gd60-ds-c.mp4",
+     "start": 0.0
+    },
+    "big": "[AUG 2015]\nUPDATE 2.0",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Version Museum calls update two point oh the biggest in the game's history.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Nexus [GD]; JaimeSan (YouTube)",
+     "clip": "gd60-ds-b.mp4",
+     "start": 0.0
+    },
+    "big": "[BIGGEST UPDATE]\nUP TO THEN",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It also added robot mode and the green jump ring.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Nexus [GD]; JaimeSan (YouTube)",
+     "clip": "gd60-ds-a.mp4",
+     "start": 7.0
+    },
+    "big": "[ALSO ADDED]\nROBOT + GREEN RING",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Do dragon spikes get you?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Nexus [GD]; JaimeSan (YouTube)",
+     "clip": "gd60-ds-b.mp4",
+     "start": 7.0
+    },
+    "big": "DRAGON\nSPIKES?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Nexus [GD]; JaimeSan (YouTube)",
+     "clip": "gd60-ds-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

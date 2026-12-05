@@ -1,0 +1,128 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 574,
+ "slug": "574-trending-miku-world-cup-custody",
+ "file": "574 Hatsune Miku Got Passed Between Countries at the World Cup.mp4",
+ "target": 0,
+ "accent": "#ff4081",
+ "voice": "am_liam",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ff4081",
+  "cy": 1470
+ },
+ "pron": {
+  "Hatsune": "Hot-soo-neh",
+  "Miku": "Mee-koo"
+ },
+ "lines": [
+  {
+   "t": "Hatsune Miku got passed between countries during the twenty twenty six World Cup.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Miku fans (YouTube)",
+     "clip": "tr60-mk-a.mp4",
+     "start": 0.0
+    },
+    "big": "MIKU CUSTODY\nBATTLE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "It started when fans joked that whoever won Japan versus Brazil keeps Miku.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Miku fans (YouTube)",
+     "clip": "tr60-mk-c.mp4",
+     "start": 0.0
+    },
+    "big": "WINNER\nKEEPS MIKU",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Custody went from Japan to Brazil, then to Norway, as each team was knocked out.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Miku fans (YouTube)",
+     "clip": "tr60-mk-b.mp4",
+     "start": 0.0
+    },
+    "big": "JAPAN, BRAZIL,\nNORWAY",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Then England beat Norway two to one in extra time and took custody.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Miku fans (YouTube)",
+     "clip": "tr60-mk-a.mp4",
+     "start": 5.0
+    },
+    "big": "ENGLAND\nTAKES MIKU",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Which country should keep Miku?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Miku fans (YouTube)",
+     "clip": "tr60-mk-b.mp4",
+     "start": 7.0
+    },
+    "big": "WHO KEEPS\nMIKU?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Miku fans (YouTube)",
+     "clip": "tr60-mk-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "MEME LORE"
+}
