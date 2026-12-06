@@ -1,0 +1,127 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 584,
+ "slug": "584-trending-v-stepped-into-the-crowd",
+ "file": "584 Why Every Reel Says V Stepped Into the Crowd.mp4",
+ "target": 0,
+ "accent": "#ff4081",
+ "voice": "am_liam",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ff4081",
+  "cy": 1470
+ },
+ "pron": {
+  "BTS": "B T S"
+ },
+ "lines": [
+  {
+   "t": "Why does every Reel say V stepped into the crowd?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme explainer videos (YouTube)",
+     "clip": "tr61-vc-a.mp4",
+     "start": 0.0
+    },
+    "big": "V STEPPED\nINTO THE CROWD",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "It comes from a Vogue caption about BTS member V in October twenty twenty five.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme explainer videos (YouTube)",
+     "clip": "tr61-vc-c.mp4",
+     "start": 0.0
+    },
+    "big": "VOGUE CAPTION\nOCT 2025",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "In May twenty twenty six, people began pasting it into unrelated videos, reportedly to game the algorithm.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme explainer videos (YouTube)",
+     "clip": "tr61-vc-b.mp4",
+     "start": 0.0
+    },
+    "big": "COPY-PASTED\nEVERYWHERE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "By July, memes mocked the overuse, even casting the Cyberpunk hero V.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme explainer videos (YouTube)",
+     "clip": "tr61-vc-a.mp4",
+     "start": 5.0
+    },
+    "big": "CYBERPUNK\nV MEME",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Have you seen it in your Reels?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme explainer videos (YouTube)",
+     "clip": "tr61-vc-b.mp4",
+     "start": 7.0
+    },
+    "big": "SEEN IT IN\nREELS?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme explainer videos (YouTube)",
+     "clip": "tr61-vc-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

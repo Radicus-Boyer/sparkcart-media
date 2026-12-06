@@ -1,0 +1,127 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 582,
+ "slug": "582-roblox-offline-play-coming",
+ "file": "582 Roblox Is Adding Offline Play.mp4",
+ "target": 0,
+ "accent": "#ff9100",
+ "voice": "am_fenrir",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ff9100",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks"
+ },
+ "lines": [
+  {
+   "t": "Roblox is adding offline play.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb61-off-a.mp4",
+     "start": 0.0
+    },
+    "big": "[NEW FEATURE]\nOFFLINE PLAY",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "ROBLOX RDC 2026"
+   }
+  },
+  {
+   "t": "Creators will be able to enable offline solo play next to live multiplayer.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb61-off-c.mp4",
+     "start": 0.0
+    },
+    "big": "SOLO PLUS\nMULTIPLAYER",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Roblox says you could keep playing on a subway or in the air.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb61-off-b.mp4",
+     "start": 0.0
+    },
+    "big": "SUBWAY\nOR PLANE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Offline play is planned for mid twenty twenty seven, with early access sooner.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb61-off-a.mp4",
+     "start": 7.0
+    },
+    "big": "MID 2027\nEARLY ACCESS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Would you play Roblox on a plane?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb61-off-b.mp4",
+     "start": 7.0
+    },
+    "big": "ON A\nPLANE?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb61-off-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}

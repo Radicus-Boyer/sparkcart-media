@@ -1,0 +1,125 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 579,
+ "slug": "579-trending-folk-valley-cat",
+ "file": "579 The Folk Valley Cat Meme Explained.mp4",
+ "target": 0,
+ "accent": "#ffd600",
+ "voice": "am_puck",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffd600",
+  "cy": 1470
+ },
+ "pron": {},
+ "lines": [
+  {
+   "t": "A gray cat with new haircuts is taking over TikTok.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme explainer videos (YouTube)",
+     "clip": "tr61-fv-a.mp4",
+     "start": 0.0
+    },
+    "big": "FOLK VALLEY\nCAT",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "The memes say he lives in a fictional city called Folk Valley.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme explainer videos (YouTube)",
+     "clip": "tr61-fv-c.mp4",
+     "start": 0.0
+    },
+    "big": "FICTIONAL\nCITY",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Folk Valley memes began in March twenty twenty six, and the cat took off in late May.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme explainer videos (YouTube)",
+     "clip": "tr61-fv-b.mp4",
+     "start": 0.0
+    },
+    "big": "CAT TOOK OFF\nIN MAY",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "They are usually set to the sound of birds chirping.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme explainer videos (YouTube)",
+     "clip": "tr61-fv-a.mp4",
+     "start": 5.0
+    },
+    "big": "BIRDS\nCHIRPING",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "What haircut should the cat get next?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme explainer videos (YouTube)",
+     "clip": "tr61-fv-b.mp4",
+     "start": 7.0
+    },
+    "big": "NEXT\nHAIRCUT?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme explainer videos (YouTube)",
+     "clip": "tr61-fv-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

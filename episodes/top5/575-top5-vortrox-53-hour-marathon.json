@@ -1,0 +1,214 @@
+{
+ "preset": "top5",
+ "num": 575,
+ "slug": "575-top5-vortrox-53-hour-marathon",
+ "file": "575 Top 5 Moments From Vortrox's 53 Hour Geometry Dash Marathon.mp4",
+ "title": "TOP 5 MOMENTS FROM\nVORTROX'S 53H MARATHON",
+ "accent": "#ff1744",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#5 Neon wave, hour 9",
+   "clip": "s61a-v4.mp4",
+   "start": 10,
+   "len": 18,
+   "subs": [
+    [
+     1,
+     9,
+     "HOUR 9 OF 53"
+    ],
+    [
+     10,
+     17,
+     "DONATIONS ROLLING IN"
+    ]
+   ],
+   "face": [
+    0.7,
+    0,
+    0.3,
+    0.4
+   ],
+   "chat": [
+    0.7,
+    0.4,
+    0.3,
+    0.38
+   ],
+   "game": [
+    0,
+    0,
+    0.7,
+    0.86
+   ],
+   "credit": "Vortrox (YouTube)"
+  },
+  {
+   "label": "#4 Red section run",
+   "clip": "s61e-v2.mp4",
+   "start": 4,
+   "len": 20,
+   "subs": [
+    [
+     1,
+     10,
+     "53 HOUR MARATHON"
+    ],
+    [
+     11,
+     19,
+     "CHAT IS WATCHING"
+    ]
+   ],
+   "face": [
+    0.7,
+    0,
+    0.3,
+    0.4
+   ],
+   "chat": [
+    0.7,
+    0.4,
+    0.3,
+    0.38
+   ],
+   "game": [
+    0,
+    0,
+    0.7,
+    0.86
+   ],
+   "credit": "Vortrox (YouTube)"
+  },
+  {
+   "label": "#3 Lone Startpos grind",
+   "clip": "s61e-v3.mp4",
+   "start": 2,
+   "len": 22,
+   "subs": [
+    [
+     1,
+     11,
+     "LONE STARTPOS GRIND"
+    ],
+    [
+     12,
+     21,
+     "ATTEMPT BY ATTEMPT"
+    ]
+   ],
+   "face": [
+    0.7,
+    0,
+    0.3,
+    0.4
+   ],
+   "chat": [
+    0.7,
+    0.4,
+    0.3,
+    0.38
+   ],
+   "game": [
+    0,
+    0,
+    0.7,
+    0.86
+   ],
+   "credit": "Vortrox (YouTube)"
+  },
+  {
+   "label": "#2 Green wave run",
+   "clip": "s61e-v5.mp4",
+   "start": 2,
+   "len": 20,
+   "subs": [
+    [
+     1,
+     10,
+     "WAVE RUN"
+    ],
+    [
+     11,
+     19,
+     "ONE MORE TRY"
+    ]
+   ],
+   "face": [
+    0.7,
+    0,
+    0.3,
+    0.4
+   ],
+   "chat": [
+    0.7,
+    0.4,
+    0.3,
+    0.38
+   ],
+   "game": [
+    0,
+    0,
+    0.7,
+    0.86
+   ],
+   "credit": "Vortrox (YouTube)"
+  },
+  {
+   "label": "#1 The streamer's face",
+   "clip": "s61e-v1.mp4",
+   "start": 0,
+   "len": 9,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Vortrox (YouTube)",
+   "subs": [
+    [
+     1,
+     8,
+     "THE FACE SAYS IT ALL"
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "say": "Which moment was the best? Help a small creator hit 1000 subs by Christmas!",
+  "big": "BEST\nMOMENT?",
+  "clip": "s61e-v2.mp4",
+  "start": 30,
+  "len": 5,
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH WAS BEST?"
+   ]
+  ],
+  "face": [
+   0.7,
+   0,
+   0.3,
+   0.4
+  ],
+  "chat": [
+   0.7,
+   0.4,
+   0.3,
+   0.38
+  ],
+  "game": [
+   0,
+   0,
+   0.7,
+   0.86
+  ],
+  "credit": "Vortrox (YouTube)"
+ }
+}

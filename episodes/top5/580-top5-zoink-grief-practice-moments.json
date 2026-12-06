@@ -1,0 +1,225 @@
+{
+ "preset": "top5",
+ "num": 580,
+ "slug": "580-top5-zoink-grief-practice-moments",
+ "file": "580 Top 5 Zoink Grief Practice Moments in Geometry Dash.mp4",
+ "title": "TOP 5 ZOINK GRIEF\nPRACTICE MOMENTS",
+ "accent": "#00e676",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#5 Wave practice warm-up",
+   "clip": "s61d-z1.mp4",
+   "start": 0,
+   "len": 12,
+   "subs": [
+    [
+     1,
+     11,
+     "WAVE PRACTICE"
+    ]
+   ],
+   "face": [
+    0,
+    0.66,
+    0.17,
+    0.34
+   ],
+   "chat": [
+    0.78,
+    0.64,
+    0.22,
+    0.36
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.66
+   ],
+   "credit": "Zoink (YouTube)"
+  },
+  {
+   "label": "#4 Red section attempts",
+   "clip": "s61d-z1.mp4",
+   "start": 28,
+   "len": 14,
+   "subs": [
+    [
+     1,
+     7,
+     "RED SECTION"
+    ],
+    [
+     8,
+     13,
+     "CHAT IS LOCKED IN"
+    ]
+   ],
+   "face": [
+    0,
+    0.66,
+    0.17,
+    0.34
+   ],
+   "chat": [
+    0.78,
+    0.64,
+    0.22,
+    0.36
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.66
+   ],
+   "credit": "Zoink (YouTube)"
+  },
+  {
+   "label": "#3 Long practice run",
+   "clip": "s61d-z3.mp4",
+   "start": 14,
+   "len": 24,
+   "subs": [
+    [
+     1,
+     12,
+     "LONG PRACTICE RUN"
+    ],
+    [
+     13,
+     23,
+     "NO MISTAKES"
+    ]
+   ],
+   "face": [
+    0,
+    0.66,
+    0.17,
+    0.34
+   ],
+   "chat": [
+    0.78,
+    0.64,
+    0.22,
+    0.36
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.66
+   ],
+   "credit": "Zoink (YouTube)"
+  },
+  {
+   "label": "#2 Deep in the run",
+   "clip": "s61d-z4.mp4",
+   "start": 26,
+   "len": 22,
+   "subs": [
+    [
+     1,
+     11,
+     "DEEP IN THE RUN"
+    ],
+    [
+     12,
+     21,
+     "STAY FOCUSED"
+    ]
+   ],
+   "face": [
+    0,
+    0.66,
+    0.17,
+    0.34
+   ],
+   "chat": [
+    0.78,
+    0.64,
+    0.22,
+    0.36
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.66
+   ],
+   "credit": "Zoink (YouTube)"
+  },
+  {
+   "label": "#1 Another level on stream",
+   "clip": "s61d-z5.mp4",
+   "start": 0,
+   "len": 18,
+   "subs": [
+    [
+     1,
+     9,
+     "NEW LEVEL"
+    ],
+    [
+     10,
+     17,
+     "ONE ATTEMPT"
+    ]
+   ],
+   "face": [
+    0,
+    0.66,
+    0.17,
+    0.34
+   ],
+   "chat": [
+    0.78,
+    0.64,
+    0.22,
+    0.36
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.66
+   ],
+   "credit": "Zoink (YouTube)"
+  }
+ ],
+ "end": {
+  "say": "Which Zoink moment was the best? Help a small creator hit 1000 subs by Christmas!",
+  "big": "BEST\nMOMENT?",
+  "clip": "s61d-z3.mp4",
+  "start": 40,
+  "len": 5,
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH WAS BEST?"
+   ]
+  ],
+  "face": [
+   0,
+   0.66,
+   0.17,
+   0.34
+  ],
+  "chat": [
+   0.78,
+   0.64,
+   0.22,
+   0.36
+  ],
+  "game": [
+   0,
+   0,
+   1,
+   0.66
+  ],
+  "credit": "Zoink (YouTube)"
+ }
+}

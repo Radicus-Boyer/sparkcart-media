@@ -1,0 +1,134 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 583,
+ "slug": "583-gd-slopes-hexagon-force",
+ "file": "583 Geometry Dash Had No Slopes Until Update 1.8.mp4",
+ "target": 0,
+ "accent": "#aa00ff",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "F-777": "F seven seven"
+ },
+ "lines": [
+  {
+   "t": "Geometry Dash had no slopes until update one point eight.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; Nexus [GD] (YouTube)",
+     "clip": "gd61-hx-a.mp4",
+     "start": 0.0
+    },
+    "big": "[NEW BLOCKS]\nSLOPES",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "That update came out in 2014 and added the level Hexagon Force.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; Nexus [GD] (YouTube)",
+     "clip": "gd61-hx-c.mp4",
+     "start": 0.0
+    },
+    "big": "[2014]\nHEXAGON FORCE",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "The same update added dual mode, where a second inverted icon plays alongside you.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; Nexus [GD] (YouTube)",
+     "clip": "gd61-hx-b.mp4",
+     "start": 0.0
+    },
+    "big": "[ALSO ADDED]\nDUAL MODE",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Hexagon Force came right after Electrodynamix.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; Nexus [GD] (YouTube)",
+     "clip": "gd61-hx-a.mp4",
+     "start": 7.0
+    },
+    "big": "[RIGHT AFTER]\nELECTRODYNAMIX",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Are slopes your favorite block?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; Nexus [GD] (YouTube)",
+     "clip": "gd61-hx-b.mp4",
+     "start": 7.0
+    },
+    "big": "FAVORITE\nBLOCK?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; Nexus [GD] (YouTube)",
+     "clip": "gd61-hx-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

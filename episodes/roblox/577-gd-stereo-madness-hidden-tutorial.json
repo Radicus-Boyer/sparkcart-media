@@ -1,0 +1,134 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 577,
+ "slug": "577-gd-stereo-madness-hidden-tutorial",
+ "file": "577 Geometry Dash's First Level Hides a Tutorial Message.mp4",
+ "target": 0,
+ "accent": "#00e5ff",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "F-777": "F seven seven"
+ },
+ "lines": [
+  {
+   "t": "Crash into the very first spike twice, and Stereo Madness teaches you how to jump.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717 (YouTube)",
+     "clip": "gd61-sm-a.mp4",
+     "start": 0.0
+    },
+    "big": "[HIDDEN HELP]\nSTEREO MADNESS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It was the first level of Geometry Dash, released in August 2013.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717 (YouTube)",
+     "clip": "gd61-sm-c.mp4",
+     "start": 0.0
+    },
+    "big": "[AUG 2013]\nLEVEL ONE",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It is the only level without a single pad, orb, or manipulation portal.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717 (YouTube)",
+     "clip": "gd61-sm-b.mp4",
+     "start": 0.0
+    },
+    "big": "[NO ORBS]\nNO PADS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It also introduces both the cube and the ship.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717 (YouTube)",
+     "clip": "gd61-sm-a.mp4",
+     "start": 7.0
+    },
+    "big": "[TWO FORMS]\nCUBE + SHIP",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "How many tries did Stereo Madness take you?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717 (YouTube)",
+     "clip": "gd61-sm-b.mp4",
+     "start": 7.0
+    },
+    "big": "HOW MANY\nTRIES?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717 (YouTube)",
+     "clip": "gd61-sm-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}
