@@ -1,0 +1,136 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 590,
+ "slug": "590-gd-steam-100k-players",
+ "file": "590 Geometry Dash Passed 100000 Players on Steam at Once.mp4",
+ "target": 0,
+ "accent": "#ffd600",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "MDK": "M D K",
+  "SubZero": "Sub Zero",
+  "DevEx": "Dev E X"
+ },
+ "lines": [
+  {
+   "t": "Geometry Dash passed one hundred thousand players at once on Steam.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Clubstep; xStep; GD World (YouTube)",
+     "clip": "gd62-st-a.mp4",
+     "start": 0.0
+    },
+    "big": "[STEAM RECORD]\n100,000 PLAYERS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "That was in January twenty twenty six.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Clubstep; xStep; GD World (YouTube)",
+     "clip": "gd62-st-c.mp4",
+     "start": 0.0
+    },
+    "big": "[JAN 2026]\nNEW PEAK",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It broke a record of about ninety two thousand set the month before.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Clubstep; xStep; GD World (YouTube)",
+     "clip": "gd62-st-b.mp4",
+     "start": 0.0
+    },
+    "big": "[OLD RECORD]\n92,000",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "The game came out on Steam over a decade ago.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Clubstep; xStep; GD World (YouTube)",
+     "clip": "gd62-st-a.mp4",
+     "start": 7.0
+    },
+    "big": "[OVER A DECADE]\nSTILL GROWING",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Are you one of the hundred thousand?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Clubstep; xStep; GD World (YouTube)",
+     "clip": "gd62-st-b.mp4",
+     "start": 7.0
+    },
+    "big": "ONE OF\nTHE 100K?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Clubstep; xStep; GD World (YouTube)",
+     "clip": "gd62-st-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

@@ -1,0 +1,128 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 592,
+ "slug": "592-roblox-wallet-creators-paid-daily",
+ "file": "592 Roblox Creators Can Now Get Paid in Dollars Every Day.mp4",
+ "target": 0,
+ "accent": "#69f0ae",
+ "voice": "am_fenrir",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#69f0ae",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks",
+  "DevEx": "Dev E X"
+ },
+ "lines": [
+  {
+   "t": "Roblox creators can now get paid in US dollars every single day.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb62-wl-a.mp4",
+     "start": 0.0
+    },
+    "big": "PAID DAILY\nIN DOLLARS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "ROBLOX WALLET"
+   }
+  },
+  {
+   "t": "It was announced at the Roblox developer conference in September.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb62-wl-c.mp4",
+     "start": 0.0
+    },
+    "big": "ANNOUNCED\nSEPT 2026",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Creators have earned over five billion dollars through DevEx since twenty thirteen.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb62-wl-b.mp4",
+     "start": 0.0
+    },
+    "big": "$5 BILLION\nSINCE 2013",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Roblox Cards and local currency payouts arrive in twenty twenty seven.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb62-wl-a.mp4",
+     "start": 7.0
+    },
+    "big": "COMING\n2027",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Would you make a Roblox game?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb62-wl-b.mp4",
+     "start": 7.0
+    },
+    "big": "MAKE A\nGAME?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb62-wl-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}

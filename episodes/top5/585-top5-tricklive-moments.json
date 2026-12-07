@@ -1,0 +1,224 @@
+{
+ "preset": "top5",
+ "num": 585,
+ "slug": "585-top5-tricklive-moments",
+ "file": "585 Top 5 TrickLIVE Moments in Geometry Dash.mp4",
+ "title": "TOP 5 TRICKLIVE\nGEOMETRY DASH MOMENTS",
+ "accent": "#ff9100",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#5 Blue block run",
+   "clip": "s62a-t3.mp4",
+   "start": 2,
+   "len": 16,
+   "subs": [
+    [
+     1,
+     8,
+     "BLUE BLOCK RUN"
+    ],
+    [
+     9,
+     15,
+     "CHAT IS LOCKED IN"
+    ]
+   ],
+   "face": [
+    0,
+    0.31,
+    0.23,
+    0.32
+   ],
+   "chat": [
+    0,
+    0.74,
+    0.4,
+    0.26
+   ],
+   "game": [
+    0.23,
+    0,
+    0.77,
+    0.72
+   ],
+   "credit": "TrickLIVE (YouTube)"
+  },
+  {
+   "label": "#4 Neon wave attempts",
+   "clip": "s62a-t4.mp4",
+   "start": 4,
+   "len": 18,
+   "subs": [
+    [
+     1,
+     9,
+     "NEON WAVE"
+    ],
+    [
+     10,
+     17,
+     "ATTEMPT AFTER ATTEMPT"
+    ]
+   ],
+   "face": [
+    0,
+    0.69,
+    0.25,
+    0.31
+   ],
+   "chat": [
+    0.77,
+    0.66,
+    0.23,
+    0.34
+   ],
+   "game": [
+    0.24,
+    0,
+    0.76,
+    0.68
+   ],
+   "credit": "TrickLIVE (YouTube)"
+  },
+  {
+   "label": "#3 Stat counter grind",
+   "clip": "s62a-t2.mp4",
+   "start": 2,
+   "len": 18,
+   "subs": [
+    [
+     1,
+     9,
+     "STAT COUNTER GRIND"
+    ],
+    [
+     10,
+     17,
+     "ONE MORE TRY"
+    ]
+   ],
+   "face": [
+    0.77,
+    0.37,
+    0.23,
+    0.37
+   ],
+   "chat": [
+    0,
+    0.74,
+    0.5,
+    0.26
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.74
+   ],
+   "credit": "TrickLIVE (YouTube)"
+  },
+  {
+   "label": "#2 Spike gauntlet",
+   "clip": "s62a-t1.mp4",
+   "start": 4,
+   "len": 18,
+   "subs": [
+    [
+     1,
+     9,
+     "SPIKE GAUNTLET"
+    ],
+    [
+     10,
+     17,
+     "CHAT GOES WILD"
+    ]
+   ],
+   "face": [
+    0,
+    0.69,
+    0.25,
+    0.31
+   ],
+   "chat": [
+    0.77,
+    0.66,
+    0.23,
+    0.34
+   ],
+   "game": [
+    0.24,
+    0,
+    0.76,
+    0.68
+   ],
+   "credit": "TrickLIVE (YouTube)"
+  },
+  {
+   "label": "#1 Deep in the run",
+   "clip": "s62a-t5.mp4",
+   "start": 2,
+   "len": 18,
+   "subs": [
+    [
+     1,
+     9,
+     "DEEP IN THE RUN"
+    ],
+    [
+     10,
+     17,
+     "STAY FOCUSED"
+    ]
+   ],
+   "face": [
+    0,
+    0.19,
+    0.23,
+    0.32
+   ],
+   "game": [
+    0.23,
+    0,
+    0.77,
+    1
+   ],
+   "credit": "TrickLIVE (YouTube)"
+  }
+ ],
+ "end": {
+  "say": "Which TrickLIVE moment was the best? Help a small creator hit 1000 subs by Christmas!",
+  "big": "BEST\nMOMENT?",
+  "clip": "s62a-t2.mp4",
+  "start": 26,
+  "len": 5,
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH WAS BEST?"
+   ]
+  ],
+  "face": [
+   0.77,
+   0.37,
+   0.23,
+   0.37
+  ],
+  "chat": [
+   0,
+   0.74,
+   0.5,
+   0.26
+  ],
+  "game": [
+   0,
+   0,
+   1,
+   0.74
+  ],
+  "credit": "TrickLIVE (YouTube)"
+ }
+}

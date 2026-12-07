@@ -1,0 +1,127 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 594,
+ "slug": "594-trending-haminations-who-i-am-cringe",
+ "file": "594 Why TikTok Brought Back Haminations Who I Am.mp4",
+ "target": 0,
+ "accent": "#ff4081",
+ "voice": "am_liam",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ff4081",
+  "cy": 1470
+ },
+ "pron": {
+  "Haminations": "Hammy-nations"
+ },
+ "lines": [
+  {
+   "t": "Why is a twenty nineteen music video back on TikTok?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: cringe compilation videos (YouTube)",
+     "clip": "tr62-hm-a.mp4",
+     "start": 0.0
+    },
+    "big": "WHO I AM\nIS BACK",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "YouTuber Haminations uploaded it on December twenty first, twenty nineteen.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: cringe compilation videos (YouTube)",
+     "clip": "tr62-hm-c.mp4",
+     "start": 0.0
+    },
+    "big": "UPLOADED\nDEC 2019",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "In September twenty twenty six, clips resurfaced on TikTok.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: cringe compilation videos (YouTube)",
+     "clip": "tr62-hm-b.mp4",
+     "start": 0.0
+    },
+    "big": "RESURFACED\nSEPT 2026",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Now people use it to joke about cringe.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: cringe compilation videos (YouTube)",
+     "clip": "tr62-hm-a.mp4",
+     "start": 5.0
+    },
+    "big": "CRINGE\nMEME",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Is it really cringe?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: cringe compilation videos (YouTube)",
+     "clip": "tr62-hm-b.mp4",
+     "start": 7.0
+    },
+    "big": "REALLY\nCRINGE?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: cringe compilation videos (YouTube)",
+     "clip": "tr62-hm-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

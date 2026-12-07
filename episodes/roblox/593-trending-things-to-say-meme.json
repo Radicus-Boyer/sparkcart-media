@@ -1,0 +1,125 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 593,
+ "slug": "593-trending-things-to-say-meme",
+ "file": "593 Why Everyone Is Posting Things To Say Lists.mp4",
+ "target": 0,
+ "accent": "#ffd600",
+ "voice": "am_puck",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffd600",
+  "cy": 1470
+ },
+ "pron": {},
+ "lines": [
+  {
+   "t": "Why is everyone posting ironic lists of things to say?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme videos (YouTube)",
+     "clip": "tr62-ts-a.mp4",
+     "start": 0.0
+    },
+    "big": "THINGS\nTO SAY",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "It started in August twenty twenty six with one viral TikTok.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme videos (YouTube)",
+     "clip": "tr62-ts-c.mp4",
+     "start": 0.0
+    },
+    "big": "STARTED\nAUG 2026",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "The jokes mock hustle culture, with bad advice on what to say to someone.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme videos (YouTube)",
+     "clip": "tr62-ts-b.mp4",
+     "start": 0.0
+    },
+    "big": "HUSTLE CULTURE\nJOKE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "It is linked to Rare Fish Investment memes, and the first video passed one point seven million views.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme videos (YouTube)",
+     "clip": "tr62-ts-a.mp4",
+     "start": 5.0
+    },
+    "big": "1.7 MILLION\nVIEWS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Have you seen this meme yet?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme videos (YouTube)",
+     "clip": "tr62-ts-b.mp4",
+     "start": 7.0
+    },
+    "big": "SEEN IT\nYET?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: meme videos (YouTube)",
+     "clip": "tr62-ts-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

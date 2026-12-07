@@ -1,0 +1,194 @@
+{
+ "preset": "top5",
+ "num": 586,
+ "slug": "586-top5-npesta-moments",
+ "file": "586 Top 5 npesta Moments in Geometry Dash.mp4",
+ "title": "TOP 5 NPESTA\nGEOMETRY DASH MOMENTS",
+ "accent": "#00e5ff",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#5 Dark practice",
+   "clip": "s62b-n5.mp4",
+   "start": 2,
+   "len": 16,
+   "subs": [
+    [
+     1,
+     8,
+     "DARK PRACTICE"
+    ],
+    [
+     9,
+     15,
+     "BARELY VISIBLE"
+    ]
+   ],
+   "face": [
+    0,
+    0.7,
+    0.3,
+    0.3
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.7
+   ],
+   "credit": "npesta (YouTube)"
+  },
+  {
+   "label": "#4 Red cavern",
+   "clip": "s62b-n4.mp4",
+   "start": 2,
+   "len": 18,
+   "subs": [
+    [
+     1,
+     9,
+     "RED CAVERN RUN"
+    ],
+    [
+     10,
+     17,
+     "NO ROOM FOR ERROR"
+    ]
+   ],
+   "face": [
+    0,
+    0.7,
+    0.3,
+    0.3
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.7
+   ],
+   "credit": "npesta (YouTube)"
+  },
+  {
+   "label": "#3 Chat helps out",
+   "clip": "s62b-n2.mp4",
+   "start": 10,
+   "len": 18,
+   "subs": [
+    [
+     1,
+     9,
+     "CHAT IS WATCHING"
+    ],
+    [
+     10,
+     17,
+     "STAY CALM"
+    ]
+   ],
+   "face": [
+    0,
+    0.7,
+    0.3,
+    0.3
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.7
+   ],
+   "credit": "npesta (YouTube)"
+  },
+  {
+   "label": "#2 Blue run",
+   "clip": "s62b-n3.mp4",
+   "start": 2,
+   "len": 18,
+   "subs": [
+    [
+     1,
+     9,
+     "BLUE RUN"
+    ],
+    [
+     10,
+     17,
+     "SO CLOSE"
+    ]
+   ],
+   "face": [
+    0,
+    0.7,
+    0.3,
+    0.3
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.7
+   ],
+   "credit": "npesta (YouTube)"
+  },
+  {
+   "label": "#1 Neon blue wave",
+   "clip": "s62b-n1.mp4",
+   "start": 2,
+   "len": 18,
+   "subs": [
+    [
+     1,
+     9,
+     "NEON BLUE WAVE"
+    ],
+    [
+     10,
+     17,
+     "CLEAN RUN"
+    ]
+   ],
+   "face": [
+    0,
+    0.7,
+    0.3,
+    0.3
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.7
+   ],
+   "credit": "npesta (YouTube)"
+  }
+ ],
+ "end": {
+  "say": "Which npesta moment was the best? Help a small creator hit 1000 subs by Christmas!",
+  "big": "BEST\nMOMENT?",
+  "clip": "s62b-n1.mp4",
+  "start": 26,
+  "len": 5,
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH WAS BEST?"
+   ]
+  ],
+  "face": [
+   0,
+   0.7,
+   0.3,
+   0.3
+  ],
+  "game": [
+   0,
+   0,
+   1,
+   0.7
+  ],
+  "credit": "npesta (YouTube)"
+ }
+}

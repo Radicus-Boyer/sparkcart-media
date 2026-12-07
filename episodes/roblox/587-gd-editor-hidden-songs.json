@@ -1,0 +1,136 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 587,
+ "slug": "587-gd-editor-hidden-songs",
+ "file": "587 Geometry Dash's Editor Has Hidden Songs You Can't Select.mp4",
+ "target": 0,
+ "accent": "#7c4dff",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "MDK": "M D K",
+  "SubZero": "Sub Zero",
+  "DevEx": "Dev E X"
+ },
+ "lines": [
+  {
+   "t": "The Geometry Dash editor has hidden songs that you cannot normally select.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Davidbeles; Nexus [GD] (YouTube)",
+     "clip": "gd62-hs-a.mp4",
+     "start": 0.0
+    },
+    "big": "[HIDDEN SONGS]\nGD EDITOR",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "The editor has thirty seven song slots, but only twenty one can be picked.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Davidbeles; Nexus [GD] (YouTube)",
+     "clip": "gd62-hs-c.mp4",
+     "start": 0.0
+    },
+    "big": "[37 SLOTS]\nONLY 21 USABLE",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "The hidden tracks include Press Start by MDK and Nock Em by Bossfight.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Davidbeles; Nexus [GD] (YouTube)",
+     "clip": "gd62-hs-b.mp4",
+     "start": 0.0
+    },
+    "big": "[HIDDEN TRACKS]\nPRESS START",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Several of them were later used in Meltdown, World, and SubZero.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Davidbeles; Nexus [GD] (YouTube)",
+     "clip": "gd62-hs-a.mp4",
+     "start": 7.0
+    },
+    "big": "[LATER USED]\nSUBZERO",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Which hidden song is your favorite?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Davidbeles; Nexus [GD] (YouTube)",
+     "clip": "gd62-hs-b.mp4",
+     "start": 7.0
+    },
+    "big": "FAVORITE\nSONG?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Davidbeles; Nexus [GD] (YouTube)",
+     "clip": "gd62-hs-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}
