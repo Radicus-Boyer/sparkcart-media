@@ -46,15 +46,15 @@
    "credit": "TrickLIVE (YouTube)"
   },
   {
-   "label": "#4 Neon wave attempts",
+   "label": "#4 Artemis 13 practice",
    "clip": "s62a-t4.mp4",
-   "start": 4,
+   "start": 8,
    "len": 18,
    "subs": [
     [
      1,
      9,
-     "NEON WAVE"
+     "ARTEMIS 13"
     ],
     [
      10,
@@ -64,21 +64,15 @@
    ],
    "face": [
     0,
-    0.69,
-    0.25,
-    0.31
-   ],
-   "chat": [
-    0.77,
-    0.66,
-    0.23,
+    0.08,
+    0.26,
     0.34
    ],
    "game": [
-    0.24,
+    0.26,
     0,
-    0.76,
-    0.68
+    0.74,
+    1
    ],
    "credit": "TrickLIVE (YouTube)"
   },
