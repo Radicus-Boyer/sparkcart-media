@@ -1,0 +1,230 @@
+{
+ "preset": "top5",
+ "num": 595,
+ "slug": "595-top5-zoink-heliopolis-moments",
+ "file": "595 Top 5 Zoink Heliopolis Moments in Geometry Dash.mp4",
+ "title": "TOP 5 ZOINK\nHELIOPOLIS MOMENTS",
+ "accent": "#00e676",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#5 Heliopolis warm-up",
+   "clip": "s63a-z1.mp4",
+   "start": 0,
+   "len": 14,
+   "subs": [
+    [
+     1,
+     7,
+     "HELIOPOLIS WARM-UP"
+    ],
+    [
+     8,
+     13,
+     "CHAT IS WATCHING"
+    ]
+   ],
+   "face": [
+    0,
+    0.66,
+    0.27,
+    0.34
+   ],
+   "chat": [
+    0.73,
+    0.63,
+    0.27,
+    0.37
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.64
+   ],
+   "credit": "Zoink (YouTube)"
+  },
+  {
+   "label": "#4 Green wave section",
+   "clip": "s63a-z2.mp4",
+   "start": 0,
+   "len": 18,
+   "subs": [
+    [
+     1,
+     9,
+     "GREEN WAVE SECTION"
+    ],
+    [
+     10,
+     17,
+     "STAY CALM"
+    ]
+   ],
+   "face": [
+    0,
+    0.66,
+    0.27,
+    0.34
+   ],
+   "chat": [
+    0.73,
+    0.63,
+    0.27,
+    0.37
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.64
+   ],
+   "credit": "Zoink (YouTube)"
+  },
+  {
+   "label": "#3 Deep practice run",
+   "clip": "s63a-z1.mp4",
+   "start": 28,
+   "len": 16,
+   "subs": [
+    [
+     1,
+     8,
+     "DEEP PRACTICE RUN"
+    ],
+    [
+     9,
+     15,
+     "CHAT IS LOCKED IN"
+    ]
+   ],
+   "face": [
+    0,
+    0.66,
+    0.27,
+    0.34
+   ],
+   "chat": [
+    0.73,
+    0.63,
+    0.27,
+    0.37
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.64
+   ],
+   "credit": "Zoink (YouTube)"
+  },
+  {
+   "label": "#2 Chat goes wild",
+   "clip": "s63a-z2.mp4",
+   "start": 24,
+   "len": 18,
+   "subs": [
+    [
+     1,
+     9,
+     "CHAT GOES WILD"
+    ],
+    [
+     10,
+     17,
+     "ONE MORE TRY"
+    ]
+   ],
+   "face": [
+    0,
+    0.66,
+    0.27,
+    0.34
+   ],
+   "chat": [
+    0.73,
+    0.63,
+    0.27,
+    0.37
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.64
+   ],
+   "credit": "Zoink (YouTube)"
+  },
+  {
+   "label": "#1 Final stretch",
+   "clip": "s63a-z3.mp4",
+   "start": 25,
+   "len": 18,
+   "subs": [
+    [
+     1,
+     9,
+     "FINAL STRETCH"
+    ],
+    [
+     10,
+     17,
+     "SO CLOSE"
+    ]
+   ],
+   "face": [
+    0,
+    0.66,
+    0.27,
+    0.34
+   ],
+   "chat": [
+    0.73,
+    0.63,
+    0.27,
+    0.37
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.64
+   ],
+   "credit": "Zoink (YouTube)"
+  }
+ ],
+ "end": {
+  "say": "Which Zoink moment was the best? Help a small creator hit 1000 subs by Christmas!",
+  "big": "BEST\nMOMENT?",
+  "clip": "s63a-z2.mp4",
+  "start": 30,
+  "len": 5,
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH WAS BEST?"
+   ]
+  ],
+  "face": [
+   0,
+   0.66,
+   0.27,
+   0.34
+  ],
+  "chat": [
+   0.73,
+   0.63,
+   0.27,
+   0.37
+  ],
+  "game": [
+   0,
+   0,
+   1,
+   0.64
+  ],
+  "credit": "Zoink (YouTube)"
+ }
+}

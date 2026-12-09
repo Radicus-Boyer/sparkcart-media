@@ -1,0 +1,140 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 597,
+ "slug": "597-gd-electrodynamix-crash-at-99",
+ "file": "597 Only One Geometry Dash Level Lets You Crash at 99 Percent.mp4",
+ "target": 0,
+ "accent": "#00e5ff",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "MDK": "M D K",
+  "SubZero": "Sub Zero",
+  "DevEx": "Dev E X",
+  "Electrodynamix": "Electro dynamix",
+  "Polargeist": "Polar geist",
+  "Clutterfunk": "Clutter funk",
+  "xStep": "X step"
+ },
+ "lines": [
+  {
+   "t": "Electrodynamix is the only Geometry Dash level where you can crash at ninety nine percent.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; CJrock; Tru3P1ay3r (YouTube)",
+     "clip": "gd63-el-a.mp4",
+     "start": 0.0
+    },
+    "big": "[ONLY LEVEL]\nCRASH AT 99%",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It introduced speed portals, and the fast speeds make that last second possible.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; CJrock; Tru3P1ay3r (YouTube)",
+     "clip": "gd63-el-c.mp4",
+     "start": 0.0
+    },
+    "big": "[SPEED PORTALS]\nLEVEL 15",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It is also the only level that ends while the very fast speed portal is still active.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; CJrock; Tru3P1ay3r (YouTube)",
+     "clip": "gd63-el-b.mp4",
+     "start": 0.0
+    },
+    "big": "[VERY FAST]\nENDS ON IT",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "The So Close achievement originally needed that exact crash, and only this level could do it.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; CJrock; Tru3P1ay3r (YouTube)",
+     "clip": "gd63-el-a.mp4",
+     "start": 7.0
+    },
+    "big": "[SO CLOSE]\nACHIEVEMENT",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Did you ever crash at ninety nine percent?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; CJrock; Tru3P1ay3r (YouTube)",
+     "clip": "gd63-el-b.mp4",
+     "start": 7.0
+    },
+    "big": "CRASHED AT\n99%?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; CJrock; Tru3P1ay3r (YouTube)",
+     "clip": "gd63-el-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

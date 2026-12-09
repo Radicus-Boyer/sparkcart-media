@@ -1,0 +1,140 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 599,
+ "slug": "599-gd-dry-out-gravity-portal",
+ "file": "599 Dry Out Taught Geometry Dash Players the Gravity Portal.mp4",
+ "target": 0,
+ "accent": "#ffd600",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "MDK": "M D K",
+  "SubZero": "Sub Zero",
+  "DevEx": "Dev E X",
+  "Electrodynamix": "Electro dynamix",
+  "Polargeist": "Polar geist",
+  "Clutterfunk": "Clutter funk",
+  "xStep": "X step"
+ },
+ "lines": [
+  {
+   "t": "Dry Out is the level that introduces the gravity portal in Geometry Dash.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: RodrigoYiyo; razing717; Muzik Bike (YouTube)",
+     "clip": "gd63-do-a.mp4",
+     "start": 0.0
+    },
+    "big": "[GRAVITY PORTAL]\nDRY OUT",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Before update one point nine, it was rated Harder, but now it is Normal.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: RodrigoYiyo; razing717; Muzik Bike (YouTube)",
+     "clip": "gd63-do-c.mp4",
+     "start": 0.0
+    },
+    "big": "[UPDATE 1.9]\nHARDER TO NORMAL",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It has only five jump pads and two jump rings, the fewest of any main level that has them.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: RodrigoYiyo; razing717; Muzik Bike (YouTube)",
+     "clip": "gd63-do-b.mp4",
+     "start": 0.0
+    },
+    "big": "[FEWEST]\n5 PADS 2 RINGS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "A full run takes just eighty four seconds, with at least one hundred six jumps.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: RodrigoYiyo; razing717; Muzik Bike (YouTube)",
+     "clip": "gd63-do-a.mp4",
+     "start": 7.0
+    },
+    "big": "[84 SECONDS]\n106 JUMPS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Which main level is your favorite?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: RodrigoYiyo; razing717; Muzik Bike (YouTube)",
+     "clip": "gd63-do-b.mp4",
+     "start": 7.0
+    },
+    "big": "FAVORITE\nMAIN LEVEL?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: RodrigoYiyo; razing717; Muzik Bike (YouTube)",
+     "clip": "gd63-do-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

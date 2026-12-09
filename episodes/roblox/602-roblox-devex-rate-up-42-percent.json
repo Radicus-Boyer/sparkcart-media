@@ -1,0 +1,129 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 602,
+ "slug": "602-roblox-devex-rate-up-42-percent",
+ "file": "602 Roblox Raised Creator Payouts by 42 Percent.mp4",
+ "target": 0,
+ "accent": "#69f0ae",
+ "voice": "am_fenrir",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#69f0ae",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks",
+  "IPO": "I P O",
+  "DevEx": "Dev E X"
+ },
+ "lines": [
+  {
+   "t": "Roblox raised the Dev Ex payout rate for adult American creators by forty two percent this year.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb63-dx-a.mp4",
+     "start": 0.0
+    },
+    "big": "PAYOUT RATE\n+42%",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "ROBLOX CREATORS"
+   }
+  },
+  {
+   "t": "More than two thousand games saw their revenue rise by at least ten percent from the incentive.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb63-dx-c.mp4",
+     "start": 0.0
+    },
+    "big": "2,000 GAMES\n+10% REVENUE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Roblox Plus, its subscription, earned creators over three hundred million Robux in twelve weeks.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb63-dx-b.mp4",
+     "start": 0.0
+    },
+    "big": "ROBLOX PLUS\n300M ROBUX",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Roblox paid creators about one point seven billion dollars in the last twelve months.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb63-dx-a.mp4",
+     "start": 7.0
+    },
+    "big": "$1.7 BILLION\nPAID",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Would you make a Roblox game for money?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb63-dx-b.mp4",
+     "start": 7.0
+    },
+    "big": "MAKE A GAME\nFOR MONEY?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb63-dx-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}

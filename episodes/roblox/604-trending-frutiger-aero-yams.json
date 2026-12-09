@@ -1,0 +1,127 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 604,
+ "slug": "604-trending-frutiger-aero-yams",
+ "file": "604 What Are Frutiger Aero Yams and Why Is the Internet Obsessed.mp4",
+ "target": 0,
+ "accent": "#40c4ff",
+ "voice": "am_liam",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#40c4ff",
+  "cy": 1470
+ },
+ "pron": {
+  "Frutiger": "Froo-tee-ger"
+ },
+ "lines": [
+  {
+   "t": "What are Frutiger Aero yams, and why is the internet obsessed?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: aesthetic compilation videos (YouTube)",
+     "clip": "tr63-fa-a.mp4",
+     "start": 0.0
+    },
+    "big": "FRUTIGER AERO\nYAMS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "Frutiger Aero is a glossy design style from the mid two thousands, named after Windows Aero.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: aesthetic compilation videos (YouTube)",
+     "clip": "tr63-fa-c.mp4",
+     "start": 0.0
+    },
+    "big": "GLOSSY\nMID 2000S",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "In October twenty twenty six, an X user posted art of a character with Frutiger Aero yams.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: aesthetic compilation videos (YouTube)",
+     "clip": "tr63-fa-b.mp4",
+     "start": 0.0
+    },
+    "big": "OCT 2026\nFIRST POST",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Yams is slang for a person's behind, and the joke is that the glossy style makes it irresistible.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: aesthetic compilation videos (YouTube)",
+     "clip": "tr63-fa-a.mp4",
+     "start": 5.0
+    },
+    "big": "THE JOKE\nIRRESISTIBLE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Do you miss the Frutiger Aero era?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: aesthetic compilation videos (YouTube)",
+     "clip": "tr63-fa-b.mp4",
+     "start": 7.0
+    },
+    "big": "MISS THE\nAERO ERA?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: aesthetic compilation videos (YouTube)",
+     "clip": "tr63-fa-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

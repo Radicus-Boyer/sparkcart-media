@@ -1,0 +1,214 @@
+{
+ "preset": "top5",
+ "num": 596,
+ "slug": "596-top5-vortrox-one-attempt-extremes",
+ "file": "596 Top 5 Vortrox One Attempt Extreme Demon Moments.mp4",
+ "title": "TOP 5 VORTROX\nONE ATTEMPT MOMENTS",
+ "accent": "#7c4dff",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#5 Escape Room, one attempt",
+   "clip": "s63b-v2.mp4",
+   "start": 0,
+   "len": 18,
+   "subs": [
+    [
+     1,
+     9,
+     "ONE ATTEMPT ONLY"
+    ],
+    [
+     10,
+     17,
+     "NEW BEST: 2%"
+    ]
+   ],
+   "face": [
+    0.74,
+    0,
+    0.26,
+    0.32
+   ],
+   "chat": [
+    0.74,
+    0.32,
+    0.26,
+    0.42
+   ],
+   "game": [
+    0,
+    0,
+    0.74,
+    1
+   ],
+   "credit": "Vortrox (YouTube)"
+  },
+  {
+   "label": "#4 Distinct Finale",
+   "clip": "s63b-v3.mp4",
+   "start": 10,
+   "len": 20,
+   "subs": [
+    [
+     1,
+     10,
+     "DISTINCT FINALE"
+    ],
+    [
+     11,
+     19,
+     "NEW BEST: 7%"
+    ]
+   ],
+   "face": [
+    0.74,
+    0,
+    0.26,
+    0.32
+   ],
+   "chat": [
+    0.74,
+    0.32,
+    0.26,
+    0.42
+   ],
+   "game": [
+    0,
+    0,
+    0.74,
+    1
+   ],
+   "credit": "Vortrox (YouTube)"
+  },
+  {
+   "label": "#3 Worst Brain Map",
+   "clip": "s63b-v4.mp4",
+   "start": 20,
+   "len": 18,
+   "subs": [
+    [
+     1,
+     9,
+     "EXTREME DEMON"
+    ],
+    [
+     10,
+     17,
+     "ATTEMPT 1"
+    ]
+   ],
+   "face": [
+    0.74,
+    0,
+    0.26,
+    0.32
+   ],
+   "chat": [
+    0.74,
+    0.32,
+    0.26,
+    0.42
+   ],
+   "game": [
+    0,
+    0,
+    0.74,
+    1
+   ],
+   "credit": "Vortrox (YouTube)"
+  },
+  {
+   "label": "#2 Yipper",
+   "clip": "s63b-v5.mp4",
+   "start": 25,
+   "len": 16,
+   "subs": [
+    [
+     1,
+     8,
+     "NEXT LEVEL"
+    ],
+    [
+     9,
+     15,
+     "ONE ATTEMPT"
+    ]
+   ],
+   "face": [
+    0.74,
+    0,
+    0.26,
+    0.32
+   ],
+   "chat": [
+    0.74,
+    0.32,
+    0.26,
+    0.42
+   ],
+   "game": [
+    0,
+    0,
+    0.74,
+    1
+   ],
+   "credit": "Vortrox (YouTube)"
+  },
+  {
+   "label": "#1 The streamer's reaction",
+   "clip": "s63b-v1.mp4",
+   "start": 8,
+   "len": 9,
+   "solo": true,
+   "game": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "credit": "Vortrox (YouTube)",
+   "subs": [
+    [
+     1,
+     8,
+     "ONE ATTEMPT ONLY"
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "say": "Which Vortrox moment was the best? Help a small creator hit 1000 subs by Christmas!",
+  "big": "BEST\nMOMENT?",
+  "clip": "s63b-v3.mp4",
+  "start": 32,
+  "len": 5,
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH WAS BEST?"
+   ]
+  ],
+  "face": [
+   0.74,
+   0,
+   0.26,
+   0.32
+  ],
+  "chat": [
+   0.74,
+   0.32,
+   0.26,
+   0.42
+  ],
+  "game": [
+   0,
+   0,
+   0.74,
+   1
+  ],
+  "credit": "Vortrox (YouTube)"
+ }
+}

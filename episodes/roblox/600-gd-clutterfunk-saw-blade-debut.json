@@ -1,0 +1,140 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 600,
+ "slug": "600-gd-clutterfunk-saw-blade-debut",
+ "file": "600 Clutterfunk Is Where Geometry Dash First Used Saw Blades.mp4",
+ "target": 0,
+ "accent": "#69f0ae",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "MDK": "M D K",
+  "SubZero": "Sub Zero",
+  "DevEx": "Dev E X",
+  "Electrodynamix": "Electro dynamix",
+  "Polargeist": "Polar geist",
+  "Clutterfunk": "Clutter funk",
+  "xStep": "X step"
+ },
+ "lines": [
+  {
+   "t": "Clutterfunk is the level where Geometry Dash first throws a saw blade at you.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: CJrock; RodrigoYiyo; JB (YouTube)",
+     "clip": "gd63-cf-a.mp4",
+     "start": 0.0
+    },
+    "big": "[SAW BLADES]\nFIRST SEEN",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It is only the second Insane rated level in the game.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: CJrock; RodrigoYiyo; JB (YouTube)",
+     "clip": "gd63-cf-c.mp4",
+     "start": 0.0
+    },
+    "big": "[INSANE]\nSECOND EVER",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Beat it and you unlock a ship icon, something only one other level does.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: CJrock; RodrigoYiyo; JB (YouTube)",
+     "clip": "gd63-cf-b.mp4",
+     "start": 0.0
+    },
+    "big": "[SHIP ICON]\nONLY TWO LEVELS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "A full run takes about ninety nine seconds and at least one hundred twenty five jumps.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: CJrock; RodrigoYiyo; JB (YouTube)",
+     "clip": "gd63-cf-a.mp4",
+     "start": 7.0
+    },
+    "big": "[99 SECONDS]\n125 JUMPS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Did Clutterfunk break you?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: CJrock; RodrigoYiyo; JB (YouTube)",
+     "clip": "gd63-cf-b.mp4",
+     "start": 7.0
+    },
+    "big": "DID IT\nBREAK YOU?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: CJrock; RodrigoYiyo; JB (YouTube)",
+     "clip": "gd63-cf-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

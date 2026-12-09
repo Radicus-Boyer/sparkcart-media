@@ -1,0 +1,129 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 601,
+ "slug": "601-roblox-worth-less-than-ipo",
+ "file": "601 Roblox Is Now Worth Less Than Its First Day as a Public Company.mp4",
+ "target": 0,
+ "accent": "#00b0ff",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#00b0ff",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks",
+  "IPO": "I P O",
+  "DevEx": "Dev E X"
+ },
+ "lines": [
+  {
+   "t": "Roblox is now worth less than it was on its first day as a public company.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb63-st-a.mp4",
+     "start": 0.0
+    },
+    "big": "WORTH LESS\nTHAN IPO DAY",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "ROBLOX STOCK"
+   }
+  },
+  {
+   "t": "Its market cap is about thirty two billion dollars.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb63-st-c.mp4",
+     "start": 0.0
+    },
+    "big": "MARKET CAP\n$32 BILLION",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "On its first day of trading, it was valued at about forty five billion.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb63-st-b.mp4",
+     "start": 0.0
+    },
+    "big": "IPO DAY\n$45 BILLION",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "The stock is down about sixty six percent in a year, even with one hundred twenty three million daily players.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb63-st-a.mp4",
+     "start": 7.0
+    },
+    "big": "DOWN 66%\nIN A YEAR",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Would you still play Roblox every day?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb63-st-b.mp4",
+     "start": 7.0
+    },
+    "big": "STILL PLAY\nDAILY?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb63-st-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}
