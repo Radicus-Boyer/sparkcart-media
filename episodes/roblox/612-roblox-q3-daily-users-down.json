@@ -1,0 +1,128 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 612,
+ "slug": "612-roblox-q3-daily-users-down",
+ "file": "612 Roblox Has Fewer Daily Players Than a Year Ago.mp4",
+ "target": 0,
+ "accent": "#ff9100",
+ "voice": "am_fenrir",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ff9100",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks",
+  "Robux": "Row-bucks"
+ },
+ "lines": [
+  {
+   "t": "Roblox has fewer daily players than it did a year ago.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb64-q3-a.mp4",
+     "start": 0.0
+    },
+    "big": "FEWER PLAYERS\nTHAN LAST YEAR",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "ROBLOX STATS"
+   }
+  },
+  {
+   "t": "In the third quarter of twenty twenty six, it averaged one hundred thirty eight million daily users.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb64-q3-c.mp4",
+     "start": 0.0
+    },
+    "big": "138 MILLION\nDAILY USERS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "That is up from one hundred twenty three million last quarter, but down nine percent from last year.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb64-q3-b.mp4",
+     "start": 0.0
+    },
+    "big": "DOWN 9%\nYEAR OVER YEAR",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Revenue rose sixteen percent to one point five seven billion dollars, while bookings fell twelve percent.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb64-q3-a.mp4",
+     "start": 7.0
+    },
+    "big": "REVENUE +16%\nBOOKINGS -12%",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Do you still play Roblox every day?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb64-q3-b.mp4",
+     "start": 7.0
+    },
+    "big": "PLAY EVERY\nDAY?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb64-q3-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}

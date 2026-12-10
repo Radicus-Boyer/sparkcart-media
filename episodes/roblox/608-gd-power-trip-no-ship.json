@@ -1,0 +1,140 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 608,
+ "slug": "608-gd-power-trip-no-ship",
+ "file": "608 Power Trip Is the Only Main Geometry Dash Level With No Ship.mp4",
+ "target": 0,
+ "accent": "#ff4081",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "MDK": "M D K",
+  "SubZero": "Sub Zero",
+  "DevEx": "Dev E X",
+  "Electroman": "Electro man",
+  "Nani": "Nah-nee",
+  "Biberty": "Bye-ber-tee",
+  "Birds": "Birds"
+ },
+ "lines": [
+  {
+   "t": "Power Trip is the only main Geometry Dash level with no ship sections.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Nr; Overrshot (YouTube)",
+     "clip": "gd64-pt-a.mp4",
+     "start": 0.0
+    },
+    "big": "[NO SHIP]\nONLY LEVEL",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It was made by SubZero, and one coin stays locked until you tap a random message several times.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Nr; Overrshot (YouTube)",
+     "clip": "gd64-pt-c.mp4",
+     "start": 0.0
+    },
+    "big": "[LOCKED COIN]\nTAP THE MESSAGE",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "One of those messages says Nani, a nod to Fist of the North Star.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Nr; Overrshot (YouTube)",
+     "clip": "gd64-pt-b.mp4",
+     "start": 0.0
+    },
+    "big": "[NANI?!]\nFIST OF THE NORTH STAR",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Every other main level has a ship part, except the Geometry Dash World ones.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Nr; Overrshot (YouTube)",
+     "clip": "gd64-pt-a.mp4",
+     "start": 7.0
+    },
+    "big": "[EVERY OTHER]\nHAS A SHIP",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Did you find the locked coin?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Nr; Overrshot (YouTube)",
+     "clip": "gd64-pt-b.mp4",
+     "start": 7.0
+    },
+    "big": "FOUND THE\nCOIN?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles; Nr; Overrshot (YouTube)",
+     "clip": "gd64-pt-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

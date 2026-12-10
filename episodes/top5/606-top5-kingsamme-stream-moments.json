@@ -1,0 +1,230 @@
+{
+ "preset": "top5",
+ "num": 606,
+ "slug": "606-top5-kingsamme-stream-moments",
+ "file": "606 Top 5 KingSamme Geometry Dash Stream Moments.mp4",
+ "title": "TOP 5 KINGSAMME\nSTREAM MOMENTS",
+ "accent": "#ff6d00",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#5 Early practice",
+   "clip": "s64k-a.mp4",
+   "start": 6,
+   "len": 16,
+   "subs": [
+    [
+     1,
+     8,
+     "EARLY PRACTICE"
+    ],
+    [
+     9,
+     15,
+     "CHAT IS WATCHING"
+    ]
+   ],
+   "face": [
+    0.02,
+    0.07,
+    0.26,
+    0.32
+   ],
+   "chat": [
+    0.76,
+    0.58,
+    0.24,
+    0.4
+   ],
+   "game": [
+    0.27,
+    0,
+    0.73,
+    0.58
+   ],
+   "credit": "KingSammeLIVE (YouTube)"
+  },
+  {
+   "label": "#4 Chat spams",
+   "clip": "s64k-b.mp4",
+   "start": 6,
+   "len": 16,
+   "subs": [
+    [
+     1,
+     8,
+     "CHAT SPAMS"
+    ],
+    [
+     9,
+     15,
+     "STAY CALM"
+    ]
+   ],
+   "face": [
+    0.02,
+    0.07,
+    0.26,
+    0.32
+   ],
+   "chat": [
+    0.76,
+    0.58,
+    0.24,
+    0.4
+   ],
+   "game": [
+    0.27,
+    0,
+    0.73,
+    0.58
+   ],
+   "credit": "KingSammeLIVE (YouTube)"
+  },
+  {
+   "label": "#3 Close call",
+   "clip": "s64k-1.mp4",
+   "start": 6,
+   "len": 16,
+   "subs": [
+    [
+     1,
+     8,
+     "CLOSE CALL"
+    ],
+    [
+     9,
+     15,
+     "SO CLOSE"
+    ]
+   ],
+   "face": [
+    0.02,
+    0.07,
+    0.26,
+    0.32
+   ],
+   "chat": [
+    0.76,
+    0.58,
+    0.24,
+    0.4
+   ],
+   "game": [
+    0.27,
+    0,
+    0.73,
+    0.58
+   ],
+   "credit": "KingSammeLIVE (YouTube)"
+  },
+  {
+   "label": "#2 Big reaction",
+   "clip": "s64k-c.mp4",
+   "start": 6,
+   "len": 16,
+   "subs": [
+    [
+     1,
+     8,
+     "BIG REACTION"
+    ],
+    [
+     9,
+     15,
+     "CHAT GOES WILD"
+    ]
+   ],
+   "face": [
+    0.02,
+    0.07,
+    0.26,
+    0.32
+   ],
+   "chat": [
+    0.76,
+    0.58,
+    0.24,
+    0.4
+   ],
+   "game": [
+    0.27,
+    0,
+    0.73,
+    0.58
+   ],
+   "credit": "KingSammeLIVE (YouTube)"
+  },
+  {
+   "label": "#1 Final push",
+   "clip": "s64k-d.mp4",
+   "start": 6,
+   "len": 16,
+   "subs": [
+    [
+     1,
+     8,
+     "FINAL PUSH"
+    ],
+    [
+     9,
+     15,
+     "ONE MORE TRY"
+    ]
+   ],
+   "face": [
+    0.02,
+    0.07,
+    0.26,
+    0.32
+   ],
+   "chat": [
+    0.76,
+    0.58,
+    0.24,
+    0.4
+   ],
+   "game": [
+    0.27,
+    0,
+    0.73,
+    0.58
+   ],
+   "credit": "KingSammeLIVE (YouTube)"
+  }
+ ],
+ "end": {
+  "say": "Which KingSamme moment was the best? Help a small creator hit 1000 subs by Christmas!",
+  "big": "BEST\nMOMENT?",
+  "clip": "s64k-b.mp4",
+  "start": 28,
+  "len": 5,
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH WAS BEST?"
+   ]
+  ],
+  "face": [
+   0.02,
+   0.07,
+   0.26,
+   0.32
+  ],
+  "chat": [
+   0.76,
+   0.58,
+   0.24,
+   0.4
+  ],
+  "game": [
+   0.27,
+   0,
+   0.73,
+   0.58
+  ],
+  "credit": "KingSammeLIVE (YouTube)"
+ }
+}

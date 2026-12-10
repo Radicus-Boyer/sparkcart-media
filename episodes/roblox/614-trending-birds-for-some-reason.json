@@ -1,0 +1,140 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 614,
+ "slug": "614-trending-birds-for-some-reason",
+ "file": "614 What Is Birds For Some Reason and Why Is the Internet Dancing.mp4",
+ "target": 0,
+ "accent": "#40c4ff",
+ "voice": "am_liam",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#40c4ff",
+  "cy": 1470
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "MDK": "M D K",
+  "SubZero": "Sub Zero",
+  "DevEx": "Dev E X",
+  "Electroman": "Electro man",
+  "Nani": "Nah-nee",
+  "Biberty": "Bye-ber-tee",
+  "Birds": "Birds"
+ },
+ "lines": [
+  {
+   "t": "What is Birds For Some Reason, and why is the whole internet dancing?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: parody videos (YouTube)",
+     "clip": "tr64-bd-a.mp4",
+     "start": 0.0
+    },
+    "big": "BIRDS FOR\nSOME REASON",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "Two rival male birds dance to a Michael Jackson song to win a female bird, with a twist ending.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: parody videos (YouTube)",
+     "clip": "tr64-bd-c.mp4",
+     "start": 0.0
+    },
+    "big": "RIVAL BIRDS\nDANCE OFF",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "It got about twenty one million YouTube views in a month, and started a dance trend.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: parody videos (YouTube)",
+     "clip": "tr64-bd-b.mp4",
+     "start": 0.0
+    },
+    "big": "21 MILLION\nVIEWS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "People made parodies with real birds, and a sequel came out in August.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: parody videos (YouTube)",
+     "clip": "tr64-bd-a.mp4",
+     "start": 5.0
+    },
+    "big": "PARODIES\nAND A SEQUEL",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Which bird would you pick?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: parody videos (YouTube)",
+     "clip": "tr64-bd-b.mp4",
+     "start": 7.0
+    },
+    "big": "WHICH BIRD\nWINS?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: parody videos (YouTube)",
+     "clip": "tr64-bd-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "MEME LORE"
+}

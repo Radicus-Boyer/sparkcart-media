@@ -1,0 +1,140 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 609,
+ "slug": "609-gd-press-start-skull",
+ "file": "609 Press Start Is Where a Giant Pixel Skull Chases You in Geometry Dash.mp4",
+ "target": 0,
+ "accent": "#7c4dff",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "MDK": "M D K",
+  "SubZero": "Sub Zero",
+  "DevEx": "Dev E X",
+  "Electroman": "Electro man",
+  "Nani": "Nah-nee",
+  "Biberty": "Bye-ber-tee",
+  "Birds": "Birds"
+ },
+ "lines": [
+  {
+   "t": "Press Start was the first level made by SubZero, and its difficulty is Normal.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles (YouTube)",
+     "clip": "gd64-ps-a.mp4",
+     "start": 0.0
+    },
+    "big": "[FIRST SUBZERO]\nNORMAL",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "From the robot part onward, a giant pixel skull chases you.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles (YouTube)",
+     "clip": "gd64-ps-c.mp4",
+     "start": 0.0
+    },
+    "big": "[PIXEL SKULL]\nCHASES YOU",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It teaches the cube, ship, ball and robot, plus speed portals and the icon reversing ring.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles (YouTube)",
+     "clip": "gd64-ps-b.mp4",
+     "start": 0.0
+    },
+    "big": "[TEACHES]\nALL FORMS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "And the cube cannot jump while the words press start are on screen.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles (YouTube)",
+     "clip": "gd64-ps-a.mp4",
+     "start": 7.0
+    },
+    "big": "[CANT JUMP]\nPRESS START",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Did the pixel skull scare you?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles (YouTube)",
+     "clip": "gd64-ps-b.mp4",
+     "start": 7.0
+    },
+    "big": "SCARED OF\nTHE SKULL?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GuitarHeroStyles (YouTube)",
+     "clip": "gd64-ps-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

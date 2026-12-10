@@ -1,0 +1,140 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 607,
+ "slug": "607-gd-electroman-adventures-rerated",
+ "file": "607 Electroman Adventures Is the Only Geometry Dash Level Rated Higher Later.mp4",
+ "target": 0,
+ "accent": "#00e5ff",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "MDK": "M D K",
+  "SubZero": "Sub Zero",
+  "DevEx": "Dev E X",
+  "Electroman": "Electro man",
+  "Nani": "Nah-nee",
+  "Biberty": "Bye-ber-tee",
+  "Birds": "Birds"
+ },
+ "lines": [
+  {
+   "t": "Electroman Adventures is the only Geometry Dash level that was rated harder after its release.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; RodrigoYiyo; Music Sounds (YouTube)",
+     "clip": "gd64-ea-a.mp4",
+     "start": 0.0
+    },
+    "big": "[ONLY LEVEL]\nRERATED HIGHER",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It was rated Harder before update one point seven, and now it is Insane, the fourth Insane level.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; RodrigoYiyo; Music Sounds (YouTube)",
+     "clip": "gd64-ea-c.mp4",
+     "start": 0.0
+    },
+    "big": "[NOW INSANE]\nWAS HARDER",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It is also one of only two main levels with destructible blocks.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; RodrigoYiyo; Music Sounds (YouTube)",
+     "clip": "gd64-ea-b.mp4",
+     "start": 0.0
+    },
+    "big": "[DESTRUCTIBLE]\nBLOCKS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Beat it and you unlock a ship icon. A full run takes eighty eight seconds.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; RodrigoYiyo; Music Sounds (YouTube)",
+     "clip": "gd64-ea-a.mp4",
+     "start": 7.0
+    },
+    "big": "[SHIP ICON]\n88 SECONDS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Did you beat Electroman Adventures?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; RodrigoYiyo; Music Sounds (YouTube)",
+     "clip": "gd64-ea-b.mp4",
+     "start": 7.0
+    },
+    "big": "DID YOU\nBEAT IT?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: JB; RodrigoYiyo; Music Sounds (YouTube)",
+     "clip": "gd64-ea-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

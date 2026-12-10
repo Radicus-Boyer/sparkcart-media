@@ -1,0 +1,140 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 610,
+ "slug": "610-gd-base-after-base-beta",
+ "file": "610 Base After Base Started as a Secret Beta Level Called Ultimate Destruction.mp4",
+ "target": 0,
+ "accent": "#ffd600",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "MDK": "M D K",
+  "SubZero": "Sub Zero",
+  "DevEx": "Dev E X",
+  "Electroman": "Electro man",
+  "Nani": "Nah-nee",
+  "Biberty": "Bye-ber-tee",
+  "Birds": "Birds"
+ },
+ "lines": [
+  {
+   "t": "Base After Base started life as a beta level called Ultimate Destruction.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717; RodrigoYiyo; RominaahX (YouTube)",
+     "clip": "gd64-bb-a.mp4",
+     "start": 0.0
+    },
+    "big": "[BETA LEVEL]\nULTIMATE DESTRUCTION",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It appeared in a teaser from when the game was still called Geometry Jump.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717; RodrigoYiyo; RominaahX (YouTube)",
+     "clip": "gd64-bb-c.mp4",
+     "start": 0.0
+    },
+    "big": "[GEOMETRY JUMP]\nTEASER",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It is the first Hard rated level, and the first level to add no new mechanic.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717; RodrigoYiyo; RominaahX (YouTube)",
+     "clip": "gd64-bb-b.mp4",
+     "start": 0.0
+    },
+    "big": "[FIRST HARD]\nNO NEW MECHANIC",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "A full run takes about eighty six seconds, with at least one hundred three jumps.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717; RodrigoYiyo; RominaahX (YouTube)",
+     "clip": "gd64-bb-a.mp4",
+     "start": 7.0
+    },
+    "big": "[86 SECONDS]\n103 JUMPS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Did you beat Base After Base?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717; RodrigoYiyo; RominaahX (YouTube)",
+     "clip": "gd64-bb-b.mp4",
+     "start": 7.0
+    },
+    "big": "DID YOU\nBEAT IT?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717; RodrigoYiyo; RominaahX (YouTube)",
+     "clip": "gd64-bb-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

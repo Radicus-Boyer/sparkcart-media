@@ -1,0 +1,128 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 611,
+ "slug": "611-roblox-free-game-pass-trials",
+ "file": "611 Roblox Now Lets You Try Paid Game Passes for Free.mp4",
+ "target": 0,
+ "accent": "#00e676",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#00e676",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks",
+  "Robux": "Row-bucks"
+ },
+ "lines": [
+  {
+   "t": "Roblox now lets you try paid game passes for free.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb64-fp-a.mp4",
+     "start": 0.0
+    },
+    "big": "FREE GAME\nPASS TRIALS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "ROBLOX UPDATE"
+   }
+  },
+  {
+   "t": "It launched on December second, twenty twenty six.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb64-fp-c.mp4",
+     "start": 0.0
+    },
+    "big": "LAUNCHED\nDEC 2",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "You get the pass for one full play session, if the creator opts in through Creator Hub.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb64-fp-b.mp4",
+     "start": 0.0
+    },
+    "big": "ONE FULL\nSESSION",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "So you can test a perk before spending any Robux.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb64-fp-a.mp4",
+     "start": 7.0
+    },
+    "big": "TEST BEFORE\nYOU BUY",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Would you try a pass first?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb64-fp-b.mp4",
+     "start": 7.0
+    },
+    "big": "TRY A PASS\nFIRST?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "rb64-fp-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "ROBLOX"
+}

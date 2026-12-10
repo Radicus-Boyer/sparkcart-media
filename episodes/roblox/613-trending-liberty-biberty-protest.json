@@ -1,0 +1,140 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 613,
+ "slug": "613-trending-liberty-biberty-protest",
+ "file": "613 Why People Protested a Liberty Mutual Mascot Called Liberty Biberty.mp4",
+ "target": 0,
+ "accent": "#ffd600",
+ "voice": "am_puck",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffd600",
+  "cy": 1470
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "MDK": "M D K",
+  "SubZero": "Sub Zero",
+  "DevEx": "Dev E X",
+  "Electroman": "Electro man",
+  "Nani": "Nah-nee",
+  "Biberty": "Bye-ber-tee",
+  "Birds": "Birds"
+ },
+ "lines": [
+  {
+   "t": "Why did people hold a real protest against a mascot called Liberty Biberty?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: news coverage (YouTube)",
+     "clip": "tr64-lb-a.mp4",
+     "start": 0.0
+    },
+    "big": "LIBERTY BIBERTY\nPROTEST",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "The name comes from a twenty nineteen commercial, where an actor bungled the company name.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: news coverage (YouTube)",
+     "clip": "tr64-lb-c.mp4",
+     "start": 0.0
+    },
+    "big": "2019 COMMERCIAL\nBUNGLED NAME",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "The yellow puppet mascot debuted in July, made by Jim Henson's Creature Shop.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: news coverage (YouTube)",
+     "clip": "tr64-lb-b.mp4",
+     "start": 0.0
+    },
+    "big": "YELLOW PUPPET\nJULY 2026",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "A nineteen year old YouTuber organized the protest outside the Boston headquarters, and dozens showed up.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: news coverage (YouTube)",
+     "clip": "tr64-lb-a.mp4",
+     "start": 5.0
+    },
+    "big": "DOZENS SHOWED\nUP IN BOSTON",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Would you go to a mascot protest?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: news coverage (YouTube)",
+     "clip": "tr64-lb-b.mp4",
+     "start": 7.0
+    },
+    "big": "GO TO THE\nPROTEST?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: news coverage (YouTube)",
+     "clip": "tr64-lb-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}
