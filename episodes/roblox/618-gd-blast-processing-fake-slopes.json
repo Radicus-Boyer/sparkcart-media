@@ -1,0 +1,138 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 618,
+ "slug": "618-gd-blast-processing-fake-slopes",
+ "file": "618 Blast Processing Has Fake Slopes Before Geometry Dash Teaches Slopes.mp4",
+ "target": 0,
+ "accent": "#00e5ff",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "MDK": "M D K",
+  "SubZero": "Sub Zero",
+  "DevEx": "Dev E X",
+  "Waterflame": "Water flame",
+  "Castle": "Castle"
+ },
+ "lines": [
+  {
+   "t": "Blast Processing has fake slopes, before the game ever teaches slopes.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: CJrock; JB; Muzik Bike (YouTube)",
+     "clip": "gd65-bp-a.mp4",
+     "start": 0.0
+    },
+    "big": "[FAKE SLOPES]\nIN LEVEL 17",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Slopes are not formally introduced until Theory of Everything Two.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: CJrock; JB; Muzik Bike (YouTube)",
+     "clip": "gd65-bp-c.mp4",
+     "start": 0.0
+    },
+    "big": "[SLOPES]\nTOE 2",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It is also the only main level after Electrodynamix with no speed or size changers.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: CJrock; JB; Muzik Bike (YouTube)",
+     "clip": "gd65-bp-b.mp4",
+     "start": 0.0
+    },
+    "big": "[NO CHANGERS]\nSPEED OR SIZE",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "A full run takes one hundred two seconds, but needs only sixty five jumps.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: CJrock; JB; Muzik Bike (YouTube)",
+     "clip": "gd65-bp-a.mp4",
+     "start": 7.0
+    },
+    "big": "[102 SECONDS]\n65 JUMPS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Did you spot the fake slopes?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: CJrock; JB; Muzik Bike (YouTube)",
+     "clip": "gd65-bp-b.mp4",
+     "start": 7.0
+    },
+    "big": "SPOT THE\nFAKE SLOPES?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: CJrock; JB; Muzik Bike (YouTube)",
+     "clip": "gd65-bp-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

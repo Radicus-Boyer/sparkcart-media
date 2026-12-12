@@ -1,0 +1,159 @@
+{
+ "batch": 65,
+ "note": "batch 65: Keys Keys Keys + Jupiter 2011 (trending), 4 GD main level facts",
+ "posting": "Z:/claudeprojects/roblox vids/batch-65/posting.txt",
+ "episodes": [
+  "episodes/roblox/615-trending-keys-keys-keys.json",
+  "episodes/roblox/616-trending-jupiter-incident-roblox-game.json",
+  "episodes/roblox/617-gd-jumper-was-insane.json",
+  "episodes/roblox/618-gd-blast-processing-fake-slopes.json",
+  "episodes/roblox/619-gd-geometrical-dominator-robot-ending.json",
+  "episodes/roblox/620-gd-deadlocked-15-stars.json"
+ ],
+ "clips": [
+  {
+   "name": "tr65-ky-a",
+   "url": "https://www.youtube.com/watch?v=8vaiMNU_93g",
+   "backup": [],
+   "section": "*9:00-9:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr65-ky-b",
+   "url": "https://www.youtube.com/watch?v=14CSqQP985Q",
+   "backup": [],
+   "section": "*11:00-11:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr65-ky-c",
+   "url": "https://www.youtube.com/watch?v=ZufLcm-UloM",
+   "backup": [],
+   "section": "*20:00-20:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr65-jp-a",
+   "url": "https://www.youtube.com/watch?v=f1uXu8NsTbo",
+   "backup": [],
+   "section": "*6:00-6:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr65-jp-b",
+   "url": "https://www.youtube.com/watch?v=mJuZ5Smjf6c",
+   "backup": [],
+   "section": "*5:00-5:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr65-jp-c",
+   "url": "https://www.youtube.com/watch?v=vQENX-2pFIg",
+   "backup": [],
+   "section": "*0:10-0:35",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-ju-a",
+   "url": "https://www.youtube.com/watch?v=-LDnnx9zT4k",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-ju-b",
+   "url": "https://www.youtube.com/watch?v=8RYFwfOZLO4",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-ju-c",
+   "url": "https://www.youtube.com/watch?v=fYVpoOzPqeg",
+   "backup": [],
+   "section": "*0:40-1:05",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-bp-a",
+   "url": "https://www.youtube.com/watch?v=gxV_w6zf68k",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-bp-b",
+   "url": "https://www.youtube.com/watch?v=s2ODuHbavJo",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-bp-c",
+   "url": "https://www.youtube.com/watch?v=V4NO_CRzw5E",
+   "backup": [],
+   "section": "*0:40-1:05",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-gd-a",
+   "url": "https://www.youtube.com/watch?v=hD5xRG7FPog",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-gd-b",
+   "url": "https://www.youtube.com/watch?v=EOEpjS2KZpg",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-gd-c",
+   "url": "https://www.youtube.com/watch?v=UX5v5prdAOM",
+   "backup": [],
+   "section": "*0:40-1:05",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-dl-a",
+   "url": "https://www.youtube.com/watch?v=reZj2Xbt05Q",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-dl-b",
+   "url": "https://www.youtube.com/watch?v=XT4wvb7MyEI",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-dl-c",
+   "url": "https://www.youtube.com/watch?v=Fi9ZXvUkrP4",
+   "backup": [],
+   "section": "*0:40-1:05",
+   "cut": 0,
+   "len": 13
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 615,
+ "slug": "615-trending-keys-keys-keys",
+ "file": "615 Why Is the Internet Chanting Keys Keys Keys.mp4",
+ "target": 0,
+ "accent": "#ffd600",
+ "voice": "am_puck",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffd600",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks",
+  "Algo": "Ahl-go",
+  "Motor64D": "Motor sixty four D",
+  "Juno": "Joo-no",
+  "Jupiter": "Joo-pi-ter"
+ },
+ "lines": [
+  {
+   "t": "Why is the internet chanting keys, keys, keys?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "tr65-ky-a.mp4",
+     "start": 0.0
+    },
+    "big": "KEYS KEYS\nKEYS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "It comes from the twenty eleven Jupiter Incident, a fake horror story made from edited TikTok clips.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "tr65-ky-c.mp4",
+     "start": 0.0
+    },
+    "big": "JUPITER 2011\nINCIDENT",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "In the tapes, monsters board the ship and chant keys, keys, keys, O Algo.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "tr65-ky-b.mp4",
+     "start": 0.0
+    },
+    "big": "MONSTERS\nCHANT KEYS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "O Algo is Spanish for or something, and the key monsters come from the O Algo Keys meme.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "tr65-ky-a.mp4",
+     "start": 5.0
+    },
+    "big": "O ALGO\n= OR SOMETHING",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Have you seen the Jupiter tapes?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "tr65-ky-b.mp4",
+     "start": 7.0
+    },
+    "big": "SEEN THE\nTAPES?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "tr65-ky-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}

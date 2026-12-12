@@ -1,0 +1,138 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 617,
+ "slug": "617-gd-jumper-was-insane",
+ "file": "617 Jumper Used to Be Rated Insane in Geometry Dash.mp4",
+ "target": 0,
+ "accent": "#ff4081",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "MDK": "M D K",
+  "SubZero": "Sub Zero",
+  "DevEx": "Dev E X",
+  "Waterflame": "Water flame",
+  "Castle": "Castle"
+ },
+ "lines": [
+  {
+   "t": "Jumper used to be rated Insane in Geometry Dash, but now it is only Harder.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717; JB; CJrock (YouTube)",
+     "clip": "gd65-ju-a.mp4",
+     "start": 0.0
+    },
+    "big": "[USED TO BE INSANE]\nNOW HARDER",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "The change came in update one point nine, and Jumper is the first level with a Harder rating.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717; JB; CJrock (YouTube)",
+     "clip": "gd65-ju-c.mp4",
+     "start": 0.0
+    },
+    "big": "[UPDATE 1.9]\nFIRST HARDER",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Its soundtrack from two thousand five is the oldest in the game, and was used in Castle Crashers.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717; JB; CJrock (YouTube)",
+     "clip": "gd65-ju-b.mp4",
+     "start": 0.0
+    },
+    "big": "[OLDEST SONG]\n2005",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It is also where the ship first appears. A full run takes eighty nine seconds.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717; JB; CJrock (YouTube)",
+     "clip": "gd65-ju-a.mp4",
+     "start": 7.0
+    },
+    "big": "[FIRST SHIP]\n89 SECONDS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Did Jumper beat you?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717; JB; CJrock (YouTube)",
+     "clip": "gd65-ju-b.mp4",
+     "start": 7.0
+    },
+    "big": "DID IT\nBEAT YOU?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: razing717; JB; CJrock (YouTube)",
+     "clip": "gd65-ju-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "GEOMETRY DASH"
+}

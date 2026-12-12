@@ -1,0 +1,131 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 616,
+ "slug": "616-trending-jupiter-incident-roblox-game",
+ "file": "616 The 2011 Jupiter Incident Is Fake But It Already Has a Roblox Game.mp4",
+ "target": 0,
+ "accent": "#7c4dff",
+ "voice": "am_liam",
+ "speed": 1.06,
+ "cap": {
+  "font": "../modern/fonts/Bangers-Regular.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#7c4dff",
+  "cy": 1470
+ },
+ "pron": {
+  "Roblox": "Row-blocks",
+  "Algo": "Ahl-go",
+  "Motor64D": "Motor sixty four D",
+  "Juno": "Joo-no",
+  "Jupiter": "Joo-pi-ter"
+ },
+ "lines": [
+  {
+   "t": "The twenty eleven Jupiter Incident is totally fake, but it already has a Roblox game.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "tr65-jp-a.mp4",
+     "start": 0.0
+    },
+    "big": "FAKE STORY\nREAL GAME",
+    "by": 300,
+    "bs": 150,
+    "ss": 56,
+    "sub": "MEME EXPLAINED"
+   }
+  },
+  {
+   "t": "No one has flown to Jupiter. The only NASA probe launched toward it in twenty eleven was the uncrewed Juno.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "tr65-jp-c.mp4",
+     "start": 0.0
+    },
+    "big": "NO ONE WENT\nTO JUPITER",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "The game is a co-op horror game for up to four players, made by Motor64D Games.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "tr65-jp-b.mp4",
+     "start": 0.0
+    },
+    "big": "CO-OP HORROR\n1 TO 4 PLAYERS",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "It peaked at sixteen thousand seven hundred eleven players at once on December eighth.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "tr65-jp-a.mp4",
+     "start": 5.0
+    },
+    "big": "16,711\nPLAYERS AT ONCE",
+    "by": 300,
+    "bs": 150,
+    "ss": 56
+   }
+  },
+  {
+   "t": "Would you play it with friends?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "tr65-jp-b.mp4",
+     "start": 7.0
+    },
+    "big": "PLAY WITH\nFRIENDS?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Help a small creator hit 1000 subs by Christmas!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: Roblox players (YouTube)",
+     "clip": "tr65-jp-c.mp4",
+     "start": 7.0
+    },
+    "big": "SUBSCRIBE",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "HELP US HIT 1000 BY CHRISTMAS"
+   }
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "TRENDING"
+}
