@@ -1,0 +1,139 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 9003,
+ "slug": "9003-sparkcoin-promo-request-a-video",
+ "file": "SparkCoin Promo 3 - Request Your Own Video.mp4",
+ "target": 0,
+ "accent": "#69f0ae",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "MDK": "M D K",
+  "SubZero": "Sub Zero",
+  "DevEx": "Dev E X",
+  "SparkCoin": "Spark coin",
+  "SparkCart": "Spark cart"
+ },
+ "lines": [
+  {
+   "t": "What if you could pick our next video?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-bp-a.mp4",
+     "start": 0.0
+    },
+    "big": "[YOU PICK]\nOUR NEXT VIDEO",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Now you can. Earn SparkCoin by commenting on our videos.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-bp-c.mp4",
+     "start": 0.0
+    },
+    "big": "[COMMENT]\nEARN SPARKCOIN",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Save up five coins, and request any gaming video you want.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-bp-b.mp4",
+     "start": 0.0
+    },
+    "big": "[5 COINS]\nCUSTOM VIDEO",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "If we can't make it, you get your coins back. SparkCoin is free and just for fun.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-bp-a.mp4",
+     "start": 7.0
+    },
+    "big": "[FREE]\nJUST FOR FUN",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "What video should we make next?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-bp-b.mp4",
+     "start": 7.0
+    },
+    "big": "WHAT SHOULD\nWE MAKE?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Start earning at sparkcart.fyi!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-bp-c.mp4",
+     "start": 7.0
+    },
+    "big": "SPARKCART.FYI",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "REQUEST A VIDEO"
+   },
+   "say": "Start earning at spark cart dot F Y I!"
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "SPARKCOIN"
+}

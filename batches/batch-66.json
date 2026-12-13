@@ -1,0 +1,83 @@
+{
+ "batch": 66,
+ "note": "batch 66: 3 SparkCoin promo videos (NOT for posting yet), reuse batch-65 GD clips",
+ "episodes": [
+  "episodes/roblox/9001-sparkcoin-promo-comment-to-earn.json",
+  "episodes/roblox/9002-sparkcoin-promo-community-board.json",
+  "episodes/roblox/9003-sparkcoin-promo-request-a-video.json"
+ ],
+ "clips": [
+  {
+   "name": "gd65-ju-a",
+   "url": "https://www.youtube.com/watch?v=-LDnnx9zT4k",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-ju-b",
+   "url": "https://www.youtube.com/watch?v=8RYFwfOZLO4",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-ju-c",
+   "url": "https://www.youtube.com/watch?v=fYVpoOzPqeg",
+   "backup": [],
+   "section": "*0:40-1:05",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-bp-a",
+   "url": "https://www.youtube.com/watch?v=gxV_w6zf68k",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-bp-b",
+   "url": "https://www.youtube.com/watch?v=s2ODuHbavJo",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-bp-c",
+   "url": "https://www.youtube.com/watch?v=V4NO_CRzw5E",
+   "backup": [],
+   "section": "*0:40-1:05",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-dl-a",
+   "url": "https://www.youtube.com/watch?v=reZj2Xbt05Q",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-dl-b",
+   "url": "https://www.youtube.com/watch?v=XT4wvb7MyEI",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd65-dl-c",
+   "url": "https://www.youtube.com/watch?v=Fi9ZXvUkrP4",
+   "backup": [],
+   "section": "*0:40-1:05",
+   "cut": 0,
+   "len": 13
+  }
+ ]
+}

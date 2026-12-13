@@ -1,0 +1,140 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 9002,
+ "slug": "9002-sparkcoin-promo-community-board",
+ "file": "SparkCoin Promo 2 - Get on the Community Board.mp4",
+ "target": 0,
+ "accent": "#25d5f0",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "MDK": "M D K",
+  "SubZero": "Sub Zero",
+  "DevEx": "Dev E X",
+  "SparkCoin": "Spark coin",
+  "SparkCart": "Spark cart"
+ },
+ "lines": [
+  {
+   "t": "Want your message on the SparkCart Community Board?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-dl-a.mp4",
+     "start": 0.0
+    },
+    "big": "[YOUR NAME]\nON THE BOARD",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Comment on any SparkCart video, and you earn SparkCoin.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-dl-c.mp4",
+     "start": 0.0
+    },
+    "big": "[COMMENT]\nEARN SPARKCOIN",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "One coin puts your message on the board for everyone to see.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-dl-b.mp4",
+     "start": 0.0
+    },
+    "big": "[1 COIN]\nYOUR MESSAGE",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "The top commenters also show up on the leaderboard at sparkcart.fyi.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-dl-a.mp4",
+     "start": 7.0
+    },
+    "big": "[TOP COMMENTERS]\nLEADERBOARD",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   },
+   "say": "The top commenters also show up on the leaderboard at spark cart dot F Y I."
+  },
+  {
+   "t": "What would you put on the board?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-dl-b.mp4",
+     "start": 7.0
+    },
+    "big": "WHAT WOULD\nYOU POST?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Sign in and link your channel at sparkcart.fyi!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-dl-c.mp4",
+     "start": 7.0
+    },
+    "big": "SPARKCART.FYI",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "LINK YOUR CHANNEL"
+   },
+   "say": "Sign in and link your channel at spark cart dot F Y I!"
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "SPARKCOIN"
+}
