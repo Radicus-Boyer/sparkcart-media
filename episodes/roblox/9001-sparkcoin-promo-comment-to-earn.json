@@ -40,7 +40,7 @@
     "full": {
      "credit": "Clips: GD players (YouTube)",
      "clip": "gd65-ju-a.mp4",
-     "start": 0.0
+     "start": 0
     },
     "big": "[NEW]\nSPARKCOIN",
     "by": 250,
@@ -56,7 +56,7 @@
     "full": {
      "credit": "Clips: GD players (YouTube)",
      "clip": "gd65-ju-c.mp4",
-     "start": 0.0
+     "start": 0
     },
     "big": "[STEP 1]\nSPARKCART.FYI",
     "by": 250,
@@ -66,32 +66,32 @@
    "say": "Sign in at spark cart dot F Y I, then link your YouTube with one comment."
   },
   {
-   "t": "Every real comment earns a quarter coin, up to three a day.",
+   "t": "Every real comment earns one coin, up to three a day.",
    "sc": {
     "bg": "night",
     "ground": "dark",
     "full": {
      "credit": "Clips: GD players (YouTube)",
      "clip": "gd65-ju-b.mp4",
-     "start": 0.0
+     "start": 0
     },
-    "big": "[0.25 A COMMENT]\nUP TO 3 A DAY",
+    "big": "[1 COIN A COMMENT]\nUP TO 3 A DAY",
     "by": 250,
     "bs": 74,
     "ss": 50
    }
   },
   {
-   "t": "Spend it to get on our Community Board, or to request your own video.",
+   "t": "Spend it on a custom video, a pinned comment, or a spot on our Community Board.",
    "sc": {
     "bg": "night",
     "ground": "dark",
     "full": {
      "credit": "Clips: GD players (YouTube)",
      "clip": "gd65-ju-a.mp4",
-     "start": 7.0
+     "start": 7
     },
-    "big": "[SPEND IT]\nBOARD + VIDEOS",
+    "big": "[SPEND IT]\nVIDEOS + MORE",
     "by": 250,
     "bs": 74,
     "ss": 50
@@ -105,7 +105,7 @@
     "full": {
      "credit": "Clips: GD players (YouTube)",
      "clip": "gd65-ju-b.mp4",
-     "start": 7.0
+     "start": 7
     },
     "big": "WHAT WOULD\nYOU REQUEST?",
     "by": 300,
@@ -115,14 +115,14 @@
    }
   },
   {
-   "t": "It's free, so start earning at sparkcart.fyi!",
+   "t": "Sign in at sparkcart.fyi!",
    "sc": {
     "bg": "night",
     "ground": "dark",
     "full": {
      "credit": "Clips: GD players (YouTube)",
      "clip": "gd65-ju-c.mp4",
-     "start": 7.0
+     "start": 7
     },
     "big": "SPARKCART.FYI",
     "by": 300,
@@ -130,7 +130,7 @@
     "ss": 44,
     "sub": "COMMENT TO EARN"
    },
-   "say": "It's free, so start earning at spark cart dot F Y I!"
+   "say": "Sign in at spark cart dot F Y I!"
   }
  ],
  "lead": 1.7,

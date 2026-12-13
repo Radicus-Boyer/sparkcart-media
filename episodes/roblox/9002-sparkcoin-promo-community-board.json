@@ -5,7 +5,7 @@
  "slug": "9002-sparkcoin-promo-community-board",
  "file": "9002 SparkCoin Promo 2 - Get on the Community Board.mp4",
  "target": 0,
- "accent": "#25d5f0",
+ "accent": "#ffd23f",
  "voice": "narrator",
  "speed": 1.08,
  "cap": {
@@ -33,69 +33,68 @@
  },
  "lines": [
   {
-   "t": "Want your message on the SparkCart Community Board?",
+   "t": "Want a permanent spot on the SparkCart Community Board?",
    "sc": {
     "bg": "night",
     "ground": "dark",
     "full": {
      "credit": "Clips: GD players (YouTube)",
      "clip": "gd65-dl-a.mp4",
-     "start": 0.0
+     "start": 0
     },
-    "big": "[YOUR NAME]\nON THE BOARD",
+    "big": "[YOUR ART]\nON THE BOARD",
     "by": 250,
     "bs": 74,
     "ss": 50
    }
   },
   {
-   "t": "Comment on any SparkCart video, and you earn SparkCoin.",
+   "t": "Upload a picture, and write where you want it placed.",
    "sc": {
     "bg": "night",
     "ground": "dark",
     "full": {
      "credit": "Clips: GD players (YouTube)",
      "clip": "gd65-dl-c.mp4",
-     "start": 0.0
+     "start": 0
     },
-    "big": "[COMMENT]\nEARN SPARKCOIN",
+    "big": "[UPLOAD]\nAND PLACE IT",
     "by": 250,
     "bs": 74,
     "ss": 50
    }
   },
   {
-   "t": "One coin puts your message on the board for everyone to see.",
+   "t": "Nine coins puts it on the board, right on top of everyone else's art.",
    "sc": {
     "bg": "night",
     "ground": "dark",
     "full": {
      "credit": "Clips: GD players (YouTube)",
      "clip": "gd65-dl-b.mp4",
-     "start": 0.0
+     "start": 0
     },
-    "big": "[1 COIN]\nYOUR MESSAGE",
+    "big": "[9 COINS]\nYOUR PICTURE",
     "by": 250,
     "bs": 74,
     "ss": 50
    }
   },
   {
-   "t": "The top commenters also show up on the leaderboard at sparkcart.fyi.",
+   "t": "Build on their art, or cover it up. The board resets every Monday, and every week is saved in the archive.",
    "sc": {
     "bg": "night",
     "ground": "dark",
     "full": {
      "credit": "Clips: GD players (YouTube)",
      "clip": "gd65-dl-a.mp4",
-     "start": 7.0
+     "start": 7
     },
-    "big": "[TOP COMMENTERS]\nLEADERBOARD",
+    "big": "[EVERY MONDAY]\nNEW BOARD",
     "by": 250,
     "bs": 74,
     "ss": 50
-   },
-   "say": "The top commenters also show up on the leaderboard at spark cart dot F Y I."
+   }
   },
   {
    "t": "What would you put on the board?",
@@ -105,7 +104,7 @@
     "full": {
      "credit": "Clips: GD players (YouTube)",
      "clip": "gd65-dl-b.mp4",
-     "start": 7.0
+     "start": 7
     },
     "big": "WHAT WOULD\nYOU POST?",
     "by": 300,
@@ -115,22 +114,22 @@
    }
   },
   {
-   "t": "Sign in and link your channel at sparkcart.fyi!",
+   "t": "Sign in at sparkcart.fyi!",
    "sc": {
     "bg": "night",
     "ground": "dark",
     "full": {
      "credit": "Clips: GD players (YouTube)",
      "clip": "gd65-dl-c.mp4",
-     "start": 7.0
+     "start": 7
     },
     "big": "SPARKCART.FYI",
     "by": 300,
     "bs": 150,
     "ss": 44,
-    "sub": "LINK YOUR CHANNEL"
+    "sub": "JOIN THE BOARD"
    },
-   "say": "Sign in and link your channel at spark cart dot F Y I!"
+   "say": "Sign in at spark cart dot F Y I!"
   }
  ],
  "lead": 1.7,

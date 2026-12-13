@@ -1,0 +1,156 @@
+{
+ "preset": "roblox",
+ "hdr": "tag",
+ "num": 9004,
+ "slug": "9004-sparkcoin-promo-launch",
+ "file": "9004 SparkCoin Promo 4 - 1000 Subs Launch.mp4",
+ "target": 0,
+ "accent": "#ffd23f",
+ "voice": "narrator",
+ "speed": 1.08,
+ "cap": {
+  "font": "LuckiestGuy.ttf",
+  "size": 120,
+  "mode": "word",
+  "fill": "#ffffff",
+  "hi": "#ffffff",
+  "cy": 1470,
+  "stroke": 11
+ },
+ "pron": {
+  "Demonlist": "Demon list",
+  "Zoink": "Zoynk",
+  "wPopoff": "W Pop off",
+  "Cuatrocientos": "Kwatro-see-entos",
+  "Vortrox": "Vor-trox",
+  "Doggie": "Doggy",
+  "Slendstone": "Slend stone",
+  "MDK": "M D K",
+  "SubZero": "Sub Zero",
+  "DevEx": "Dev E X",
+  "SparkCoin": "Spark coin",
+  "SparkCart": "Spark cart"
+ },
+ "lines": [
+  {
+   "t": "We're celebrating one thousand subs by launching SparkCoin!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-ju-a.mp4",
+     "start": 0
+    },
+    "big": "[1000 SUBS]\nSPARKCOIN IS HERE",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "It's completely free, and you earn it just by commenting.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-dl-c.mp4",
+     "start": 0
+    },
+    "big": "[FREE]\nCOMMENT TO EARN",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Spend it on a custom video, or get your comment pinned.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-bp-b.mp4",
+     "start": 0
+    },
+    "big": "[SPEND IT]\nVIDEOS + PINNED",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "Or get a permanent spot on our Community Board at sparkcart.fyi, where everyone can team up, or sabotage each other's art.",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-dl-a.mp4",
+     "start": 7
+    },
+    "big": "[COMMUNITY BOARD]\nMAKE ART TOGETHER",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   },
+   "say": "Or get a permanent spot on our Community Board at spark cart dot F Y I, where everyone can team up, or sabotage each other's art."
+  },
+  {
+   "t": "The first one hundred people to sign up get ten free coins!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-ju-b.mp4",
+     "start": 7
+    },
+    "big": "[FIRST 100]\n10 FREE COINS",
+    "by": 250,
+    "bs": 74,
+    "ss": 50
+   }
+  },
+  {
+   "t": "What will you spend yours on?",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-bp-a.mp4",
+     "start": 7
+    },
+    "big": "WHAT WOULD\nYOU BUY?",
+    "by": 300,
+    "bs": 140,
+    "ss": 50,
+    "sub": "COMMENT BELOW"
+   }
+  },
+  {
+   "t": "Sign in at sparkcart.fyi!",
+   "sc": {
+    "bg": "night",
+    "ground": "dark",
+    "full": {
+     "credit": "Clips: GD players (YouTube)",
+     "clip": "gd65-ju-c.mp4",
+     "start": 7
+    },
+    "big": "SPARKCART.FYI",
+    "by": 300,
+    "bs": 150,
+    "ss": 44,
+    "sub": "GET YOUR 10 COINS"
+   },
+   "say": "Sign in at spark cart dot F Y I!"
+  }
+ ],
+ "lead": 1.7,
+ "tail": 0.5,
+ "clip_audio": true,
+ "edition": "SPARKCOIN"
+}

@@ -1,10 +1,11 @@
 {
  "batch": 66,
- "note": "batch 66: 3 SparkCoin promo videos (NOT for posting yet), reuse batch-65 GD clips",
+ "note": "batch 66: 4 SparkCoin promo videos (NOT for posting yet), reuse batch-65 GD clips",
  "episodes": [
   "episodes/roblox/9001-sparkcoin-promo-comment-to-earn.json",
   "episodes/roblox/9002-sparkcoin-promo-community-board.json",
-  "episodes/roblox/9003-sparkcoin-promo-request-a-video.json"
+  "episodes/roblox/9003-sparkcoin-promo-request-a-video.json",
+  "episodes/roblox/9004-sparkcoin-promo-launch.json"
  ],
  "clips": [
   {
