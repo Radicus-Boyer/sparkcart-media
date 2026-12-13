@@ -1,0 +1,147 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 630,
+"slug": "630-trending-bowie-knife99",
+"file": "630 The Forza Horizon 6 AI Driver Everyone Hates.mp4",
+"target": 0,
+"accent": "#ff6d00",
+"voice": "am_puck",
+"speed": 1.06,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ff6d00",
+"cy": 1470
+},
+"pron": {
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "An AI driver named Bowie Knife99 became the villain of Forza Horizon 6.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: ReSpawn; Tred Racing; Private (YouTube)",
+"clip": "tr67-bk-a.mp4",
+"start": 0.0
+},
+"big": "THE VILLAIN",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "BOWIE KNIFE99"
+}
+},
+{
+"t": "The game launched May nineteenth, twenty twenty six, and Drivatars are AI racers built from real players' driving.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: ReSpawn; Tred Racing; Private (YouTube)",
+"clip": "tr67-bk-c.mp4",
+"start": 0.0
+},
+"big": "MAY 19 2026",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "DRIVATAR"
+}
+},
+{
+"t": "Clips of it ramming players off the track went viral on TikTok, X and Reddit.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: ReSpawn; Tred Racing; Private (YouTube)",
+"clip": "tr67-bk-b.mp4",
+"start": 0.0
+},
+"big": "RAMMING PLAYERS",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "GOES VIRAL"
+}
+},
+{
+"t": "Even the official Xbox UK account joined in, wishing everyone a happy bank holiday except Bowie Knife99.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: ReSpawn; Tred Racing; Private (YouTube)",
+"clip": "tr67-bk-a.mp4",
+"start": 7.0
+},
+"big": "JOINS THE JOKE",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "XBOX UK"
+}
+},
+{
+"t": "Have you met Bowie Knife99?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: ReSpawn; Tred Racing; Private (YouTube)",
+"clip": "tr67-bk-b.mp4",
+"start": 7.0
+},
+"big": "HAVE YOU\nMET HIM?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help a small creator hit 1000 subs by Christmas!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: ReSpawn; Tred Racing; Private (YouTube)",
+"clip": "tr67-bk-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HELP US HIT 1000 BY CHRISTMAS"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "TRENDING"
+}

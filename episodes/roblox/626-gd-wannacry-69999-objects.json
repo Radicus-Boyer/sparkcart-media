@@ -1,0 +1,144 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 626,
+"slug": "626-gd-wannacry-69999-objects",
+"file": "626 This Geometry Dash Level Has Exactly 69999 Objects.mp4",
+"target": 0,
+"accent": "#ff1744",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "LuckiestGuy.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ffffff",
+"cy": 1470,
+"stroke": 11
+},
+"pron": {
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "The Geometry Dash level WANNACRY has sixty nine thousand, nine hundred ninety nine objects, according to the fan wiki.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Viprin (YouTube)",
+"clip": "gd67-wc-a.mp4",
+"start": 0.0
+},
+"big": "[69999 OBJECTS]\nFAN WIKI",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "The whole level is only two minutes and eleven seconds long.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Viprin (YouTube)",
+"clip": "gd67-wc-c.mp4",
+"start": 0.0
+},
+"big": "[2:11 LONG]\nPACKED",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "In the last section, a monster catches up to you, and the level ends with you jumping into a trash can.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Viprin (YouTube)",
+"clip": "gd67-wc-b.mp4",
+"start": 0.0
+},
+"big": "[THE ENDING]\nA TRASH CAN",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "It was nominated for Best Advanced Classic in the Geometry Dash twenty twenty four awards.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Viprin (YouTube)",
+"clip": "gd67-wc-a.mp4",
+"start": 7.0
+},
+"big": "[NOMINATED]\nBEST ADVANCED CLASSIC",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Could you beat WANNACRY?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Viprin (YouTube)",
+"clip": "gd67-wc-b.mp4",
+"start": 7.0
+},
+"big": "COULD YOU\nBEAT IT?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help a small creator hit 1000 subs by Christmas!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Viprin (YouTube)",
+"clip": "gd67-wc-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HELP US HIT 1000 BY CHRISTMAS"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "GEOMETRY DASH"
+}

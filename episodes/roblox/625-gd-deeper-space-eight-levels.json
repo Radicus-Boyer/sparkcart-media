@@ -1,0 +1,144 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 625,
+"slug": "625-gd-deeper-space-eight-levels",
+"file": "625 Eight Geometry Dash Levels Dropped All at Once Inside One Fan Project.mp4",
+"target": 0,
+"accent": "#7c4dff",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "LuckiestGuy.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ffffff",
+"cy": 1470,
+"stroke": 11
+},
+"pron": {
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Geometry Dash Deeper Space is a fan made collection of eight levels that all released at once.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Mulpan; Switchstep (YouTube)",
+"clip": "gd67-ds-a.mp4",
+"start": 0.0
+},
+"big": "[8 LEVELS]\nONE DAY",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "It came out on March thirteenth, twenty twenty four, made by members of PlebKingdom and organized by Manix.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Mulpan; Switchstep (YouTube)",
+"clip": "gd67-ds-c.mp4",
+"start": 0.0
+},
+"big": "[MARCH 13 2024]\nFAN PROJECT",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "It is a sequel to Deep Space, a similar project from twenty eighteen.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Mulpan; Switchstep (YouTube)",
+"clip": "gd67-ds-b.mp4",
+"start": 0.0
+},
+"big": "[SEQUEL]\nTO DEEP SPACE",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "It starts in a night sky with Cosmic Dolphin, and the last level, Space Invaders, ends on the moon.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Mulpan; Switchstep (YouTube)",
+"clip": "gd67-ds-a.mp4",
+"start": 7.0
+},
+"big": "[LAST LEVEL]\nENDS ON THE MOON",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Did you play Deeper Space?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Mulpan; Switchstep (YouTube)",
+"clip": "gd67-ds-b.mp4",
+"start": 7.0
+},
+"big": "DID YOU\nPLAY IT?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help a small creator hit 1000 subs by Christmas!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Mulpan; Switchstep (YouTube)",
+"clip": "gd67-ds-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HELP US HIT 1000 BY CHRISTMAS"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "GEOMETRY DASH"
+}

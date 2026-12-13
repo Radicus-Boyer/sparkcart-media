@@ -1,0 +1,147 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 627,
+"slug": "627-roblox-iphone-2012-vr-2016",
+"file": "627 Roblox Came to iPhone in 2012 and VR in 2016.mp4",
+"target": 0,
+"accent": "#ff5252",
+"voice": "am_michael",
+"speed": 1.06,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ff5252",
+"cy": 1470
+},
+"pron": {
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Roblox got its very first port on December eleventh, twenty twelve, when it came to iPhones and iPads.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: MegaMultiGHO; Andrew Const; GamePhobic (YouTube)",
+"clip": "rb67-dv-a.mp4",
+"start": 0.0
+},
+"big": "DEC 2012",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "FIRST PORT"
+}
+},
+{
+"t": "In May twenty fifteen it added Smooth Terrain, which changed how worlds looked.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: MegaMultiGHO; Andrew Const; GamePhobic (YouTube)",
+"clip": "rb67-dv-b.mp4",
+"start": 0.0
+},
+"big": "MAY 2015",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "SMOOTH TERRAIN"
+}
+},
+{
+"t": "Then in April twenty sixteen, Roblox arrived on the Oculus Rift as Roblox VR.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: MegaMultiGHO; Andrew Const; GamePhobic (YouTube)",
+"clip": "rb67-dv-c.mp4",
+"start": 0.0
+},
+"big": "APRIL 2016",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "ROBLOX VR"
+}
+},
+{
+"t": "And on December third, twenty twenty, China finally allowed Roblox to release there.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: MegaMultiGHO; Andrew Const; GamePhobic (YouTube)",
+"clip": "rb67-dv-a.mp4",
+"start": 7.0
+},
+"big": "DEC 2020",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "CHINA"
+}
+},
+{
+"t": "Which device did you first play Roblox on?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: MegaMultiGHO; Andrew Const; GamePhobic (YouTube)",
+"clip": "rb67-dv-b.mp4",
+"start": 7.0
+},
+"big": "FIRST\nDEVICE?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help a small creator hit 1000 subs by Christmas!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: MegaMultiGHO; Andrew Const; GamePhobic (YouTube)",
+"clip": "rb67-dv-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HELP US HIT 1000 BY CHRISTMAS"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "ROBLOX"
+}

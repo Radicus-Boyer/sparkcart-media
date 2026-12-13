@@ -1,0 +1,147 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 628,
+"slug": "628-roblox-natural-disaster-empty-place",
+"file": "628 Natural Disaster Survival Sat Empty for Three Years.mp4",
+"target": 0,
+"accent": "#ffab00",
+"voice": "am_michael",
+"speed": 1.06,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ffab00",
+"cy": 1470
+},
+"pron": {
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Natural Disaster Survival was an empty place on Roblox for about three years.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: spit; CivilianWays; Androo (YouTube)",
+"clip": "rb67-nd-a.mp4",
+"start": 0.0
+},
+"big": "3 YEARS",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "EMPTY PLACE"
+}
+},
+{
+"t": "Its creator, Stickmasterluke, made the place in March two thousand eight.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: spit; CivilianWays; Androo (YouTube)",
+"clip": "rb67-nd-c.mp4",
+"start": 0.0
+},
+"big": "STICKMASTERLUKE",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "MARCH 2008"
+}
+},
+{
+"t": "Around late twenty eleven it was renamed Disaster Testing, and the full game launched December fourth, twenty eleven.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: spit; CivilianWays; Androo (YouTube)",
+"clip": "rb67-nd-b.mp4",
+"start": 0.0
+},
+"big": "FULL RELEASE",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "DEC 4 2011"
+}
+},
+{
+"t": "In twenty fourteen, Roblox even released an iPhone app, Survive the Disasters, that dropped you straight into it.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: spit; CivilianWays; Androo (YouTube)",
+"clip": "rb67-nd-a.mp4",
+"start": 7.0
+},
+"big": "SURVIVE THE DISASTERS",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "2014 APP"
+}
+},
+{
+"t": "Did you survive the tornado?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: spit; CivilianWays; Androo (YouTube)",
+"clip": "rb67-nd-b.mp4",
+"start": 7.0
+},
+"big": "SURVIVE\nTHE TORNADO?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help a small creator hit 1000 subs by Christmas!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: spit; CivilianWays; Androo (YouTube)",
+"clip": "rb67-nd-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HELP US HIT 1000 BY CHRISTMAS"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "ROBLOX"
+}

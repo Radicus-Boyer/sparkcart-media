@@ -1,0 +1,230 @@
+{
+"preset": "top5",
+"num": 621,
+"slug": "621-top5-doggie-injury-verification",
+"file": "621 Top 5 Doggie Geometry Dash Injury Stream Moments.mp4",
+"title": "TOP 5 DOGGIE\nINJURY STREAM MOMENTS",
+"accent": "#ff1744",
+"voice": "narrator",
+"speed": 1.05,
+"entries": [
+{
+"label": "#5 Warm up",
+"clip": "s67d-t.mp4",
+"start": 0,
+"len": 14,
+"subs": [
+[
+1,
+7,
+"WARM UP"
+],
+[
+8,
+13,
+"CHAT IS WATCHING"
+]
+],
+"face": [
+0,
+0.7,
+0.18,
+0.3
+],
+"chat": [
+0.74,
+0,
+0.26,
+1.0
+],
+"game": [
+0,
+0,
+0.74,
+0.7
+],
+"credit": "DoggieLIVE (YouTube)"
+},
+{
+"label": "#4 Chat reacts",
+"clip": "s67d-p.mp4",
+"start": 0,
+"len": 12,
+"subs": [
+[
+1,
+6,
+"CHAT REACTS"
+],
+[
+7,
+11,
+"STAY CALM"
+]
+],
+"face": [
+0,
+0.7,
+0.18,
+0.3
+],
+"chat": [
+0.74,
+0,
+0.26,
+1.0
+],
+"game": [
+0,
+0,
+0.74,
+0.7
+],
+"credit": "DoggieLIVE (YouTube)"
+},
+{
+"label": "#3 Close call",
+"clip": "s67d-q.mp4",
+"start": 0,
+"len": 12,
+"subs": [
+[
+1,
+6,
+"CLOSE CALL"
+],
+[
+7,
+11,
+"SO CLOSE"
+]
+],
+"face": [
+0,
+0.7,
+0.18,
+0.3
+],
+"chat": [
+0.74,
+0,
+0.26,
+1.0
+],
+"game": [
+0,
+0,
+0.74,
+0.7
+],
+"credit": "DoggieLIVE (YouTube)"
+},
+{
+"label": "#2 Big reaction",
+"clip": "s67d-p.mp4",
+"start": 12,
+"len": 12,
+"subs": [
+[
+1,
+6,
+"BIG REACTION"
+],
+[
+7,
+11,
+"CHAT GOES WILD"
+]
+],
+"face": [
+0,
+0.7,
+0.18,
+0.3
+],
+"chat": [
+0.74,
+0,
+0.26,
+1.0
+],
+"game": [
+0,
+0,
+0.74,
+0.7
+],
+"credit": "DoggieLIVE (YouTube)"
+},
+{
+"label": "#1 Final push",
+"clip": "s67d-s.mp4",
+"start": 0,
+"len": 16,
+"subs": [
+[
+1,
+8,
+"FINAL PUSH"
+],
+[
+9,
+15,
+"ONE MORE TRY"
+]
+],
+"face": [
+0,
+0.7,
+0.18,
+0.3
+],
+"chat": [
+0.74,
+0,
+0.26,
+1.0
+],
+"game": [
+0,
+0,
+0.74,
+0.7
+],
+"credit": "DoggieLIVE (YouTube)"
+}
+],
+"end": {
+"say": "Which Doggie moment was the best? Help a small creator hit 1000 subs by Christmas!",
+"big": "BEST\nMOMENT?",
+"clip": "s67d-s.mp4",
+"start": 17,
+"len": 5,
+"subs": [
+[
+0.2,
+4.6,
+"WHICH WAS BEST?"
+]
+],
+"face": [
+0,
+0.7,
+0.18,
+0.3
+],
+"chat": [
+0.74,
+0,
+0.26,
+1.0
+],
+"game": [
+0,
+0,
+0.74,
+0.7
+],
+"credit": "DoggieLIVE (YouTube)"
+}
+}

@@ -1,0 +1,144 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 624,
+"slug": "624-gd-striker-mirror-portals",
+"file": "624 Striker Is the Only Geometry Dash World Level With Mirror Portals.mp4",
+"target": 0,
+"accent": "#ff4081",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "LuckiestGuy.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ffffff",
+"cy": 1470,
+"stroke": 11
+},
+"pron": {
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Striker is the first and only Geometry Dash World level to use mirror portals.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Music Sounds; Valbuena (YouTube)",
+"clip": "gd67-st-a.mp4",
+"start": 0.0
+},
+"big": "[FIRST AND ONLY]\nMIRROR PORTALS",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "A mirror portal flips the whole screen around, and this level builds its gameplay on it.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Music Sounds; Valbuena (YouTube)",
+"clip": "gd67-st-c.mp4",
+"start": 0.0
+},
+"big": "[SCREEN FLIPS]\nMID LEVEL",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Some other levels do reveal a mirror portal in the full version, but only Striker uses them.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Music Sounds; Valbuena (YouTube)",
+"clip": "gd67-st-b.mp4",
+"start": 0.0
+},
+"big": "[OTHERS HIDE ONE]\nSTRIKER USES IT",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Its music also comes from a different artist than the Dex Arson tracks in most levels.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Music Sounds; Valbuena (YouTube)",
+"clip": "gd67-st-a.mp4",
+"start": 7.0
+},
+"big": "[DIFFERENT ARTIST]\nTHAN MOST",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Did mirror portals confuse you?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Music Sounds; Valbuena (YouTube)",
+"clip": "gd67-st-b.mp4",
+"start": 7.0
+},
+"big": "DID IT\nCONFUSE YOU?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help a small creator hit 1000 subs by Christmas!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Music Sounds; Valbuena (YouTube)",
+"clip": "gd67-st-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HELP US HIT 1000 BY CHRISTMAS"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "GEOMETRY DASH"
+}

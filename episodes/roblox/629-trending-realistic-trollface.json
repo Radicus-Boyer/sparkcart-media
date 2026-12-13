@@ -1,0 +1,147 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 629,
+"slug": "629-trending-realistic-trollface",
+"file": "629 The Trollface Meme Is Back and Now It Looks Real.mp4",
+"target": 0,
+"accent": "#76ff03",
+"voice": "am_puck",
+"speed": 1.06,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#76ff03",
+"cy": 1470
+},
+"pron": {
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "The Trollface meme is back, but this time he looks like a real person.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: ThenAndNow; Lessons in M; Flawed Ways (YouTube)",
+"clip": "tr67-rt-a.mp4",
+"start": 0.0
+},
+"big": "BUT REAL",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "TROLLFACE"
+}
+},
+{
+"t": "Trollface was drawn by Carlos Ramirez and uploaded to deviantART on September nineteenth, two thousand eight.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: ThenAndNow; Lessons in M; Flawed Ways (YouTube)",
+"clip": "tr67-rt-c.mp4",
+"start": 0.0
+},
+"big": "ORIGINAL",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "SEPT 19 2008"
+}
+},
+{
+"t": "In late November twenty twenty five, Linus Ekenstam posted an AI video of a realistic Trollface with a human body.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: ThenAndNow; Lessons in M; Flawed Ways (YouTube)",
+"clip": "tr67-rt-b.mp4",
+"start": 0.0
+},
+"big": "NOV 2025",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "AI VIDEO"
+}
+},
+{
+"t": "By May twenty twenty six, it was taking over TikTok and Reels as a way to prank people.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: ThenAndNow; Lessons in M; Flawed Ways (YouTube)",
+"clip": "tr67-rt-a.mp4",
+"start": 7.0
+},
+"big": "2026",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "PRANK TOOL"
+}
+},
+{
+"t": "Would you fall for the realistic Trollface?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: ThenAndNow; Lessons in M; Flawed Ways (YouTube)",
+"clip": "tr67-rt-b.mp4",
+"start": 7.0
+},
+"big": "WOULD YOU\nFALL FOR IT?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help a small creator hit 1000 subs by Christmas!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: ThenAndNow; Lessons in M; Flawed Ways (YouTube)",
+"clip": "tr67-rt-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HELP US HIT 1000 BY CHRISTMAS"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "TRENDING"
+}

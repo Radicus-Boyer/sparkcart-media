@@ -1,0 +1,144 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 623,
+"slug": "623-gd-space-pirates-ufo-ending",
+"file": "623 This Geometry Dash World Level Is the Only One That Ends as a UFO.mp4",
+"target": 0,
+"accent": "#00e5ff",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "LuckiestGuy.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ffffff",
+"cy": 1470,
+"stroke": 11
+},
+"pron": {
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Space Pirates is the only Geometry Dash World level that ends in the UFO form.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Music Sounds; Gumby [GD] (YouTube)",
+"clip": "gd67-sp-a.mp4",
+"start": 0.0
+},
+"big": "[ONLY ONE]\nENDS AS UFO",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "It opens the Toxic Factory world in the free spin off, Geometry Dash World.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Music Sounds; Gumby [GD] (YouTube)",
+"clip": "gd67-sp-c.mp4",
+"start": 0.0
+},
+"big": "[TOXIC FACTORY]\nFIRST LEVEL",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "The song is by Waterflame, while most of the game's levels use music by Dex Arson.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Music Sounds; Gumby [GD] (YouTube)",
+"clip": "gd67-sp-b.mp4",
+"start": 0.0
+},
+"big": "[WATERFLAME]\nNOT DEX ARSON",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Machina and Years end as ships, so a UFO finish makes Space Pirates one of a kind.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Music Sounds; Gumby [GD] (YouTube)",
+"clip": "gd67-sp-a.mp4",
+"start": 7.0
+},
+"big": "[SHIPS ELSEWHERE]\nUFO HERE",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Did you play Geometry Dash World?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Music Sounds; Gumby [GD] (YouTube)",
+"clip": "gd67-sp-b.mp4",
+"start": 7.0
+},
+"big": "DID YOU\nPLAY IT?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help a small creator hit 1000 subs by Christmas!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Music Sounds; Gumby [GD] (YouTube)",
+"clip": "gd67-sp-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HELP US HIT 1000 BY CHRISTMAS"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "GEOMETRY DASH"
+}
