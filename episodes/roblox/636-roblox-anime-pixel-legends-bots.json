@@ -1,0 +1,159 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 636,
+"slug": "636-roblox-anime-pixel-legends-bots",
+"file": "636 This New Roblox Game Hit Number 1 and Players Think It's Bots.mp4",
+"target": 0,
+"accent": "#00e5ff",
+"voice": "am_michael",
+"speed": 1.06,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#00e5ff",
+"cy": 1470
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Anime Pixel Legends shot to number one on Roblox, and players think it's bots.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: zombie; Corgi; Balakay (YouTube)",
+"clip": "rb68-ap-a.mp4",
+"start": 0.0
+},
+"big": "OR BOTS?",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "#1 GAME"
+}
+},
+{
+"t": "On December tenth, Roblox showed it at six hundred ninety six thousand players at once.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: zombie; Corgi; Balakay (YouTube)",
+"clip": "rb68-ap-c.mp4",
+"start": 0.0
+},
+"big": "PLAYERS AT ONCE",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "696,686"
+}
+},
+{
+"t": "Then screenshots showed servers packed with default avatars, and the bot claims exploded.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: zombie; Corgi; Balakay (YouTube)",
+"clip": "rb68-ap-b.mp4",
+"start": 0.0
+},
+"big": "EVERYWHERE",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "DEFAULT AVATARS"
+}
+},
+{
+"t": "Nobody has proven who was behind it.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: zombie; Corgi; Balakay (YouTube)",
+"clip": "rb68-ap-a.mp4",
+"start": 7.0
+},
+"big": "YET",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "NOT PROVEN"
+}
+},
+{
+"t": "Do you think the players are real?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: zombie; Corgi; Balakay (YouTube)",
+"clip": "rb68-ap-b.mp4",
+"start": 7.0
+},
+"big": "REAL\nPLAYERS?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam game!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: zombie; Corgi; Balakay (YouTube)",
+"clip": "rb68-ap-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "ROBLOX"
+}

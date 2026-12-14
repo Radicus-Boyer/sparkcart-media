@@ -1,0 +1,209 @@
+{
+ "batch": 68,
+ "note": "batch 68: back to basics - chess memes (Evil Gotham, Mittens), Joe Bart, Ahh Almost Almost, GD Fire in the Hole, 2 new Roblox, Miku; 5000-sub goal + giveaway",
+ "posting": "Z:/claudeprojects/roblox vids/batch-68/posting.txt",
+ "episodes": [
+  "episodes/roblox/631-trending-evil-gotham-laser-eyes.json",
+  "episodes/roblox/632-trending-mittens-vs-evil-gotham.json",
+  "episodes/roblox/633-trending-joe-bart-traitor.json",
+  "episodes/roblox/634-trending-ahh-almost-almost.json",
+  "episodes/roblox/635-gd-fire-in-the-hole-lobotomy-dash.json",
+  "episodes/roblox/636-roblox-anime-pixel-legends-bots.json",
+  "episodes/roblox/637-roblox-perfect-driveway.json",
+  "episodes/roblox/638-miku-spotify-anamanaguchi.json"
+ ],
+ "clips": [
+  {
+   "name": "tr68-eg-a",
+   "url": "https://www.youtube.com/watch?v=FpL3W2gyd8M",
+   "backup": [],
+   "section": "*0:05-0:30",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr68-eg-b",
+   "url": "https://www.youtube.com/watch?v=R_DbzVz_1bo",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr68-eg-c",
+   "url": "https://www.youtube.com/watch?v=tLSccIGw3iM",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr68-mt-a",
+   "url": "https://www.youtube.com/watch?v=-Kp5nPFz8mo",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr68-mt-b",
+   "url": "https://www.youtube.com/watch?v=hH3zCpRDaIA",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr68-mt-c",
+   "url": "https://www.youtube.com/watch?v=EYB7NOSY-hI",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr68-jb-a",
+   "url": "https://www.youtube.com/watch?v=a20mOzdQr4E",
+   "backup": [],
+   "section": "*0:00-0:24",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr68-jb-b",
+   "url": "https://www.youtube.com/watch?v=LbSqpoA2LOk",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr68-jb-c",
+   "url": "https://www.youtube.com/watch?v=pAe9N8EzuAw",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr68-aa-a",
+   "url": "https://www.youtube.com/watch?v=Zoqa3mh4ORA",
+   "backup": [],
+   "section": "*0:02-0:30",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr68-aa-b",
+   "url": "https://www.youtube.com/watch?v=zn_nzfczHd4",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr68-aa-c",
+   "url": "https://www.youtube.com/watch?v=GcbFPry2Jtk",
+   "backup": [],
+   "section": "*1:00:00-1:00:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd68-fh-a",
+   "url": "https://www.youtube.com/watch?v=EPscTFxI0Ro",
+   "backup": [],
+   "section": "*0:00-0:24",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd68-fh-b",
+   "url": "https://www.youtube.com/watch?v=Xp6wrKS55kM",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd68-fh-c",
+   "url": "https://www.youtube.com/watch?v=IZnFC7sDEmk",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb68-ap-a",
+   "url": "https://www.youtube.com/watch?v=PKZTkCtt8SE",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb68-ap-b",
+   "url": "https://www.youtube.com/watch?v=FeF_1iNf-gI",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb68-ap-c",
+   "url": "https://www.youtube.com/watch?v=dYAyXFqu_zw",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb68-pd-a",
+   "url": "https://www.youtube.com/watch?v=wY2XtnjJjSo",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb68-pd-b",
+   "url": "https://www.youtube.com/watch?v=OnqomnebTYw",
+   "backup": [],
+   "section": "*30:00-30:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb68-pd-c",
+   "url": "https://www.youtube.com/watch?v=GuhTZTOnPs8",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "mk68-sp-a",
+   "url": "https://www.youtube.com/watch?v=zePAVE7dO2Q",
+   "backup": [],
+   "section": "*0:40-1:05",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "mk68-sp-b",
+   "url": "https://www.youtube.com/watch?v=QO80UVqbhZ0",
+   "backup": [],
+   "section": "*20:00-20:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "mk68-sp-c",
+   "url": "https://www.youtube.com/watch?v=nfdn3AmJd6c",
+   "backup": [],
+   "section": "*15:00-15:25",
+   "cut": 0,
+   "len": 13
+  }
+ ]
+}

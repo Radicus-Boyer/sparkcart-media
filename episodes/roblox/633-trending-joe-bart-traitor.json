@@ -1,0 +1,159 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 633,
+"slug": "633-trending-joe-bart-traitor",
+"file": "633 Joe Bart Was the Traitor in the 2011 Jupiter Incident.mp4",
+"target": 0,
+"accent": "#76ff03",
+"voice": "am_puck",
+"speed": 1.06,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#76ff03",
+"cy": 1470
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "In the Jupiter Incident meme, Joe Bart was the traitor all along.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: JoeBartClips; Streamerz Reacts; Joe Bartolozzi (YouTube)",
+"clip": "tr68-jb-a.mp4",
+"start": 0.0
+},
+"big": "THE TRAITOR",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "JOE BART"
+}
+},
+{
+"t": "It's an AI space horror story where CaseOh, IShowSpeed and KreekCraft fly to Jupiter.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: JoeBartClips; Streamerz Reacts; Joe Bartolozzi (YouTube)",
+"clip": "tr68-jb-c.mp4",
+"start": 0.0
+},
+"big": "THE JUPITER CREW",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "AI HORROR"
+}
+},
+{
+"t": "In the lore, Joe sabotaged the flight to please the Keys, then told CaseOh, I murdered them all.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: JoeBartClips; Streamerz Reacts; Joe Bartolozzi (YouTube)",
+"clip": "tr68-jb-b.mp4",
+"start": 0.0
+},
+"big": "THEM ALL",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "I MURDERED"
+}
+},
+{
+"t": "And the real Joe Bartolozzi leaned into it on stream.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: JoeBartClips; Streamerz Reacts; Joe Bartolozzi (YouTube)",
+"clip": "tr68-jb-a.mp4",
+"start": 7.0
+},
+"big": "LEANED IN",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "THE REAL JOE"
+}
+},
+{
+"t": "Was Joe Bart really the traitor?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: JoeBartClips; Streamerz Reacts; Joe Bartolozzi (YouTube)",
+"clip": "tr68-jb-b.mp4",
+"start": 7.0
+},
+"big": "WAS HE\nTHE TRAITOR?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam game!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: JoeBartClips; Streamerz Reacts; Joe Bartolozzi (YouTube)",
+"clip": "tr68-jb-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "TRENDING"
+}

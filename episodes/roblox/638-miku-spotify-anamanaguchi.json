@@ -1,0 +1,159 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 638,
+"slug": "638-miku-spotify-anamanaguchi",
+"file": "638 Hatsune Miku's Biggest Spotify Song Was Made by an American Band.mp4",
+"target": 0,
+"accent": "#84ffff",
+"voice": "am_liam",
+"speed": 1.06,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#84ffff",
+"cy": 1470
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Hatsune Miku's most popular song on Spotify was made by an American band.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Concerts HD; The Otaku; Fesanis (YouTube)",
+"clip": "mk68-sp-a.mp4",
+"start": 0.0
+},
+"big": "AN AMERICAN BAND",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "MADE BY"
+}
+},
+{
+"t": "It's called Miku, by Anamanaguchi, and it has over one hundred sixty million streams.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Concerts HD; The Otaku; Fesanis (YouTube)",
+"clip": "mk68-sp-c.mp4",
+"start": 0.0
+},
+"big": "STREAMS",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "160 MILLION"
+}
+},
+{
+"t": "Spotify says Miku was the ninth most streamed Japanese artist outside Japan this year.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Concerts HD; The Otaku; Fesanis (YouTube)",
+"clip": "mk68-sp-b.mp4",
+"start": 0.0
+},
+"big": "IN 2026",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "#9 OVERSEAS"
+}
+},
+{
+"t": "She reached fourteen million listeners across one hundred eighty four countries.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Concerts HD; The Otaku; Fesanis (YouTube)",
+"clip": "mk68-sp-a.mp4",
+"start": 7.0
+},
+"big": "184 COUNTRIES",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "14M LISTENERS"
+}
+},
+{
+"t": "What's your favorite Miku song?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Concerts HD; The Otaku; Fesanis (YouTube)",
+"clip": "mk68-sp-b.mp4",
+"start": 7.0
+},
+"big": "FAVORITE\nMIKU SONG?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam game!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Concerts HD; The Otaku; Fesanis (YouTube)",
+"clip": "mk68-sp-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "MEME LORE"
+}

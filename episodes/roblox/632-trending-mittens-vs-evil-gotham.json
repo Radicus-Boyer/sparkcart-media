@@ -1,0 +1,159 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 632,
+"slug": "632-trending-mittens-vs-evil-gotham",
+"file": "632 Mittens the Chess Cat Bot Is Back and Fighting Evil Levy.mp4",
+"target": 0,
+"accent": "#e040fb",
+"voice": "am_puck",
+"speed": 1.06,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#e040fb",
+"cy": 1470
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Chess.com's evil cat bot Mittens is back, and now it's fighting Evil Gotham.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: GothamChess; GMHikaru (YouTube)",
+"clip": "tr68-mt-a.mp4",
+"start": 0.0
+},
+"big": "VS EVIL GOTHAM",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "MITTENS"
+}
+},
+{
+"t": "Mittens launched in January twenty twenty three, rated just one, but played like a grandmaster.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: GothamChess; GMHikaru (YouTube)",
+"clip": "tr68-mt-c.mp4",
+"start": 0.0
+},
+"big": "PLAYED LIKE A GM",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "RATED 1"
+}
+},
+{
+"t": "Hikaru's video on it got three and a half million views.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: GothamChess; GMHikaru (YouTube)",
+"clip": "tr68-mt-b.mp4",
+"start": 0.0
+},
+"big": "3.5M VIEWS",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "HIKARU"
+}
+},
+{
+"t": "In the laser eyes meme, Mittens is the coach who survives Levy's lasers and turns evil too.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: GothamChess; GMHikaru (YouTube)",
+"clip": "tr68-mt-a.mp4",
+"start": 7.0
+},
+"big": "THE LASERS",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "SURVIVES"
+}
+},
+{
+"t": "Who wins, Evil Gotham or Mittens?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: GothamChess; GMHikaru (YouTube)",
+"clip": "tr68-mt-b.mp4",
+"start": 7.0
+},
+"big": "WHO\nWINS?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam game!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: GothamChess; GMHikaru (YouTube)",
+"clip": "tr68-mt-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "TRENDING"
+}
