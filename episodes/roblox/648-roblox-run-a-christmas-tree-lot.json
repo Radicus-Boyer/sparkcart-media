@@ -1,0 +1,160 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 648,
+"slug": "648-roblox-run-a-christmas-tree-lot",
+"file": "648 Run a Christmas Tree Lot Is a Top Roblox Game Right Now.mp4",
+"target": 0,
+"accent": "#00e676",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#00e676",
+"cy": 1470
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Run a Christmas Tree Lot is a top Roblox game right now, and you just sell trees.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: FoltynPlay; Counter Ze; SpawnCheck (YouTube)",
+"clip": "rb69-ct-a.mp4",
+"start": 0.0
+},
+"big": "TREE LOT",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "CHRISTMAS"
+}
+},
+{
+"t": "In mid November it had about sixty seven thousand players at once.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: FoltynPlay; Counter Ze; SpawnCheck (YouTube)",
+"clip": "rb69-ct-c.mp4",
+"start": 0.0
+},
+"big": "AT ONCE",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "67K PLAYERS"
+}
+},
+{
+"t": "It ranked number twenty two overall, and number five in simulation.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: FoltynPlay; Counter Ze; SpawnCheck (YouTube)",
+"clip": "rb69-ct-b.mp4",
+"start": 0.0
+},
+"big": "#5 SIM",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "#22 OVERALL"
+}
+},
+{
+"t": "Then its Christmas event added a Krampus storyline.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: FoltynPlay; Counter Ze; SpawnCheck (YouTube)",
+"clip": "rb69-ct-a.mp4",
+"start": 7.0
+},
+"big": "STORYLINE",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "KRAMPUS"
+}
+},
+{
+"t": "Would you run a tree lot?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: FoltynPlay; Counter Ze; SpawnCheck (YouTube)",
+"clip": "rb69-ct-b.mp4",
+"start": 7.0
+},
+"big": "RUN A\nTREE LOT?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: FoltynPlay; Counter Ze; SpawnCheck (YouTube)",
+"clip": "rb69-ct-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "ROBLOX",
+"music_vol": 0.06
+}

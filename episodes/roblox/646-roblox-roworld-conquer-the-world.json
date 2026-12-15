@@ -1,0 +1,160 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 646,
+"slug": "646-roblox-roworld-conquer-the-world",
+"file": "646 This Roblox Game Lets You Conquer the Whole World With Nukes.mp4",
+"target": 0,
+"accent": "#ff1744",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ff1744",
+"cy": 1470
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "This Roblox game lets you conquer the whole world, and nukes are allowed.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Krakeon; Chrisu; RoBros (YouTube)",
+"clip": "rb69-rw-a.mp4",
+"start": 0.0
+},
+"big": "THE WORLD",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "CONQUER"
+}
+},
+{
+"t": "It's called Conquer the World, also known as RoWorld, and it's based on OpenFront.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Krakeon; Chrisu; RoBros (YouTube)",
+"clip": "rb69-rw-c.mp4",
+"start": 0.0
+},
+"big": "OPENFRONT",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "ROWORLD"
+}
+},
+{
+"t": "Up to eighty eight player nations fight on a real world map with nukes and missile defenses.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Krakeon; Chrisu; RoBros (YouTube)",
+"clip": "rb69-rw-b.mp4",
+"start": 0.0
+},
+"big": "NUKES",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "88 NATIONS"
+}
+},
+{
+"t": "To win, you have to conquer eighty percent of the world.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Krakeon; Chrisu; RoBros (YouTube)",
+"clip": "rb69-rw-a.mp4",
+"start": 7.0
+},
+"big": "80%",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "WIN CONDITION"
+}
+},
+{
+"t": "Which country would you pick?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Krakeon; Chrisu; RoBros (YouTube)",
+"clip": "rb69-rw-b.mp4",
+"start": 7.0
+},
+"big": "PICK A\nCOUNTRY?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Krakeon; Chrisu; RoBros (YouTube)",
+"clip": "rb69-rw-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "ROBLOX",
+"music_vol": 0.06
+}

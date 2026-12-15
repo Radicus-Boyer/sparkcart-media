@@ -1,0 +1,160 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 641,
+"slug": "641-trending-howard-alien-money-longer",
+"file": "641 The Dancing Alien Meme Was a Free Green Screen From 2017.mp4",
+"target": 0,
+"accent": "#76ff03",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#76ff03",
+"cy": 1470
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "The dancing alien meme began as a free green screen.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: 3D Animation Land; Meme Center; deemzdiner (YouTube)",
+"clip": "tr69-ha-a.mp4",
+"start": 0.0
+},
+"big": "THE ALIEN",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "HOWARD"
+}
+},
+{
+"t": "3D Animation Land uploaded it on December second, twenty seventeen.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: 3D Animation Land; Meme Center; deemzdiner (YouTube)",
+"clip": "tr69-ha-c.mp4",
+"start": 0.0
+},
+"big": "SCREEN",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "FREE GREEN"
+}
+},
+{
+"t": "Money Longer came out in twenty sixteen, and in twenty eighteen someone paired them.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: 3D Animation Land; Meme Center; deemzdiner (YouTube)",
+"clip": "tr69-ha-b.mp4",
+"start": 0.0
+},
+"big": "PAIRED",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "MONEY LONGER"
+}
+},
+{
+"t": "That was the match, and it keeps coming back every few years.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: 3D Animation Land; Meme Center; deemzdiner (YouTube)",
+"clip": "tr69-ha-a.mp4",
+"start": 7.0
+},
+"big": "KEEPS RETURNING",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "THE MATCH"
+}
+},
+{
+"t": "Did you ever use the alien?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: 3D Animation Land; Meme Center; deemzdiner (YouTube)",
+"clip": "tr69-ha-b.mp4",
+"start": 7.0
+},
+"big": "USED THE\nALIEN?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: 3D Animation Land; Meme Center; deemzdiner (YouTube)",
+"clip": "tr69-ha-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "TRENDING",
+"music_vol": 0.06
+}

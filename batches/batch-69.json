@@ -1,0 +1,259 @@
+{
+ "batch": 69,
+ "note": "batch 69: trending outside niche (Punch, Petryk, Howard alien, Boney M) + 3 GD + 3 Roblox; 4 of 10 only TikTok? no - 6 TikTok",
+ "posting": "batches/batch-69-posting.txt",
+ "episodes": [
+  "episodes/roblox/639-trending-punch-monkey-dies.json",
+  "episodes/roblox/640-trending-petryk-rabbit.json",
+  "episodes/roblox/641-trending-howard-alien-money-longer.json",
+  "episodes/roblox/642-trending-boney-m-daddy-cool.json",
+  "episodes/roblox/643-gd-mythic-rating-towerverse.json",
+  "episodes/roblox/644-gd-fire-ice-gauntlets-2-1.json",
+  "episodes/roblox/645-gd-update-2-0-anti-cheat.json",
+  "episodes/roblox/646-roblox-roworld-conquer-the-world.json",
+  "episodes/roblox/647-roblox-turbo-soccer.json",
+  "episodes/roblox/648-roblox-run-a-christmas-tree-lot.json"
+ ],
+ "clips": [
+  {
+   "name": "tr69-pm-a",
+   "url": "https://www.youtube.com/watch?v=iYcDumNEhQg",
+   "backup": [],
+   "section": "*0:00-0:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr69-pm-b",
+   "url": "https://www.youtube.com/watch?v=ijIkOB0pa5s",
+   "backup": [],
+   "section": "*0:05-0:30",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr69-pm-c",
+   "url": "https://www.youtube.com/watch?v=5don8GgzT2k",
+   "backup": [],
+   "section": "*0:10-0:35",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr69-pk-a",
+   "url": "https://www.youtube.com/watch?v=QMml-mEVNJA",
+   "backup": [],
+   "section": "*0:00-0:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr69-pk-b",
+   "url": "https://www.youtube.com/watch?v=nf-2UVVs8Vs",
+   "backup": [],
+   "section": "*0:10-0:35",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr69-pk-c",
+   "url": "https://www.youtube.com/watch?v=tUgVrsbTkv8",
+   "backup": [],
+   "section": "*0:00-0:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr69-ha-a",
+   "url": "https://www.youtube.com/watch?v=WxrQ3SqSt6Q",
+   "backup": [],
+   "section": "*0:00-0:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr69-ha-b",
+   "url": "https://www.youtube.com/watch?v=dOQmE-BgVgA",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr69-ha-c",
+   "url": "https://www.youtube.com/watch?v=RxcSGDjDDRk",
+   "backup": [],
+   "section": "*0:00-0:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr69-bm-a",
+   "url": "https://www.youtube.com/watch?v=FYGTT7YhywA",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr69-bm-b",
+   "url": "https://www.youtube.com/watch?v=6odMZh_2JaE",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr69-bm-c",
+   "url": "https://www.youtube.com/watch?v=XcQeW5x07Qg",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd69-my-a",
+   "url": "https://www.youtube.com/watch?v=2O8EKrXsKlo",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd69-my-b",
+   "url": "https://www.youtube.com/watch?v=kcjXmwmfmJ4",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd69-my-c",
+   "url": "https://www.youtube.com/watch?v=ittCZG-QJLw",
+   "backup": [],
+   "section": "*3:00-3:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd69-ga-a",
+   "url": "https://www.youtube.com/watch?v=uTGkcFknD7g",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd69-ga-b",
+   "url": "https://www.youtube.com/watch?v=L5bqFALWVxI",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd69-ga-c",
+   "url": "https://www.youtube.com/watch?v=S2Ofb8-7D-M",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd69-ac-a",
+   "url": "https://www.youtube.com/watch?v=zoa7a04FRSE",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd69-ac-b",
+   "url": "https://www.youtube.com/watch?v=zoa7a04FRSE",
+   "backup": [],
+   "section": "*5:00-5:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd69-ac-c",
+   "url": "https://www.youtube.com/watch?v=vCtbmZg4KBs",
+   "backup": [],
+   "section": "*0:05-0:30",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb69-rw-a",
+   "url": "https://www.youtube.com/watch?v=qm1Q3JuybP4",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb69-rw-b",
+   "url": "https://www.youtube.com/watch?v=gc3sq1TeyrE",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb69-rw-c",
+   "url": "https://www.youtube.com/watch?v=vIR5lcHvQGs",
+   "backup": [],
+   "section": "*1:30-1:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb69-ts-a",
+   "url": "https://www.youtube.com/watch?v=aDJxCCUHaj0",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb69-ts-b",
+   "url": "https://www.youtube.com/watch?v=CPnwdVMmMqE",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb69-ts-c",
+   "url": "https://www.youtube.com/watch?v=LEMvnJz_NPA",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb69-ct-a",
+   "url": "https://www.youtube.com/watch?v=_CPk-iQh-Z0",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb69-ct-b",
+   "url": "https://www.youtube.com/watch?v=AGm2rCFsKfU",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb69-ct-c",
+   "url": "https://www.youtube.com/watch?v=1HCpC6ixaCc",
+   "backup": [],
+   "section": "*0:00-0:22",
+   "cut": 0,
+   "len": 13
+  }
+ ]
+}

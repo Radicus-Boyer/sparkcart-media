@@ -1,0 +1,160 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 639,
+"slug": "639-trending-punch-monkey-dies",
+"file": "639 Punch the Monkey Has Died at 16 Months and the Internet Is Heartbroken.mp4",
+"target": 0,
+"accent": "#ffab00",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ffab00",
+"cy": 1470
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Punch the monkey, who hugged an orangutan plush, has died.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Guardian News; Euronews; Inside Edition (YouTube)",
+"clip": "tr69-pm-a.mp4",
+"start": 0.0
+},
+"big": "HAS DIED",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "PUNCH"
+}
+},
+{
+"t": "Born in July twenty twenty five, his mother abandoned him.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Guardian News; Euronews; Inside Edition (YouTube)",
+"clip": "tr69-pm-c.mp4",
+"start": 0.0
+},
+"big": "AT BIRTH",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "ABANDONED"
+}
+},
+{
+"t": "Keepers hand raised him, and the IKEA orangutan plush became his comfort toy.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Guardian News; Euronews; Inside Edition (YouTube)",
+"clip": "tr69-pm-b.mp4",
+"start": 0.0
+},
+"big": "HIS COMFORT",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "IKEA PLUSH"
+}
+},
+{
+"t": "He died on December eleventh, and his plush was placed beside him.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Guardian News; Euronews; Inside Edition (YouTube)",
+"clip": "tr69-pm-a.mp4",
+"start": 7.0
+},
+"big": "AT 16 MONTHS",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "DEC 11"
+}
+},
+{
+"t": "Did Punch make your year better?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Guardian News; Euronews; Inside Edition (YouTube)",
+"clip": "tr69-pm-b.mp4",
+"start": 7.0
+},
+"big": "DID PUNCH\nHELP YOU?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Guardian News; Euronews; Inside Edition (YouTube)",
+"clip": "tr69-pm-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "TRENDING",
+"music_vol": 0.06
+}
