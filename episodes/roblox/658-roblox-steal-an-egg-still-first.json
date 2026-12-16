@@ -1,0 +1,160 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 658,
+"slug": "658-roblox-steal-an-egg-still-first",
+"file": "658 Steal an Egg Lost 486 Thousand Players and Still Took First.mp4",
+"target": 0,
+"accent": "#00e676",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#00e676",
+"cy": 1470
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Steal an Egg lost four hundred eighty six thousand players, and still took first place.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: SSundee; Dqrkz (YouTube)",
+"clip": "rb70-se-a.mp4",
+"start": 0.0
+},
+"big": "STILL #1",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "-486K PLAYERS"
+}
+},
+{
+"t": "That was Roblox's November report, where average players dipped overall.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: SSundee; Dqrkz (YouTube)",
+"clip": "rb70-se-c.mp4",
+"start": 0.0
+},
+"big": "REPORT",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "NOVEMBER"
+}
+},
+{
+"t": "The top ten's share of all players slid from thirty three percent to twenty three.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: SSundee; Dqrkz (YouTube)",
+"clip": "rb70-se-b.mp4",
+"start": 0.0
+},
+"big": "33% TO 23%",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "TOP 10 SHARE"
+}
+},
+{
+"t": "Twenty eight new games also landed in the top hundred.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: SSundee; Dqrkz (YouTube)",
+"clip": "rb70-se-a.mp4",
+"start": 7.0
+},
+"big": "GAMES",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "28 NEW"
+}
+},
+{
+"t": "Is Steal an Egg still fun for you?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: SSundee; Dqrkz (YouTube)",
+"clip": "rb70-se-b.mp4",
+"start": 7.0
+},
+"big": "STILL\nFUN?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: SSundee; Dqrkz (YouTube)",
+"clip": "rb70-se-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "ROBLOX",
+"music_vol": 0.06
+}

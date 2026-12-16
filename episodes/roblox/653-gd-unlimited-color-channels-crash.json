@@ -1,0 +1,157 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 653,
+"slug": "653-gd-unlimited-color-channels-crash",
+"file": "653 Geometry Dash Added Unlimited Color Channels but It Crashes at 1000.mp4",
+"target": 0,
+"accent": "#00e676",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "LuckiestGuy.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ffffff",
+"cy": 1470,
+"stroke": 11
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Geometry Dash added unlimited color channels, but the game crashes at one thousand.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: IGamer609; GuideToEverything (YouTube)",
+"clip": "gd70-cc-a.mp4",
+"start": 0.0
+},
+"big": "[UNLIMITED]\nCOLOR CHANNELS",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "That came with update two point oh, released on August twenty sixth, twenty fifteen.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: IGamer609; GuideToEverything (YouTube)",
+"clip": "gd70-cc-c.mp4",
+"start": 0.0
+},
+"big": "[UPDATE 2.0]\nAUG 26",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Creators could use as many colors as they wanted, until they hit a thousand different channels.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: IGamer609; GuideToEverything (YouTube)",
+"clip": "gd70-cc-b.mp4",
+"start": 0.0
+},
+"big": "[1,000 CHANNELS]\nCRASH",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "So unlimited really had a limit after all.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: IGamer609; GuideToEverything (YouTube)",
+"clip": "gd70-cc-a.mp4",
+"start": 7.0
+},
+"big": "[UNLIMITED?]\nNOT QUITE",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Did you ever crash your own level?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: IGamer609; GuideToEverything (YouTube)",
+"clip": "gd70-cc-b.mp4",
+"start": 7.0
+},
+"big": "CRASHED A\nLEVEL?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: IGamer609; GuideToEverything (YouTube)",
+"clip": "gd70-cc-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "GEOMETRY DASH",
+"music_vol": 0.06
+}

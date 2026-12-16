@@ -1,0 +1,160 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 650,
+"slug": "650-trending-ishowspeed-robot-copies-moves",
+"file": "650 IShowSpeed Met a Robot That Copies Every Move He Makes.mp4",
+"target": 0,
+"accent": "#00e5ff",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#00e5ff",
+"cy": 1470
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "IShowSpeed met a humanoid robot that copies every move he makes.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Speedy Boy; SpeedUniverse (YouTube)",
+"clip": "tr70-is-a.mp4",
+"start": 0.0
+},
+"big": "COPIES SPEED",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "ROBOT"
+}
+},
+{
+"t": "It happened during his livestream from Shenzhen, China.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Speedy Boy; SpeedUniverse (YouTube)",
+"clip": "tr70-is-c.mp4",
+"start": 0.0
+},
+"big": "LIVESTREAM",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "SHENZHEN"
+}
+},
+{
+"t": "When it copied his moves, Speed yelled, What the heck, this robot is copying me.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Speedy Boy; SpeedUniverse (YouTube)",
+"clip": "tr70-is-b.mp4",
+"start": 0.0
+},
+"big": "IT'S COPYING ME",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "WHAT THE HECK"
+}
+},
+{
+"t": "Then it copied his backflip too, and the clip blew up again this week.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Speedy Boy; SpeedUniverse (YouTube)",
+"clip": "tr70-is-a.mp4",
+"start": 7.0
+},
+"big": "BACKFLIP",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "EVEN THE"
+}
+},
+{
+"t": "Would you trust a robot that copies you?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Speedy Boy; SpeedUniverse (YouTube)",
+"clip": "tr70-is-b.mp4",
+"start": 7.0
+},
+"big": "TRUST A\nROBOT?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Speedy Boy; SpeedUniverse (YouTube)",
+"clip": "tr70-is-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "TRENDING",
+"music_vol": 0.06
+}

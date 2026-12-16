@@ -1,0 +1,160 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 649,
+"slug": "649-trending-kai-cenat-avengers-stream",
+"file": "649 Robert Downey Jr Ended Kai Cenat's Avengers Stream by Mashing the Keyboard.mp4",
+"target": 0,
+"accent": "#ff1744",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ff1744",
+"cy": 1470
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Robert Downey Jr. ended Kai Cenat's Avengers stream by mashing the keyboard.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Kai Cenat; Bunnin' Ar (YouTube)",
+"clip": "tr70-kc-a.mp4",
+"start": 0.0
+},
+"big": "KILLED THE STREAM",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "DOCTOR DOOM"
+}
+},
+{
+"t": "It was December twelfth, in the middle of Kai's Marvel movie marathon.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Kai Cenat; Bunnin' Ar (YouTube)",
+"clip": "tr70-kc-c.mp4",
+"start": 0.0
+},
+"big": "MARVEL MARATHON",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "DEC 12"
+}
+},
+{
+"t": "Nearly twenty Avengers Doomsday stars came through, and Downey came last as Doctor Doom.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Kai Cenat; Bunnin' Ar (YouTube)",
+"clip": "tr70-kc-b.mp4",
+"start": 0.0
+},
+"big": "CAST MEMBERS",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "NEARLY 20"
+}
+},
+{
+"t": "He hammered the keys until the broadcast dropped, six days before Doomsday opened.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Kai Cenat; Bunnin' Ar (YouTube)",
+"clip": "tr70-kc-a.mp4",
+"start": 7.0
+},
+"big": "DEC 18",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "DOOMSDAY"
+}
+},
+{
+"t": "Did you watch this stream?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Kai Cenat; Bunnin' Ar (YouTube)",
+"clip": "tr70-kc-b.mp4",
+"start": 7.0
+},
+"big": "DID YOU\nWATCH?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Kai Cenat; Bunnin' Ar (YouTube)",
+"clip": "tr70-kc-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "TRENDING",
+"music_vol": 0.06
+}
