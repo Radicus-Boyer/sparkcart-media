@@ -1,0 +1,157 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 668,
+"slug": "668-gd-2-2-moons-collectible",
+"file": "668 The New Collectible in Geometry Dash 2.2.mp4",
+"target": 0,
+"accent": "#00e5ff",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "LuckiestGuy.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ffffff",
+"cy": 1470,
+"stroke": 11
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Geometry Dash two point two added a brand new collectible called moons.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "gd71-moons-a.mp4",
+"start": 0.0
+},
+"big": "[2.2 FACT]\nMOONS",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "It launched on December nineteenth, twenty twenty three, after a six year wait.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "gd71-moons-c.mp4",
+"start": 0.0
+},
+"big": "[RELEASE]\nDEC 19 2023",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "That same update brought over seven hundred icons and the Swing mode.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "gd71-moons-b.mp4",
+"start": 0.0
+},
+"big": "[ALSO NEW]\n700 ICONS",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Moons are one more thing to chase, on top of stars and diamonds.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "gd71-moons-a.mp4",
+"start": 7.0
+},
+"big": "[CHASE THEM]\nMOONS",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "How many moons do you have?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "gd71-moons-b.mp4",
+"start": 7.0
+},
+"big": "HOW MANY\nMOONS?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "gd71-moons-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "GEOMETRY DASH",
+"music_vol": 0.06
+}

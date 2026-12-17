@@ -1,0 +1,160 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 664,
+"slug": "664-roblox-volleyball-legends-top-sports",
+"file": "664 Volleyball Legends Beat Every Sports Game.mp4",
+"target": 0,
+"accent": "#ff6d00",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ff6d00",
+"cy": 1470
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Volleyball Legends beat every other sports game on Roblox this year.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "rb71-volley-a.mp4",
+"start": 0.0
+},
+"big": "VOLLEYBALL",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "ROBLOX SPORTS"
+}
+},
+{
+"t": "The official Roblox Replay for twenty twenty six names it the top sports experience.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "rb71-volley-c.mp4",
+"start": 0.0
+},
+"big": "TOP SPORTS",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "REPLAY 2026"
+}
+},
+{
+"t": "Searches for FIFA and World Cup passed eight million too.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "rb71-volley-b.mp4",
+"start": 0.0
+},
+"big": "8 MILLION",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "SEARCHES"
+}
+},
+{
+"t": "Sports games on Roblox are huge right now.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "rb71-volley-a.mp4",
+"start": 7.0
+},
+"big": "SPORTS BOOM",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "THE TREND"
+}
+},
+{
+"t": "Do you play Volleyball Legends?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "rb71-volley-b.mp4",
+"start": 7.0
+},
+"big": "VOLLEYBALL\nLEGENDS?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "rb71-volley-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "ROBLOX",
+"music_vol": 0.06
+}

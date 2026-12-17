@@ -1,0 +1,160 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 663,
+"slug": "663-roblox-brookhaven-most-played-2026",
+"file": "663 Brookhaven Is the Most Played Game of 2026.mp4",
+"target": 0,
+"accent": "#00c853",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#00c853",
+"cy": 1470
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Roblox's most played game of 2026 is Brookhaven.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "rb71-brook-a.mp4",
+"start": 0.0
+},
+"big": "BROOKHAVEN",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "ROBLOX REPLAY"
+}
+},
+{
+"t": "That comes from Roblox Replay twenty twenty six, ranked by total playtime.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "rb71-brook-c.mp4",
+"start": 0.0
+},
+"big": "NUMBER ONE",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "BY PLAYTIME"
+}
+},
+{
+"t": "Steal An Egg still won the player peak, with over fourteen million at once.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "rb71-brook-b.mp4",
+"start": 0.0
+},
+"big": "14 MILLION",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "PEAK PLAYERS"
+}
+},
+{
+"t": "A simple roleplay town beat every viral hit for time spent.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "rb71-brook-a.mp4",
+"start": 7.0
+},
+"big": "ROLEPLAY TOWN",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "THE WINNER"
+}
+},
+{
+"t": "Have you played Brookhaven?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "rb71-brook-b.mp4",
+"start": 7.0
+},
+"big": "PLAYED\nBROOKHAVEN?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "rb71-brook-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "ROBLOX",
+"music_vol": 0.06
+}

@@ -1,0 +1,259 @@
+{
+ "batch": 71,
+ "note": "batch 71: analytics-driven (trending/meme + Roblox Replay + GD update facts)",
+ "posting": "batches/batch-71-posting.txt",
+ "episodes": [
+  "episodes/roblox/659-trending-bubu-mobile-full-price.json",
+  "episodes/roblox/660-trending-doomsday-downey-interview.json",
+  "episodes/roblox/661-trending-finneas-my-moon-my-man.json",
+  "episodes/roblox/662-trending-netflix-documentary-meme.json",
+  "episodes/roblox/663-roblox-brookhaven-most-played-2026.json",
+  "episodes/roblox/664-roblox-volleyball-legends-top-sports.json",
+  "episodes/roblox/665-gd-black-orb-2-1.json",
+  "episodes/roblox/666-gd-spider-secret-coin-two-levels.json",
+  "episodes/roblox/667-gd-2-1-duplication-bug.json",
+  "episodes/roblox/668-gd-2-2-moons-collectible.json"
+ ],
+ "clips": [
+  {
+   "name": "tr71-bubu-a",
+   "url": "https://www.youtube.com/watch?v=N2uAPCi3QLE",
+   "backup": [],
+   "section": "*3:00-3:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr71-bubu-b",
+   "url": "https://www.youtube.com/watch?v=2ehL1F4WSxQ",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr71-bubu-c",
+   "url": "https://www.youtube.com/watch?v=N2uAPCi3QLE",
+   "backup": [],
+   "section": "*0:40-1:05",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr71-doom-a",
+   "url": "https://www.youtube.com/watch?v=UW32mByp55k",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr71-doom-b",
+   "url": "https://www.youtube.com/watch?v=XoqBZH6E-aM",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr71-doom-c",
+   "url": "https://www.youtube.com/watch?v=UW32mByp55k",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr71-moon-a",
+   "url": "https://www.youtube.com/watch?v=NOvIw8rBK4Q",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr71-moon-b",
+   "url": "https://www.youtube.com/watch?v=eqmFaTtZl2E",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr71-moon-c",
+   "url": "https://www.youtube.com/watch?v=W-87miXZXPg",
+   "backup": [],
+   "section": "*1:30-1:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr71-netflix-a",
+   "url": "https://www.youtube.com/watch?v=HwYgG2OGIbs",
+   "backup": [],
+   "section": "*0:00-0:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr71-netflix-b",
+   "url": "https://www.youtube.com/watch?v=iSHuz_qlt9s",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr71-netflix-c",
+   "url": "https://www.youtube.com/watch?v=EfsaRABco6A",
+   "backup": [],
+   "section": "*3:00-3:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb71-brook-a",
+   "url": "https://www.youtube.com/watch?v=bNZqsjPucy8",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb71-brook-b",
+   "url": "https://www.youtube.com/watch?v=QlB1iCIjrYE",
+   "backup": [],
+   "section": "*5:00-5:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb71-brook-c",
+   "url": "https://www.youtube.com/watch?v=v9hYK36hu3U",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb71-volley-a",
+   "url": "https://www.youtube.com/watch?v=NePFOpH_zFI",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb71-volley-b",
+   "url": "https://www.youtube.com/watch?v=P9i8L3kqdyc",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb71-volley-c",
+   "url": "https://www.youtube.com/watch?v=IHR7ZvqOkMI",
+   "backup": [],
+   "section": "*3:00-3:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd71-black-a",
+   "url": "https://www.youtube.com/watch?v=R0SRsTHm8ns",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd71-black-b",
+   "url": "https://www.youtube.com/watch?v=i8kdefyDC2Q",
+   "backup": [],
+   "section": "*0:00-0:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd71-black-c",
+   "url": "https://www.youtube.com/watch?v=IMuJhTKeTwE",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd71-spidercoin-a",
+   "url": "https://www.youtube.com/watch?v=8XyvmksHGs8",
+   "backup": [],
+   "section": "*10:00-10:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd71-spidercoin-b",
+   "url": "https://www.youtube.com/watch?v=lkej3EXwuDo",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd71-spidercoin-c",
+   "url": "https://www.youtube.com/watch?v=ntNVmcGm1hs",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd71-dupe-a",
+   "url": "https://www.youtube.com/watch?v=xkh7bV3ARQA",
+   "backup": [],
+   "section": "*5:00-5:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd71-dupe-b",
+   "url": "https://www.youtube.com/watch?v=xkh7bV3ARQA",
+   "backup": [],
+   "section": "*15:00-15:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd71-dupe-c",
+   "url": "https://www.youtube.com/watch?v=xkh7bV3ARQA",
+   "backup": [],
+   "section": "*25:00-25:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd71-moons-a",
+   "url": "https://www.youtube.com/watch?v=lmLfJqjwky8",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd71-moons-b",
+   "url": "https://www.youtube.com/watch?v=JGMM1wtZ4cY",
+   "backup": [],
+   "section": "*5:00-5:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd71-moons-c",
+   "url": "https://www.youtube.com/watch?v=Nyj31ApSWE8",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  }
+ ]
+}
