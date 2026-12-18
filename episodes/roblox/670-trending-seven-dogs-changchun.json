@@ -1,0 +1,160 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 670,
+"slug": "670-trending-seven-dogs-changchun",
+"file": "670 Seven Dogs Walked Down a Busy Road.mp4",
+"target": 0,
+"accent": "#00c853",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#00c853",
+"cy": 1470
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Seven pet dogs walking together down a busy road took over the internet.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr72-dogs-a.mp4",
+"start": 0.0
+},
+"big": "SEVEN DOGS",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "VIRAL DOGS"
+}
+},
+{
+"t": "It happened in Changchun, in China's Jilin province.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr72-dogs-c.mp4",
+"start": 0.0
+},
+"big": "CHANGCHUN",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "WHERE"
+}
+},
+{
+"t": "People called it a real life Homeward Bound story.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr72-dogs-b.mp4",
+"start": 0.0
+},
+"big": "HOMEWARD BOUND",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "THE STORY"
+}
+},
+{
+"t": "Later reporting found parts of the viral story were unverified or exaggerated.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr72-dogs-a.mp4",
+"start": 7.0
+},
+"big": "UNVERIFIED",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "THE UPDATE"
+}
+},
+{
+"t": "Did you see the video?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr72-dogs-b.mp4",
+"start": 7.0
+},
+"big": "SAW THE\nDOGS?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr72-dogs-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "TRENDING",
+"music_vol": 0.06
+}

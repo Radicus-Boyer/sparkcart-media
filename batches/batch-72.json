@@ -1,0 +1,234 @@
+{
+ "batch": 72,
+ "note": "batch 72: analytics-driven (trending animals/music, GD 2.2 facts, Roblox Replay)",
+ "posting": "batches/batch-72-posting.txt",
+ "episodes": [
+  "episodes/roblox/669-trending-squirrel-waving-tornado.json",
+  "episodes/roblox/670-trending-seven-dogs-changchun.json",
+  "episodes/roblox/671-trending-tate-mcrae-housewife-dance.json",
+  "episodes/roblox/672-trending-housewife-trad-wives.json",
+  "episodes/roblox/673-gd-placeholder-levels-1-0-to-1-3.json",
+  "episodes/roblox/674-gd-2-2-song-id-cap-15-digits.json",
+  "episodes/roblox/675-gd-2-2-lists-pay-diamonds.json",
+  "episodes/roblox/676-gd-2-2-pixel-art-dynamic-height.json",
+  "episodes/roblox/677-roblox-replay-ranks-6-to-10.json"
+ ],
+ "clips": [
+  {
+   "name": "tr72-squirrel-a",
+   "url": "https://www.youtube.com/watch?v=X5i8C7A9_AQ",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr72-squirrel-b",
+   "url": "https://www.youtube.com/watch?v=BHOv0Igjo_M",
+   "backup": [],
+   "section": "*0:00-0:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr72-squirrel-c",
+   "url": "https://www.youtube.com/watch?v=PER4Pfxgpdo",
+   "backup": [],
+   "section": "*0:50-1:15",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr72-dogs-a",
+   "url": "https://www.youtube.com/watch?v=jekt4Xv3djY",
+   "backup": [],
+   "section": "*0:00-0:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr72-dogs-b",
+   "url": "https://www.youtube.com/watch?v=nx7Tjkqil28",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr72-dogs-c",
+   "url": "https://www.youtube.com/watch?v=aGVp4tAxNRQ",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr72-housew-a",
+   "url": "https://www.youtube.com/watch?v=2loQiWaNCbs",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr72-housew-b",
+   "url": "https://www.youtube.com/watch?v=XxtsJlIt1ig",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr72-housew-c",
+   "url": "https://www.youtube.com/watch?v=uo4JWL45ESY",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr72-trad-a",
+   "url": "https://www.youtube.com/watch?v=sh3fBVfS9XQ",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr72-trad-b",
+   "url": "https://www.youtube.com/watch?v=GZOJxat4Exk",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr72-trad-c",
+   "url": "https://www.youtube.com/watch?v=2loQiWaNCbs",
+   "backup": [],
+   "section": "*3:00-3:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd72-place-a",
+   "url": "https://www.youtube.com/watch?v=qMdkTBswSfY",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd72-place-b",
+   "url": "https://www.youtube.com/watch?v=yq2Fm0VfNOU",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd72-place-c",
+   "url": "https://www.youtube.com/watch?v=HD6-O5OMpE4",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd72-songid-a",
+   "url": "https://www.youtube.com/watch?v=mwIXOunAI34",
+   "backup": [],
+   "section": "*0:00-0:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd72-songid-b",
+   "url": "https://www.youtube.com/watch?v=HMW7SFVo82g",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd72-songid-c",
+   "url": "https://www.youtube.com/watch?v=R0leZFDOJ60",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd72-lists-a",
+   "url": "https://www.youtube.com/watch?v=hMFGnZgSQf0",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd72-lists-b",
+   "url": "https://www.youtube.com/watch?v=7G4EToA4JLY",
+   "backup": [],
+   "section": "*3:00-3:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd72-lists-c",
+   "url": "https://www.youtube.com/watch?v=MeHKpRepXpM",
+   "backup": [],
+   "section": "*5:00-5:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd72-pixel-a",
+   "url": "https://www.youtube.com/watch?v=GTxWnVCWmRk",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd72-pixel-b",
+   "url": "https://www.youtube.com/watch?v=L90G8vFSB6c",
+   "backup": [],
+   "section": "*5:00-5:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd72-pixel-c",
+   "url": "https://www.youtube.com/watch?v=Vm3JIixP1wI",
+   "backup": [],
+   "section": "*0:20-0:45",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb72-replay-a",
+   "url": "https://www.youtube.com/watch?v=rpEzagwCr7E",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb72-replay-b",
+   "url": "https://www.youtube.com/watch?v=3V96AoUjS2Q",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb72-replay-c",
+   "url": "https://www.youtube.com/watch?v=Clb04GVja8I",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  }
+ ]
+}
