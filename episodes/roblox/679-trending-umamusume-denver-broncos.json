@@ -1,0 +1,160 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 679,
+"slug": "679-trending-umamusume-denver-broncos",
+"file": "679 Anime Horse Girls Teamed Up With the Denver Broncos.mp4",
+"target": 0,
+"accent": "#ff7043",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ff7043",
+"cy": 1470
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "Anime horse girls just teamed up with the Denver Broncos.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr73-uma-a.mp4",
+"start": 0.0
+},
+"big": "UMAMUSUME X BRONCOS",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "CROSSOVER"
+}
+},
+{
+"t": "Fans adopted the team last season because its mascot is a horse.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr73-uma-c.mp4",
+"start": 0.0
+},
+"big": "HORSE MASCOT",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "WHY"
+}
+},
+{
+"t": "The official collab came on December sixth, with Gold Ship and Mejiro McQueen in Broncos uniforms.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr73-uma-b.mp4",
+"start": 0.0
+},
+"big": "THE COLLAB",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "DEC 6"
+}
+},
+{
+"t": "Denver won that game forty one to ten over Miami.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr73-uma-a.mp4",
+"start": 7.0
+},
+"big": "41 TO 10",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "THE SCORE"
+}
+},
+{
+"t": "Would you wear horse ears to a game?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr73-uma-b.mp4",
+"start": 7.0
+},
+"big": "HORSE EARS?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr73-uma-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "TRENDING",
+"music_vol": 0.06
+}

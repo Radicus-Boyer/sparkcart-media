@@ -1,0 +1,160 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 680,
+"slug": "680-trending-fastest-running-cartoon-characters",
+"file": "680 A Cartoon Race Ranks Seventy Characters by Speed.mp4",
+"target": 0,
+"accent": "#ffd600",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ffd600",
+"cy": 1470
+},
+"pron": {
+"Bartolozzi": "Bar-toe-lot-zee",
+"CaseOh": "Case Oh",
+"IShowSpeed": "I Show Speed",
+"KreekCraft": "Kreek Craft",
+"Jynxzi": "Jinx-ee",
+"GhostMikiii": "Ghost Mickey",
+"RobTop": "Rob Top",
+"Anamanaguchi": "Anna-manna-goochy",
+"Miku": "Mee-koo",
+"Hatsune": "Hot-soo-neh",
+"Rozman": "Roz-man",
+"Levy": "Lev-ee",
+"Demonlist": "Demon list",
+"Zoink": "Zoynk",
+"Doggie": "Doggy",
+"Vortrox": "Vor-trox",
+"SubZero": "Sub Zero",
+"Waterflame": "Water flame",
+"Ekenstam": "Ek-en-stam",
+"Trollface": "Troll face",
+"deviantART": "deviant art",
+"Drivatar": "Dry-vatar",
+"Drivatars": "Dry-vatars",
+"Knife99": "Knife ninety nine",
+"Stickmasterluke": "Stick master luke",
+"PlebKingdom": "Pleb Kingdom",
+"Manix648": "Manix",
+"WANNACRY": "Wanna cry",
+"Oculus": "Ock-you-luss",
+"Xbox": "X box"
+},
+"lines": [
+{
+"t": "A three D animation ranks seventy cartoon characters by running speed.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr73-cartoon-a.mp4",
+"start": 0.0
+},
+"big": "70 CHARACTERS",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "VIRAL RACE"
+}
+},
+{
+"t": "YouTuber Red Side posted it in mid August and built it in Unreal Engine.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr73-cartoon-c.mp4",
+"start": 0.0
+},
+"big": "RED SIDE",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "THE CREATOR"
+}
+},
+{
+"t": "Angry Birds, Minions and SpongeBob run from slowest to fastest.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr73-cartoon-b.mp4",
+"start": 0.0
+},
+"big": "SLOWEST TO FASTEST",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "THE LINEUP"
+}
+},
+{
+"t": "It sparked endless powerscaling debates and a whole meme format.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr73-cartoon-a.mp4",
+"start": 7.0
+},
+"big": "POWERSCALING",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "THE DEBATE"
+}
+},
+{
+"t": "Who is the fastest in your head?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr73-cartoon-b.mp4",
+"start": 7.0
+},
+"big": "WHO IS\nFASTEST?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "tr73-cartoon-c.mp4",
+"start": 7.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "TRENDING",
+"music_vol": 0.06
+}

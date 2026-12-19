@@ -1,0 +1,209 @@
+{
+ "batch": 73,
+ "note": "batch 73: horse stories, cartoon race, Roblox avatars, GD facts",
+ "posting": "batches/batch-73-posting.txt",
+ "episodes": [
+  "episodes/roblox/678-trending-amodei-horse-calypso.json",
+  "episodes/roblox/679-trending-umamusume-denver-broncos.json",
+  "episodes/roblox/680-trending-fastest-running-cartoon-characters.json",
+  "episodes/roblox/681-roblox-476-million-avatar-updates-a-day.json",
+  "episodes/roblox/682-gd-nice-shot-lists-achievement.json",
+  "episodes/roblox/683-gd-unused-fade-block-2-1.json",
+  "episodes/roblox/684-gd-lite-launched-sept-12-2013.json",
+  "episodes/roblox/685-gd-world-video-ad-100-orbs.json"
+ ],
+ "clips": [
+  {
+   "name": "tr73-horse-a",
+   "url": "https://www.youtube.com/watch?v=owfR2IAV-dk",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr73-horse-b",
+   "url": "https://www.youtube.com/watch?v=RrVXS8H20eY",
+   "backup": [],
+   "section": "*0:00-0:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr73-horse-c",
+   "url": "https://www.youtube.com/watch?v=7a6VWFy4h4A",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr73-uma-a",
+   "url": "https://www.youtube.com/watch?v=vqS6LOjOrqM",
+   "backup": [],
+   "section": "*0:00-0:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr73-uma-b",
+   "url": "https://www.youtube.com/watch?v=7a3VAxJFbEw",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr73-uma-c",
+   "url": "https://www.youtube.com/watch?v=hYJIVCDrE4s",
+   "backup": [],
+   "section": "*0:10-0:35",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr73-cartoon-a",
+   "url": "https://www.youtube.com/watch?v=3wVvwd4oI1Y",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr73-cartoon-b",
+   "url": "https://www.youtube.com/watch?v=D1W1WZ0skMc",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "tr73-cartoon-c",
+   "url": "https://www.youtube.com/watch?v=D2V6v3yT11c",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb73-avatar-a",
+   "url": "https://www.youtube.com/watch?v=3HmYgOaFO-Q",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb73-avatar-b",
+   "url": "https://www.youtube.com/watch?v=TjNcUoz_8Io",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "rb73-avatar-c",
+   "url": "https://www.youtube.com/watch?v=T53TDvA9MYU",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd73-niceshot-a",
+   "url": "https://www.youtube.com/watch?v=gCN97Znmo8o",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd73-niceshot-b",
+   "url": "https://www.youtube.com/watch?v=etns4sv5NZU",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd73-niceshot-c",
+   "url": "https://www.youtube.com/watch?v=mHY8JQ_uPzI",
+   "backup": [],
+   "section": "*3:00-3:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd73-fade-a",
+   "url": "https://www.youtube.com/watch?v=Tw4sNcf44Bk",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd73-fade-b",
+   "url": "https://www.youtube.com/watch?v=oY107i5Ccac",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd73-fade-c",
+   "url": "https://www.youtube.com/watch?v=A_97iAtxH8A",
+   "backup": [],
+   "section": "*0:05-0:30",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd73-lite-a",
+   "url": "https://www.youtube.com/watch?v=58ilGZmT43M",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd73-lite-b",
+   "url": "https://www.youtube.com/watch?v=WSMV4oEierI",
+   "backup": [],
+   "section": "*0:10-0:35",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd73-lite-c",
+   "url": "https://www.youtube.com/watch?v=58ilGZmT43M",
+   "backup": [],
+   "section": "*10:00-10:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd73-worldad-a",
+   "url": "https://www.youtube.com/watch?v=wV2Gx9U8yX8",
+   "backup": [],
+   "section": "*0:30-0:55",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd73-worldad-b",
+   "url": "https://www.youtube.com/watch?v=OYHYLgx9u5k",
+   "backup": [],
+   "section": "*1:00-1:25",
+   "cut": 0,
+   "len": 13
+  },
+  {
+   "name": "gd73-worldad-c",
+   "url": "https://www.youtube.com/watch?v=FWMXyd222jY",
+   "backup": [],
+   "section": "*2:00-2:25",
+   "cut": 0,
+   "len": 13
+  }
+ ]
+}
