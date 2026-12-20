@@ -1,0 +1,230 @@
+{
+ "preset": "top5",
+ "num": 695,
+ "slug": "695-top5-zoink-heliopolis-testmode-runs",
+ "file": "695 Top 5 Zoink Heliopolis Testmode Runs.mp4",
+ "title": "TOP 5 ZOINK HELIOPOLIS\nTESTMODE RUNS",
+ "accent": "#00e676",
+ "voice": "narrator",
+ "speed": 1.05,
+ "entries": [
+  {
+   "label": "#1 Testmode 49%",
+   "clip": "t5b-hel1.mp4",
+   "start": 6,
+   "len": 14,
+   "face": [
+    0,
+    0.69,
+    0.275,
+    0.31
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.69
+   ],
+   "chat": [
+    0.77,
+    0.7,
+    0.23,
+    0.3
+   ],
+   "credit": "Zoink (YouTube)",
+   "subs": [
+    [
+     1,
+     6,
+     "49% IN TESTMODE"
+    ],
+    [
+     7,
+     13,
+     "SO CLOSE"
+    ]
+   ]
+  },
+  {
+   "label": "#2 Testmode 22%",
+   "clip": "t5b-hel5.mp4",
+   "start": 0,
+   "len": 14,
+   "face": [
+    0,
+    0.69,
+    0.275,
+    0.31
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.69
+   ],
+   "chat": [
+    0.77,
+    0.7,
+    0.23,
+    0.3
+   ],
+   "credit": "Zoink (YouTube)",
+   "subs": [
+    [
+     1,
+     7,
+     "22% IN TESTMODE"
+    ],
+    [
+     8,
+     13,
+     "CHAT IS LOUD"
+    ]
+   ]
+  },
+  {
+   "label": "#3 Testmode 9%",
+   "clip": "t5b-hel5.mp4",
+   "start": 24,
+   "len": 14,
+   "face": [
+    0,
+    0.69,
+    0.275,
+    0.31
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.69
+   ],
+   "chat": [
+    0.77,
+    0.7,
+    0.23,
+    0.3
+   ],
+   "credit": "Zoink (YouTube)",
+   "subs": [
+    [
+     1,
+     7,
+     "9% IN TESTMODE"
+    ],
+    [
+     8,
+     13,
+     "KEEP GOING"
+    ]
+   ]
+  },
+  {
+   "label": "#4 Practice 5%",
+   "clip": "t5b-hel3.mp4",
+   "start": 8,
+   "len": 14,
+   "face": [
+    0,
+    0.69,
+    0.275,
+    0.31
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.69
+   ],
+   "chat": [
+    0.77,
+    0.7,
+    0.23,
+    0.3
+   ],
+   "credit": "Zoink (YouTube)",
+   "subs": [
+    [
+     1,
+     7,
+     "5% AND CLIMBING"
+    ],
+    [
+     8,
+     13,
+     "ORBS SECTION"
+    ]
+   ]
+  },
+  {
+   "label": "#5 Fresh start 2%",
+   "clip": "t5b-hel3.mp4",
+   "start": 0,
+   "len": 12,
+   "face": [
+    0,
+    0.69,
+    0.275,
+    0.31
+   ],
+   "game": [
+    0,
+    0,
+    1,
+    0.69
+   ],
+   "chat": [
+    0.77,
+    0.7,
+    0.23,
+    0.3
+   ],
+   "credit": "Zoink (YouTube)",
+   "subs": [
+    [
+     1,
+     6,
+     "FRESH START"
+    ],
+    [
+     7,
+     11,
+     "ATTEMPT AGAIN"
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "say": "Which run was the closest? Help us hit five thousand subs by Christmas!",
+  "big": "CLOSEST RUN?",
+  "clip": "t5b-hel1.mp4",
+  "start": 10,
+  "len": 5,
+  "face": [
+   0,
+   0.69,
+   0.275,
+   0.31
+  ],
+  "game": [
+   0,
+   0,
+   1,
+   0.69
+  ],
+  "chat": [
+   0.77,
+   0.7,
+   0.23,
+   0.3
+  ],
+  "credit": "Zoink (YouTube)",
+  "subs": [
+   [
+    0.2,
+    4.6,
+    "WHICH WAS CLOSEST?"
+   ]
+  ]
+ }
+}
