@@ -1,0 +1,140 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 703,
+"slug": "703-roblox-shawarma-56-million",
+"file": "703 Roblox Players Searched Shawarma 56 Million Times.mp4",
+"target": 0,
+"accent": "#ff5252",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ff5252",
+"cy": 1470
+},
+"pron": {
+"TMM43": "T M M forty three",
+"BoldStep": "Bold Step",
+"Newgrounds": "New grounds",
+"xStep": "X step",
+"Polargeist": "Polar-guy-st",
+"poltergeist": "poltergeist",
+"Blox": "Blocks",
+"Brookhaven": "Brook haven",
+"Sunix": "Sun-ix",
+"Doomsday": "Doomz day"
+},
+"lines": [
+{
+"t": "Roblox players searched for shawarma fifty six million times this year.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b75-sh.mp4",
+"start": 0.0
+},
+"big": "56 MILLION",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "SHAWARMA SEARCHES"
+}
+},
+{
+"t": "That's up from about two hundred forty thousand in twenty twenty five.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b75-sh.mp4",
+"start": 12.0
+},
+"big": "240,000 > 56M",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "IN ONE YEAR"
+}
+},
+{
+"t": "Roblox shared it in its twenty twenty six Replay, its year in review.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b75-sh.mp4",
+"start": 24.0
+},
+"big": "ROBLOX REPLAY",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "2026"
+}
+},
+{
+"t": "FIFA and World Cup searches passed eight million, so shawarma beat them by far.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b75-sh.mp4",
+"start": 36.0
+},
+"big": "SHAWARMA WINS",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "BEAT THE WORLD CUP"
+}
+},
+{
+"t": "Have you played a shawarma game?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b75-sh.mp4",
+"start": 48.0
+},
+"big": "SHAWARMA\nGAME?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b75-sh.mp4",
+"start": 58.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "ROBLOX",
+"music_vol": 0.06
+}

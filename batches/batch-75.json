@@ -1,9 +1,18 @@
 {
  "batch": 75,
- "note": "batch 75: Rogan x RDJ Doomsday (review only)",
+ "note": "batch 75: Rogan x RDJ Doomsday, 5 GD facts, 4 Roblox Replay 2026",
  "posting": "batches/batch-75-posting.txt",
  "episodes": [
-  "episodes/roblox/696-trending-rogan-rdj-doomsday.json"
+  "episodes/roblox/696-trending-rogan-rdj-doomsday.json",
+  "episodes/roblox/697-gd-dry-out-was-harder.json",
+  "episodes/roblox/698-gd-polargeist-first-normal.json",
+  "episodes/roblox/699-gd-geometry-jump-prototype.json",
+  "episodes/roblox/700-gd-killbot-lost-its-song.json",
+  "episodes/roblox/701-gd-the-challenge-secret-level.json",
+  "episodes/roblox/702-roblox-top5-most-played-2026.json",
+  "episodes/roblox/703-roblox-shawarma-56-million.json",
+  "episodes/roblox/704-roblox-volleyball-legends-top-sports.json",
+  "episodes/roblox/705-roblox-biggest-crowds-2026.json"
  ],
  "clips": []
 }

@@ -1,0 +1,137 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 697,
+"slug": "697-gd-dry-out-was-harder",
+"file": "697 Geometry Dash Dry Out Was Once Rated Harder.mp4",
+"target": 0,
+"accent": "#00e5ff",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "LuckiestGuy.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ffffff",
+"cy": 1470,
+"stroke": 11
+},
+"pron": {
+"TMM43": "T M M forty three",
+"BoldStep": "Bold Step",
+"Newgrounds": "New grounds",
+"xStep": "X step",
+"Polargeist": "Polar-guy-st",
+"poltergeist": "poltergeist",
+"Blox": "Blocks",
+"Brookhaven": "Brook haven",
+"Sunix": "Sun-ix",
+"Doomsday": "Doomz day"
+},
+"lines": [
+{
+"t": "Dry Out looks easy now, but it was once rated Harder.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b75-dry.mp4",
+"start": 0.0
+},
+"big": "[DRY OUT]\nONCE HARDER",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "It's the level that taught everyone the gravity portal, in cube mode.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b75-dry.mp4",
+"start": 15.0
+},
+"big": "[DRY OUT]\nGRAVITY PORTAL",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "It was the last level to introduce a major mechanic in version one point oh.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b75-dry.mp4",
+"start": 30.0
+},
+"big": "[VERSION 1.0]\nLAST NEW MECHANIC",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Then update one point nine came, and Dry Out dropped down to Normal.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b75-dry.mp4",
+"start": 45.0
+},
+"big": "[UPDATE 1.9]\nNOW NORMAL",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Did Dry Out give you trouble?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b75-dry.mp4",
+"start": 8.0
+},
+"big": "DID IT GIVE\nYOU TROUBLE?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b75-dry.mp4",
+"start": 18.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "GEOMETRY DASH",
+"music_vol": 0.06
+}
