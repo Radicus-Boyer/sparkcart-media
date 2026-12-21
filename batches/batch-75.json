@@ -1,0 +1,9 @@
+{
+ "batch": 75,
+ "note": "batch 75: Rogan x RDJ Doomsday (review only)",
+ "posting": "batches/batch-75-posting.txt",
+ "episodes": [
+  "episodes/roblox/696-trending-rogan-rdj-doomsday.json"
+ ],
+ "clips": []
+}
