@@ -347,3 +347,4 @@ Check new ideas against this list to avoid repeats: python3 tools/topics.py chec
 284 Polar Bear 2026 Meme
 285 spaceuk Accused paqoe (Silent Clubstep)
 # batch 74 (Dec 20): 686 Jensen Huang affair memes | 687 Kyle Monangai Chungus | 688 Cat Battles | 689 RoWorld | 690 Turbo Soccer | 691 Sell Fries | 692 GD Stereo Madness | 693 GD Nine Circles | 694 GD Back on Track | 695 Top 5 Zoink Heliopolis testmode
+# batch 75 (Dec 21): 696 Rogan x RDJ Doomsday | 697 GD Dry Out | 698 GD Polargeist | 699 GD Geometry Jump | 700 GD Killbot | 701 GD The Challenge | 702 Roblox Top 5 2026 | 703 Roblox shawarma 56M | 704 Volleyball Legends | 705 Roblox 7M peaks
