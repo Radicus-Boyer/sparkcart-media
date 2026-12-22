@@ -1,0 +1,18 @@
+{
+ "batch": 76,
+ "note": "batch 76: 4 GD early levels, 2 Roblox weekly stats, 4 trending (Doomsday record, Hardy GTA6, memes 2026, Haaland)",
+ "posting": "batches/batch-76-posting.txt",
+ "episodes": [
+  "episodes/roblox/706-gd-time-machine-once-insane.json",
+  "episodes/roblox/707-gd-cant-let-go-dropped-to-hard.json",
+  "episodes/roblox/708-gd-five-levels-four-months.json",
+  "episodes/roblox/709-gd-lite-started-with-one-level.json",
+  "episodes/roblox/710-roblox-anime-pixel-legends-1060.json",
+  "episodes/roblox/711-roblox-adopt-me-pet-sim-drop.json",
+  "episodes/roblox/712-trending-doomsday-record-weekend.json",
+  "episodes/roblox/713-trending-tom-hardy-gta6-mobland.json",
+  "episodes/roblox/714-trending-top5-memes-2026.json",
+  "episodes/roblox/715-trending-haaland-tiktok-world-cup.json"
+ ],
+ "clips": []
+}

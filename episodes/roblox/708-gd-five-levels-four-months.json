@@ -1,0 +1,155 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 708,
+"slug": "708-gd-five-levels-four-months",
+"file": "708 Geometry Dash Added Five Levels in Four Months.mp4",
+"target": 0,
+"accent": "#00e5ff",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "LuckiestGuy.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ffffff",
+"cy": 1470,
+"stroke": 11
+},
+"pron": {
+"xStep": "X step",
+"Clutterfunk": "Clutter funk",
+"FairsGames": "Fairs Games",
+"MobLand": "Mob Land",
+"Doomsday": "Doomz day",
+"McNibble": "Mac nibble",
+"Suno": "Soo-no",
+"Miriam": "Meer-ee-um",
+"Haaland": "How-land",
+"RoWatcher": "Ro Watcher",
+"Mariah": "Muh-rye-uh",
+"Cunningham": "Cunning-ham"
+},
+"lines": [
+{
+"t": "After launch, Geometry Dash added a new level in almost every update.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: RodrigoYiyo; razing717 (YouTube)",
+"clip": "b76-tm.mp4",
+"start": 0.0
+},
+"big": "[AFTER LAUNCH]\nA LEVEL EVERY UPDATE",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Time Machine came in October twenty thirteen, with mirror portals.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: RodrigoYiyo; razing717 (YouTube)",
+"clip": "b76-tm.mp4",
+"start": 30.0
+},
+"big": "[TIME MACHINE]\nMIRROR PORTALS",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Cycles added Gravity Ball mode, and xStep brought the star system.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: RodrigoYiyo; razing717 (YouTube)",
+"clip": "b76-cy.mp4",
+"start": 15.0
+},
+"big": "[CYCLES + XSTEP]\nBALL + STARS",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Clutterfunk added the size portal, and Theory of Everything brought the UFO.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: RodrigoYiyo; razing717 (YouTube)",
+"clip": "b76-cf.mp4",
+"start": 20.0
+},
+"big": "[DECEMBER 2013]\nSIZE + UFO",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "That's five new levels in about four months.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: RodrigoYiyo; razing717 (YouTube)",
+"clip": "b76-toe.mp4",
+"start": 30.0
+},
+"big": "[5 LEVELS]\n4 MONTHS",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Which of the five was your favorite?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: RodrigoYiyo; razing717 (YouTube)",
+"clip": "b76-toe.mp4",
+"start": 8.0
+},
+"big": "YOUR\nFAVORITE?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: RodrigoYiyo; razing717 (YouTube)",
+"clip": "b76-toe.mp4",
+"start": 18.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "GEOMETRY DASH",
+"music_vol": 0.06
+}

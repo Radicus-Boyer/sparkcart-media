@@ -1,0 +1,142 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 713,
+"slug": "713-trending-tom-hardy-gta6-mobland",
+"file": "713 Tom Hardy Is Reportedly Late to Set Because of GTA 6.mp4",
+"target": 0,
+"accent": "#f1c40f",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#f1c40f",
+"cy": 1470
+},
+"pron": {
+"xStep": "X step",
+"Clutterfunk": "Clutter funk",
+"FairsGames": "Fairs Games",
+"MobLand": "Mob Land",
+"Doomsday": "Doomz day",
+"McNibble": "Mac nibble",
+"Suno": "Soo-no",
+"Miriam": "Meer-ee-um",
+"Haaland": "How-land",
+"RoWatcher": "Ro Watcher",
+"Mariah": "Muh-rye-uh",
+"Cunningham": "Cunning-ham"
+},
+"lines": [
+{
+"t": "Tom Hardy is reportedly hooked on GTA 6, and it's keeping a film crew waiting.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b76-gta.mp4",
+"start": 0.0
+},
+"big": "HOOKED ON GTA 6",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "REPORTEDLY"
+}
+},
+{
+"t": "A source told The Sun he plays in his trailer on the MobLand set.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b76-gta.mp4",
+"start": 15.0
+},
+"big": "THE MOBLAND SET",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "HIS TRAILER"
+}
+},
+{
+"t": "The source says the crew has to wait until he's done.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b76-gta.mp4",
+"start": 30.0
+},
+"big": "CREW WAITS",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "ALLEGEDLY"
+}
+},
+{
+"t": "Nothing has been confirmed, so treat it as gossip.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b76-gta.mp4",
+"start": 45.0
+},
+"big": "NOT CONFIRMED",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "TABLOID REPORT"
+}
+},
+{
+"t": "Would you play GTA instead of work?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b76-gta.mp4",
+"start": 50.0
+},
+"big": "WOULD YOU DO\nTHE SAME?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b76-gta.mp4",
+"start": 60.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "TRENDING",
+"music_vol": 0.06
+}
