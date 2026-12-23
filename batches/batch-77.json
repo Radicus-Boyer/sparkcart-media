@@ -1,0 +1,18 @@
+{
+ "batch": 77,
+ "note": "batch 77: 4 GD main levels, 3 Roblox ROLearn Nov stats, 3 trending (Doomsday B, Game Awards GTA6, Dune)",
+ "posting": "batches/batch-77-posting.txt",
+ "episodes": [
+  "episodes/roblox/716-gd-cycles-once-insane.json",
+  "episodes/roblox/717-gd-clutterfunk-only-11-stars.json",
+  "episodes/roblox/718-gd-electrodynamix-crash-at-99.json",
+  "episodes/roblox/719-gd-hexagon-force-fast-speed.json",
+  "episodes/roblox/720-roblox-anime-crusaders-x-comeback.json",
+  "episodes/roblox/721-roblox-hyper-realistic-ragdoll-200k.json",
+  "episodes/roblox/722-roblox-blox-fruits-100k-jump.json",
+  "episodes/roblox/723-trending-doomsday-b-cinemascore.json",
+  "episodes/roblox/724-trending-gta6-game-awards-sweep.json",
+  "episodes/roblox/725-trending-dune-part-three-opening.json"
+ ],
+ "clips": []
+}

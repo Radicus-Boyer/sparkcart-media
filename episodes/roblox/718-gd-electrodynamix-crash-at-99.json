@@ -1,0 +1,143 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 718,
+"slug": "718-gd-electrodynamix-crash-at-99",
+"file": "718 Geometry Dash Electrodynamix Lets You Crash at 99 Percent.mp4",
+"target": 0,
+"accent": "#00e5ff",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "LuckiestGuy.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ffffff",
+"cy": 1470,
+"stroke": 11
+},
+"pron": {
+"xStep": "X step",
+"Clutterfunk": "Clutter funk",
+"FairsGames": "Fairs Games",
+"MobLand": "Mob Land",
+"Doomsday": "Doomz day",
+"McNibble": "Mac nibble",
+"Suno": "Soo-no",
+"Miriam": "Meer-ee-um",
+"Haaland": "How-land",
+"RoWatcher": "Ro Watcher",
+"Mariah": "Muh-rye-uh",
+"Cunningham": "Cunning-ham",
+"Electrodynamix": "Electro-dynamix",
+"ROLearn": "Ro Learn",
+"CinemaScore": "Cinema Score",
+"Hyper": "Hyper"
+},
+"lines": [
+{
+"t": "In Electrodynamix you can crash at ninety nine percent. No other main level allows that.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: CJrock (YouTube)",
+"clip": "b77-ed.mp4",
+"start": 0.0
+},
+"big": "[ELECTRODYNAMIX]\nCRASH AT 99%",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "That matters for the So Close achievement.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: CJrock (YouTube)",
+"clip": "b77-ed.mp4",
+"start": 10.0
+},
+"big": "[ACHIEVEMENT]\nSO CLOSE",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "It's also the only main level that ends under the very fast speed portal.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: CJrock (YouTube)",
+"clip": "b77-ed.mp4",
+"start": 20.0
+},
+"big": "[ONLY LEVEL]\nVERY FAST END",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "A run takes eighty four seconds, with at least eighty one jumps.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: CJrock (YouTube)",
+"clip": "b77-ed.mp4",
+"start": 30.0
+},
+"big": "[84 SECONDS]\n81 JUMPS",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Ever crashed at ninety nine percent?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: CJrock (YouTube)",
+"clip": "b77-ed.mp4",
+"start": 35.0
+},
+"big": "CRASHED\nAT 99%?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: CJrock (YouTube)",
+"clip": "b77-ed.mp4",
+"start": 45.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "GEOMETRY DASH",
+"music_vol": 0.06
+}

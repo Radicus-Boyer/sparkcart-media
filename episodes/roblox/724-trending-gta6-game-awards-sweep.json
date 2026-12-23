@@ -1,0 +1,146 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 724,
+"slug": "724-trending-gta6-game-awards-sweep",
+"file": "724 GTA 6 Won Game of the Year and Eight Awards at The Game Awards.mp4",
+"target": 0,
+"accent": "#f1c40f",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#f1c40f",
+"cy": 1470
+},
+"pron": {
+"xStep": "X step",
+"Clutterfunk": "Clutter funk",
+"FairsGames": "Fairs Games",
+"MobLand": "Mob Land",
+"Doomsday": "Doomz day",
+"McNibble": "Mac nibble",
+"Suno": "Soo-no",
+"Miriam": "Meer-ee-um",
+"Haaland": "How-land",
+"RoWatcher": "Ro Watcher",
+"Mariah": "Muh-rye-uh",
+"Cunningham": "Cunning-ham",
+"Electrodynamix": "Electro-dynamix",
+"ROLearn": "Ro Learn",
+"CinemaScore": "Cinema Score",
+"Hyper": "Hyper"
+},
+"lines": [
+{
+"t": "GTA 6 won Game of the Year at The Game Awards, with eight trophies in total.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b77-tga.mp4",
+"start": 0.0
+},
+"big": "8 AWARDS",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "GTA 6"
+}
+},
+{
+"t": "It was nominated nine times, and only lost Best Art Direction to Ocarina of Time.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b77-tga.mp4",
+"start": 10.0
+},
+"big": "9 NOMINATIONS",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "LOST 1"
+}
+},
+{
+"t": "It's Rockstar's first Game of the Year win at the show.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b77-tga.mp4",
+"start": 20.0
+},
+"big": "ROCKSTAR",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "FIRST GOTY"
+}
+},
+{
+"t": "With ten career wins, it's now the most awarded game in the show's history.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b77-tga.mp4",
+"start": 30.0
+},
+"big": "10 CAREER WINS",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "MOST EVER"
+}
+},
+{
+"t": "Did GTA 6 deserve Game of the Year?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b77-tga.mp4",
+"start": 35.0
+},
+"big": "DESERVED\nIT?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b77-tga.mp4",
+"start": 45.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "TRENDING",
+"music_vol": 0.06
+}
