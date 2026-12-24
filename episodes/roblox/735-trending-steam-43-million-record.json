@@ -1,0 +1,147 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 735,
+"slug": "735-trending-steam-43-million-record",
+"file": "735 Steam Hit a Record 43 Million Users at Once.mp4",
+"target": 0,
+"accent": "#3498db",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#3498db",
+"cy": 1470
+},
+"pron": {
+"xStep": "X step",
+"Clutterfunk": "Clutter funk",
+"FairsGames": "Fairs Games",
+"MobLand": "Mob Land",
+"Doomsday": "Doomz day",
+"McNibble": "Mac nibble",
+"Suno": "Soo-no",
+"Miriam": "Meer-ee-um",
+"Haaland": "How-land",
+"RoWatcher": "Ro Watcher",
+"Mariah": "Muh-rye-uh",
+"Cunningham": "Cunning-ham",
+"Electrodynamix": "Electro-dynamix",
+"ROLearn": "Ro Learn",
+"CinemaScore": "Cinema Score",
+"Hyper": "Hyper",
+"GTA": "G T A"
+},
+"lines": [
+{
+"t": "Steam hit a new record of 43.5 million users at once.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: PartyElite (YouTube)",
+"clip": "b78-st.mp4",
+"start": 0.0
+},
+"big": "43.5 MILLION",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "STEAM RECORD"
+}
+},
+{
+"t": "That was on October 11, according to SteamDB.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: PartyElite (YouTube)",
+"clip": "b78-st.mp4",
+"start": 10.0
+},
+"big": "OCT 11",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "STEAMDB"
+}
+},
+{
+"t": "But only about 14.5 million of them were actually in a game.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: PartyElite (YouTube)",
+"clip": "b78-st.mp4",
+"start": 20.0
+},
+"big": "14.5 MILLION",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "IN A GAME"
+}
+},
+{
+"t": "It's the third record Steam has set this year.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: PartyElite (YouTube)",
+"clip": "b78-st.mp4",
+"start": 30.0
+},
+"big": "3RD RECORD",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "THIS YEAR"
+}
+},
+{
+"t": "How many games do you own?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: PartyElite (YouTube)",
+"clip": "b78-st.mp4",
+"start": 35.0
+},
+"big": "HOW MANY\nGAMES?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: PartyElite (YouTube)",
+"clip": "b78-st.mp4",
+"start": 45.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "TRENDING",
+"music_vol": 0.06
+}

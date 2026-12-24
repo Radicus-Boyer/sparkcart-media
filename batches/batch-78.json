@@ -1,0 +1,18 @@
+{
+ "batch": 78,
+ "note": "batch 78: 4 GD (Fire Aura, Killbot, Viking Arena, key levels), 3 Roblox Replay 2026, 3 trending (Doomsday 1B, Fortnite Out of Time, Steam record)",
+ "posting": "batches/batch-78-posting.txt",
+ "episodes": [
+  "episodes/roblox/726-gd-fire-aura-impossible-game-song.json",
+  "episodes/roblox/727-gd-killbot-memory-extreme-demon.json",
+  "episodes/roblox/728-gd-viking-arena-normal-key.json",
+  "episodes/roblox/729-gd-four-levels-need-a-key.json",
+  "episodes/roblox/730-roblox-steal-an-egg-14-million.json",
+  "episodes/roblox/731-roblox-99-nights-third-most-played.json",
+  "episodes/roblox/732-roblox-escape-tsunami-5-million.json",
+  "episodes/roblox/733-trending-doomsday-one-billion-six-days.json",
+  "episodes/roblox/734-trending-fortnite-out-of-time-19-million.json",
+  "episodes/roblox/735-trending-steam-43-million-record.json"
+ ],
+ "clips": []
+}

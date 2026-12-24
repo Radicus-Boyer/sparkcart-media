@@ -1,0 +1,144 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 728,
+"slug": "728-gd-viking-arena-normal-key",
+"file": "728 Geometry Dash Viking Arena Hides Coins Behind a Key.mp4",
+"target": 0,
+"accent": "#00e5ff",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "LuckiestGuy.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ffffff",
+"cy": 1470,
+"stroke": 11
+},
+"pron": {
+"xStep": "X step",
+"Clutterfunk": "Clutter funk",
+"FairsGames": "Fairs Games",
+"MobLand": "Mob Land",
+"Doomsday": "Doomz day",
+"McNibble": "Mac nibble",
+"Suno": "Soo-no",
+"Miriam": "Meer-ee-um",
+"Haaland": "How-land",
+"RoWatcher": "Ro Watcher",
+"Mariah": "Muh-rye-uh",
+"Cunningham": "Cunning-ham",
+"Electrodynamix": "Electro-dynamix",
+"ROLearn": "Ro Learn",
+"CinemaScore": "Cinema Score",
+"Hyper": "Hyper",
+"GTA": "G T A"
+},
+"lines": [
+{
+"t": "Viking Arena is the second level of Geometry Dash Meltdown, and it's rated Normal.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: GuitarHeroStyles (YouTube)",
+"clip": "b78-va.mp4",
+"start": 0.0
+},
+"big": "[VIKING ARENA]\nRATED NORMAL",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "A run takes about 81 seconds, and you need at least 49 jumps.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: GuitarHeroStyles (YouTube)",
+"clip": "b78-va.mp4",
+"start": 10.0
+},
+"big": "[81 SECONDS]\n49 JUMPS",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "It also has secret coins that you can only reach with a key.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: GuitarHeroStyles (YouTube)",
+"clip": "b78-va.mp4",
+"start": 20.0
+},
+"big": "[SECRET COINS]\nNEED A KEY",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "A Normal level, with a secret hiding inside.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: GuitarHeroStyles (YouTube)",
+"clip": "b78-va.mp4",
+"start": 30.0
+},
+"big": "[NORMAL]\nBUT SECRET",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Did you find the key?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: GuitarHeroStyles (YouTube)",
+"clip": "b78-va.mp4",
+"start": 35.0
+},
+"big": "FIND\nTHE KEY?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: GuitarHeroStyles (YouTube)",
+"clip": "b78-va.mp4",
+"start": 45.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "GEOMETRY DASH",
+"music_vol": 0.06
+}

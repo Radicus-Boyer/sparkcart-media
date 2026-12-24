@@ -1,0 +1,144 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 726,
+"slug": "726-gd-fire-aura-impossible-game-song",
+"file": "726 Geometry Dash Fire Aura Shares Its Song With The Impossible Game.mp4",
+"target": 0,
+"accent": "#00e5ff",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "LuckiestGuy.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ffffff",
+"cy": 1470,
+"stroke": 11
+},
+"pron": {
+"xStep": "X step",
+"Clutterfunk": "Clutter funk",
+"FairsGames": "Fairs Games",
+"MobLand": "Mob Land",
+"Doomsday": "Doomz day",
+"McNibble": "Mac nibble",
+"Suno": "Soo-no",
+"Miriam": "Meer-ee-um",
+"Haaland": "How-land",
+"RoWatcher": "Ro Watcher",
+"Mariah": "Muh-rye-uh",
+"Cunningham": "Cunning-ham",
+"Electrodynamix": "Electro-dynamix",
+"ROLearn": "Ro Learn",
+"CinemaScore": "Cinema Score",
+"Hyper": "Hyper",
+"GTA": "G T A"
+},
+"lines": [
+{
+"t": "The song in Geometry Dash's Fire Aura was also used in The Impossible Game.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Sumsar; kmb600 (YouTube)",
+"clip": "b78-fa.mp4",
+"start": 0.0
+},
+"big": "[FIRE AURA]\nSHARED SONG",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "The Impossible Game is the game that inspired Geometry Dash in the first place.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Sumsar; kmb600 (YouTube)",
+"clip": "b78-fa.mp4",
+"start": 10.0
+},
+"big": "[THE IMPOSSIBLE GAME]\nTHE INSPIRATION",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Fire Aura packs 15,041 objects into a run of about 91 seconds.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Sumsar; kmb600 (YouTube)",
+"clip": "b78-fa.mp4",
+"start": 20.0
+},
+"big": "[15,041 OBJECTS]\n91 SECONDS",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "If you want to copy it, the password is 3473.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Sumsar; kmb600 (YouTube)",
+"clip": "b78-fa.mp4",
+"start": 30.0
+},
+"big": "[PASSWORD]\n3473",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Have you beaten Fire Aura?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Sumsar; kmb600 (YouTube)",
+"clip": "b78-fa.mp4",
+"start": 35.0
+},
+"big": "BEAT\nFIRE AURA?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Sumsar; kmb600 (YouTube)",
+"clip": "b78-fa.mp4",
+"start": 45.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "GEOMETRY DASH",
+"music_vol": 0.06
+}
