@@ -2,10 +2,10 @@
 "preset": "roblox",
 "hdr": "tag",
 "num": 745,
-"slug": "745-trending-zelda-ocarina-remake-5-million",
-"file": "745 The Zelda Ocarina of Time Remake Sold 5 Million Copies in Four Days.mp4",
+"slug": "745-roblox-brookhaven-most-played-2026",
+"file": "745 Brookhaven Was the Most Played Roblox Game of 2026.mp4",
 "target": 0,
-"accent": "#27ae60",
+"accent": "#ff5252",
 "voice": "narrator",
 "speed": 1.08,
 "cap": {
@@ -13,7 +13,7 @@
 "size": 120,
 "mode": "word",
 "fill": "#ffffff",
-"hi": "#27ae60",
+"hi": "#ff5252",
 "cy": 1470
 },
 "pron": {
@@ -51,84 +51,84 @@
 },
 "lines": [
 {
-"t": "The new Zelda Ocarina of Time remake sold over 5.2 million copies in four days.",
+"t": "Brookhaven RP was the most played Roblox game of 2026.",
 "sc": {
 "bg": "night",
 "ground": "dark",
 "full": {
 "credit": "Clips: the original creators (YouTube)",
-"clip": "b79-zo.mp4",
-"start": 0.0
+"clip": "b78-tsu.mp4",
+"start": 5.0
 },
-"big": "5.2 MILLION+",
+"big": "BROOKHAVEN",
 "by": 300,
 "bs": 150,
 "ss": 56,
-"sub": "IN 4 DAYS"
+"sub": "MOST PLAYED 2026"
 }
 },
 {
-"t": "It launched on Nintendo Switch 2 on November 5, 2026.",
+"t": "That's by total hours played, according to Roblox's 2026 Replay.",
 "sc": {
 "bg": "night",
 "ground": "dark",
 "full": {
 "credit": "Clips: the original creators (YouTube)",
-"clip": "b79-zo.mp4",
-"start": 10.0
+"clip": "b78-tsu.mp4",
+"start": 15.0
 },
-"big": "NOV 5",
+"big": "2026 REPLAY",
 "by": 300,
 "bs": 150,
 "ss": 56,
-"sub": "SWITCH 2"
+"sub": "TOTAL HOURS"
 }
 },
 {
-"t": "That's the fastest start for any Nintendo made Switch 2 game.",
+"t": "Steal a Brainrot only ranked sixth, and Murder Mystery 2 came in seventh.",
 "sc": {
 "bg": "night",
 "ground": "dark",
 "full": {
 "credit": "Clips: the original creators (YouTube)",
-"clip": "b79-zo.mp4",
-"start": 20.0
+"clip": "b78-tsu.mp4",
+"start": 25.0
 },
-"big": "FASTEST START",
+"big": "6TH",
 "by": 300,
 "bs": 150,
 "ss": 56,
-"sub": "SWITCH 2"
+"sub": "STEAL A BRAINROT"
 }
 },
 {
-"t": "The original on Nintendo 64 sold 7.6 million copies in total.",
+"t": "Steal An Egg had the highest peak, with over 14 million players at once.",
 "sc": {
 "bg": "night",
 "ground": "dark",
 "full": {
 "credit": "Clips: the original creators (YouTube)",
-"clip": "b79-zo.mp4",
-"start": 30.0
+"clip": "b78-tsu.mp4",
+"start": 32.0
 },
-"big": "ORIGINAL N64",
+"big": "14 MILLION+",
 "by": 300,
 "bs": 150,
 "ss": 56,
-"sub": "7.6 MILLION"
+"sub": "STEAL AN EGG PEAK"
 }
 },
 {
-"t": "Did you play the remake?",
+"t": "Do you still play Brookhaven?",
 "sc": {
 "bg": "night",
 "ground": "dark",
 "full": {
 "credit": "Clips: the original creators (YouTube)",
-"clip": "b79-zo.mp4",
-"start": 35.0
+"clip": "b78-tsu.mp4",
+"start": 40.0
 },
-"big": "PLAY THE\nREMAKE?",
+"big": "STILL PLAY\nBROOKHAVEN?",
 "by": 300,
 "bs": 140,
 "ss": 50,
@@ -142,8 +142,8 @@
 "ground": "dark",
 "full": {
 "credit": "Clips: the original creators (YouTube)",
-"clip": "b79-zo.mp4",
-"start": 45.0
+"clip": "b78-tsu.mp4",
+"start": 50.0
 },
 "big": "SUBSCRIBE",
 "by": 300,
@@ -156,6 +156,6 @@
 "lead": 1.7,
 "tail": 0.5,
 "clip_audio": true,
-"edition": "TRENDING",
+"edition": "ROBLOX",
 "music_vol": 0.06
 }
