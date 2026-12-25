@@ -1,0 +1,158 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 739,
+"slug": "739-gd-sonic-wave-infinity-xanii",
+"file": "739 Geometry Dash Sonic Wave Infinity Took Years and Three Verifiers.mp4",
+"target": 0,
+"accent": "#00e5ff",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "LuckiestGuy.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ffffff",
+"cy": 1470,
+"stroke": 11
+},
+"pron": {
+"xStep": "X step",
+"Clutterfunk": "Clutter funk",
+"FairsGames": "Fairs Games",
+"MobLand": "Mob Land",
+"Doomsday": "Doomz day",
+"McNibble": "Mac nibble",
+"Suno": "Soo-no",
+"Miriam": "Meer-ee-um",
+"Haaland": "How-land",
+"RoWatcher": "Ro Watcher",
+"Mariah": "Muh-rye-uh",
+"Cunningham": "Cunning-ham",
+"Electrodynamix": "Electro-dynamix",
+"ROLearn": "Ro Learn",
+"CinemaScore": "Cinema Score",
+"Hyper": "Hyper",
+"GTA": "G T A",
+"ReTraY": "Ree Tray",
+"Mefewe": "Meh-few-eh",
+"nSwish": "N Swish",
+"DiMaViKuLov26": "Dee Ma Vee Koo Lov 26",
+"Viprin": "Vip-rin",
+"APTeam": "A P Team",
+"Xanii": "Zan-ee",
+"CORTIS": "Cortis",
+"Circana": "Sir-can-ah",
+"Ocarina": "Ock-uh-ree-nuh",
+"Demonlist": "Demon list",
+"Kenos": "Kay-nos",
+"Zodiac": "Zoh-dee-ack",
+"Exile": "Exile"
+},
+"lines": [
+{
+"t": "Sonic Wave Infinity started as Riot's own remake of Sonic Wave.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Nexus [GD] (YouTube)",
+"clip": "b79-swi.mp4",
+"start": 0.0
+},
+"big": "[SONIC WAVE INFINITY]\nRIOT'S REMAKE",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Riot asked Viprin to redecorate it, but then Riot quit the game.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Nexus [GD] (YouTube)",
+"clip": "b79-swi.mp4",
+"start": 10.0
+},
+"big": "[VIPRIN]\nRIOT QUIT",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Cyclic was handed the verification, and the APTeam finished a new redecoration in September 2020.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Nexus [GD] (YouTube)",
+"clip": "b79-swi.mp4",
+"start": 20.0
+},
+"big": "[CYCLIC]\nAPTEAM 2020",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "In the end, Xanii took over and verified it.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Nexus [GD] (YouTube)",
+"clip": "b79-swi.mp4",
+"start": 30.0
+},
+"big": "[XANII]\nVERIFIED IT",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Is it harder than Sonic Wave?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Nexus [GD] (YouTube)",
+"clip": "b79-swi.mp4",
+"start": 35.0
+},
+"big": "HARDER THAN\nSONIC WAVE?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: Nexus [GD] (YouTube)",
+"clip": "b79-swi.mp4",
+"start": 45.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "GEOMETRY DASH",
+"music_vol": 0.06
+}

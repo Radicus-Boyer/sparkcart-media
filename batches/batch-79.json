@@ -1,0 +1,18 @@
+{
+ "batch": 79,
+ "note": "batch 79: 4 GD (ReTraY, Sonic Wave 98, Hard Machine, Sonic Wave Infinity), 3 Roblox Replay 2026 (shawarma, avatars, searches), 3 trending (PoE2 958K, GTA 6 US record, Zelda OoT remake)",
+ "posting": "Z:/claudeprojects/roblox vids/batch-79/posting.txt",
+ "episodes": [
+  "episodes/roblox/736-gd-retray-most-liked-level.json",
+  "episodes/roblox/737-gd-sonic-wave-mefewe-98.json",
+  "episodes/roblox/738-gd-hard-machine-above-tartarus.json",
+  "episodes/roblox/739-gd-sonic-wave-infinity-xanii.json",
+  "episodes/roblox/740-roblox-shawarma-56-million-searches.json",
+  "episodes/roblox/741-roblox-avatars-476-million-updates.json",
+  "episodes/roblox/742-roblox-replay-search-trends.json",
+  "episodes/roblox/743-trending-path-of-exile-2-958000.json",
+  "episodes/roblox/744-trending-gta-6-record-us-spending.json",
+  "episodes/roblox/745-trending-zelda-ocarina-remake-5-million.json"
+ ],
+ "clips": []
+}

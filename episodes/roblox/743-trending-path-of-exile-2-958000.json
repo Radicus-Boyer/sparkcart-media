@@ -1,0 +1,161 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 743,
+"slug": "743-trending-path-of-exile-2-958000",
+"file": "743 Path of Exile 2 Hit 958000 Players at Once After Going Free.mp4",
+"target": 0,
+"accent": "#e67e22",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#e67e22",
+"cy": 1470
+},
+"pron": {
+"xStep": "X step",
+"Clutterfunk": "Clutter funk",
+"FairsGames": "Fairs Games",
+"MobLand": "Mob Land",
+"Doomsday": "Doomz day",
+"McNibble": "Mac nibble",
+"Suno": "Soo-no",
+"Miriam": "Meer-ee-um",
+"Haaland": "How-land",
+"RoWatcher": "Ro Watcher",
+"Mariah": "Muh-rye-uh",
+"Cunningham": "Cunning-ham",
+"Electrodynamix": "Electro-dynamix",
+"ROLearn": "Ro Learn",
+"CinemaScore": "Cinema Score",
+"Hyper": "Hyper",
+"GTA": "G T A",
+"ReTraY": "Ree Tray",
+"Mefewe": "Meh-few-eh",
+"nSwish": "N Swish",
+"DiMaViKuLov26": "Dee Ma Vee Koo Lov 26",
+"Viprin": "Vip-rin",
+"APTeam": "A P Team",
+"Xanii": "Zan-ee",
+"CORTIS": "Cortis",
+"Circana": "Sir-can-ah",
+"Ocarina": "Ock-uh-ree-nuh",
+"Demonlist": "Demon list",
+"Kenos": "Kay-nos",
+"Zodiac": "Zoh-dee-ack",
+"Exile": "Exile"
+},
+"lines": [
+{
+"t": "Path of Exile 2 just hit 958,000 players at once.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b79-poe.mp4",
+"start": 0.0
+},
+"big": "958,000",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "AT ONCE"
+}
+},
+{
+"t": "That's across all platforms, three days after it left early access on December 11.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b79-poe.mp4",
+"start": 10.0
+},
+"big": "DEC 11",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "FREE TO PLAY"
+}
+},
+{
+"t": "On Steam alone, it peaked at 682,105 players, a new record for the game.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b79-poe.mp4",
+"start": 20.0
+},
+"big": "682,105",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "STEAM RECORD"
+}
+},
+{
+"t": "The old record was 578,569, set when early access launched in 2024.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b79-poe.mp4",
+"start": 30.0
+},
+"big": "OLD RECORD",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "578,569"
+}
+},
+{
+"t": "Have you tried Path of Exile 2?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b79-poe.mp4",
+"start": 35.0
+},
+"big": "TRIED\nPATH OF EXILE 2?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by Christmas, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b79-poe.mp4",
+"start": 45.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "TRENDING",
+"music_vol": 0.06
+}
