@@ -1,0 +1,18 @@
+{
+ "batch": 80,
+ "note": "batch 80: 3 GD (Glowy, Lotus Flower, 2 1 1), 4 Roblox (Replay 18 games, RED MIST, Family Zone, 4.5M games), 3 trending (GTA6 61.8M, Meccha Chameleon, Steam playtime)",
+ "posting": "Z:/claudeprojects/roblox vids/batch-80/posting.txt",
+ "episodes": [
+  "episodes/roblox/746-gd-glowy-railblazer-best-gameplay.json",
+  "episodes/roblox/747-gd-lotus-flower-nerfed.json",
+  "episodes/roblox/748-gd-2-1-1-pixel-demon.json",
+  "episodes/roblox/749-roblox-replay-18-new-games-a-month.json",
+  "episodes/roblox/750-roblox-red-mist-687-percent.json",
+  "episodes/roblox/751-roblox-family-zone-26-million.json",
+  "episodes/roblox/752-roblox-4-5-million-games-in-a-week.json",
+  "episodes/roblox/753-trending-gta-6-61-million-copies.json",
+  "episodes/roblox/754-trending-meccha-chameleon-15-million.json",
+  "episodes/roblox/755-trending-steam-new-games-10-percent-playtime.json"
+ ],
+ "clips": []
+}

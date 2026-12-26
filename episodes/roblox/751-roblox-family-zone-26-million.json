@@ -1,0 +1,172 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 751,
+"slug": "751-roblox-family-zone-26-million",
+"file": "751 Roblox Made a Game for Parents and Kids and It Hit 26 Million Visits.mp4",
+"target": 0,
+"accent": "#ff5252",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ff5252",
+"cy": 1470
+},
+"pron": {
+"xStep": "X step",
+"Clutterfunk": "Clutter funk",
+"FairsGames": "Fairs Games",
+"MobLand": "Mob Land",
+"Doomsday": "Doomz day",
+"McNibble": "Mac nibble",
+"Suno": "Soo-no",
+"Miriam": "Meer-ee-um",
+"Haaland": "How-land",
+"RoWatcher": "Ro Watcher",
+"Mariah": "Muh-rye-uh",
+"Cunningham": "Cunning-ham",
+"Electrodynamix": "Electro-dynamix",
+"ROLearn": "Ro Learn",
+"CinemaScore": "Cinema Score",
+"Hyper": "Hyper",
+"GTA": "G T A",
+"ReTraY": "Ree Tray",
+"Mefewe": "Meh-few-eh",
+"nSwish": "N Swish",
+"DiMaViKuLov26": "Dee Ma Vee Koo Lov 26",
+"Viprin": "Vip-rin",
+"APTeam": "A P Team",
+"Xanii": "Zan-ee",
+"CORTIS": "Cortis",
+"Circana": "Sir-can-ah",
+"Ocarina": "Ock-uh-ree-nuh",
+"Demonlist": "Demon list",
+"Kenos": "Kay-nos",
+"Zodiac": "Zoh-dee-ack",
+"Exile": "Exile",
+"BoldStep": "Bold Step",
+"Railblazer": "Rail blazer",
+"StarkyTheSalad": "Starky The Salad",
+"BrianTheBurger": "Brian The Burger",
+"TheFakeFlame": "The Fake Flame",
+"Etzer": "Etzer",
+"SrGuillester": "Sir Guillester",
+"Galzo": "Gal zo",
+"Meccha": "Meh-cha",
+"Alinea": "Ah-lin-ay-uh",
+"RED MIST": "Red Mist"
+},
+"lines": [
+{
+"t": "Roblox made a game where parents and kids explore together, called Family Zone.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b78-tsu.mp4",
+"start": 5.0
+},
+"big": "FAMILY ZONE",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "PARENTS + KIDS"
+}
+},
+{
+"t": "It launched this year and already has over 26 million visits.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b78-tsu.mp4",
+"start": 15.0
+},
+"big": "26 MILLION+",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "VISITS"
+}
+},
+{
+"t": "In the Roblox Learning Hub, Plane Crazy was the top game for players under 18.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b78-tsu.mp4",
+"start": 25.0
+},
+"big": "PLANE CRAZY",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "TOP FOR UNDER 18"
+}
+},
+{
+"t": "Both come from Roblox's 2026 Replay.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b78-tsu.mp4",
+"start": 32.0
+},
+"big": "2026 REPLAY",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "ROBLOX STATS"
+}
+},
+{
+"t": "Would you play with your parents?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b78-tsu.mp4",
+"start": 38.0
+},
+"big": "PLAY WITH\nYOUR PARENTS?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by New Year's, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b78-tsu.mp4",
+"start": 48.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "ROBLOX",
+"music_vol": 0.06
+}
