@@ -1,10 +1,10 @@
 {
  "batch": 80,
- "note": "batch 80: 2 GD (Glowy, Doggie), 5 Roblox (Replay 18 games, 18+ fastest, RED MIST, Family Zone, 4.5M games), 3 trending (GTA6 61.8M, Steam sale, Steam playtime)",
+ "note": "batch 80: 2 GD (Glowy, Sonic Wave Cyclic), 5 Roblox (Replay 18 games, 18+ fastest, RED MIST, Family Zone, 4.5M games), 3 trending (GTA6 61.8M, Steam sale, Steam playtime)",
  "posting": "Z:/claudeprojects/roblox vids/batch-80/posting.txt",
  "episodes": [
   "episodes/roblox/746-gd-glowy-railblazer-best-gameplay.json",
-  "episodes/roblox/747-gd-doggie-slaughterhouse-then-grief.json",
+  "episodes/roblox/747-gd-sonic-wave-first-verifier-cyclic.json",
   "episodes/roblox/748-roblox-replay-adults-fastest-growing.json",
   "episodes/roblox/749-roblox-replay-18-new-games-a-month.json",
   "episodes/roblox/750-roblox-red-mist-687-percent.json",
