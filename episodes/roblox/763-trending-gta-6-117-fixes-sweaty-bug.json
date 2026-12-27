@@ -1,0 +1,180 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 763,
+"slug": "763-trending-gta-6-117-fixes-sweaty-bug",
+"file": "763 GTA 6 Patch Fixed 117 Bugs Including a Permanent Sweat Glitch.mp4",
+"target": 0,
+"accent": "#e91e63",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#e91e63",
+"cy": 1470
+},
+"pron": {
+"xStep": "X step",
+"Clutterfunk": "Clutter funk",
+"FairsGames": "Fairs Games",
+"MobLand": "Mob Land",
+"Doomsday": "Doomz day",
+"McNibble": "Mac nibble",
+"Suno": "Soo-no",
+"Miriam": "Meer-ee-um",
+"Haaland": "How-land",
+"RoWatcher": "Ro Watcher",
+"Mariah": "Muh-rye-uh",
+"Cunningham": "Cunning-ham",
+"Electrodynamix": "Electro-dynamix",
+"ROLearn": "Ro Learn",
+"CinemaScore": "Cinema Score",
+"Hyper": "Hyper",
+"GTA": "G T A",
+"ReTraY": "Ree Tray",
+"Mefewe": "Meh-few-eh",
+"nSwish": "N Swish",
+"DiMaViKuLov26": "Dee Ma Vee Koo Lov 26",
+"Viprin": "Vip-rin",
+"APTeam": "A P Team",
+"Xanii": "Zan-ee",
+"CORTIS": "Cortis",
+"Circana": "Sir-can-ah",
+"Ocarina": "Ock-uh-ree-nuh",
+"Demonlist": "Demon list",
+"Kenos": "Kay-nos",
+"Zodiac": "Zoh-dee-ack",
+"Exile": "Exile",
+"BoldStep": "Bold Step",
+"Railblazer": "Rail blazer",
+"StarkyTheSalad": "Starky The Salad",
+"BrianTheBurger": "Brian The Burger",
+"TheFakeFlame": "The Fake Flame",
+"Etzer": "Etzer",
+"SrGuillester": "Sir Guillester",
+"Galzo": "Gal zo",
+"Meccha": "Meh-cha",
+"Alinea": "Ah-lin-ay-uh",
+"RED MIST": "Red Mist",
+"TreblePKGD": "Treble P K G D",
+"WorldGame": "World Game",
+"Yatagarasu": "Yah-tah-gah-rah-soo",
+"TrusTa": "Trusta",
+"PS6SX2": "P S six S X two",
+"JoySystem": "Joy System",
+"PS5": "P S five",
+"gecko": "gecko"
+},
+"lines": [
+{
+"t": "Rockstar's second GTA 6 patch fixed 117 problems.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b79-gta.mp4",
+"start": 3.0
+},
+"big": "117 FIXES",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "GTA 6 PATCH"
+}
+},
+{
+"t": "It came out on November 30th, and it's fixes only, with no new content.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b79-gta.mp4",
+"start": 13.0
+},
+"big": "NOV 30",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "FIXES ONLY"
+}
+},
+{
+"t": "One fix stopped your character from staying permanently sweaty.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b79-gta.mp4",
+"start": 23.0
+},
+"big": "PERMANENT\nSWEAT",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "FIXED"
+}
+},
+{
+"t": "The update is about 1.2 gigabytes on PS5 and 2.3 on Xbox.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b79-gta.mp4",
+"start": 31.0
+},
+"big": "1.2 GB",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "PS5 SIZE"
+}
+},
+{
+"t": "What GTA 6 bug annoys you most?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b79-gta.mp4",
+"start": 40.0
+},
+"big": "WORST\nBUG?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by New Year's, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b79-gta.mp4",
+"start": 50.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "TRENDING",
+"music_vol": 0.06
+}
