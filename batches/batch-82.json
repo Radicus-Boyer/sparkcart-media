@@ -1,0 +1,18 @@
+{
+ "batch": 82,
+ "note": "batch 82: 2 GD (demon list top 5, level lengths), 3 Roblox (co-play, new-game peaks, horror), 5 GTA 6 (Game Awards, patch, Rockstar)",
+ "posting": "Z:/claudeprojects/roblox vids/batch-82/posting.txt",
+ "episodes": [
+  "episodes/roblox/766-gd-demon-list-new-top-five.json",
+  "episodes/roblox/767-gd-hardest-levels-lengths.json",
+  "episodes/roblox/768-roblox-3-billion-hours-with-friends.json",
+  "episodes/roblox/769-roblox-2026-peaks-from-brand-new-games.json",
+  "episodes/roblox/770-roblox-horror-searches-up-24-percent.json",
+  "episodes/roblox/771-trending-gta-6-wins-game-of-the-year.json",
+  "episodes/roblox/772-trending-gta-6-most-game-awards-ever.json",
+  "episodes/roblox/773-trending-gta-6-december-8-patch.json",
+  "episodes/roblox/774-trending-gta-6-rockstar-fired-34-workers.json",
+  "episodes/roblox/775-trending-gta-6-game-awards-cutoff.json"
+ ],
+ "clips": []
+}
