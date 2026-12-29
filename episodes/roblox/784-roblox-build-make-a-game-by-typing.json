@@ -1,0 +1,202 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 784,
+"slug": "784-roblox-build-make-a-game-by-typing",
+"file": "784 Roblox Build Lets You Make a Game by Typing.mp4",
+"target": 0,
+"accent": "#4caf50",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "../modern/fonts/Bangers-Regular.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#4caf50",
+"cy": 1470
+},
+"pron": {
+"xStep": "X step",
+"Clutterfunk": "Clutter funk",
+"FairsGames": "Fairs Games",
+"MobLand": "Mob Land",
+"Doomsday": "Doomz day",
+"McNibble": "Mac nibble",
+"Suno": "Soo-no",
+"Miriam": "Meer-ee-um",
+"Haaland": "How-land",
+"RoWatcher": "Ro Watcher",
+"Mariah": "Muh-rye-uh",
+"Cunningham": "Cunning-ham",
+"Electrodynamix": "Electro-dynamix",
+"ROLearn": "Ro Learn",
+"CinemaScore": "Cinema Score",
+"Hyper": "Hyper",
+"GTA": "G T A",
+"ReTraY": "Ree Tray",
+"Mefewe": "Meh-few-eh",
+"nSwish": "N Swish",
+"DiMaViKuLov26": "Dee Ma Vee Koo Lov 26",
+"Viprin": "Vip-rin",
+"APTeam": "A P Team",
+"Xanii": "Zan-ee",
+"CORTIS": "Cortis",
+"Circana": "Sir-can-ah",
+"Ocarina": "Ock-uh-ree-nuh",
+"Demonlist": "Demon list",
+"Kenos": "Kay-nos",
+"Zodiac": "Zoh-dee-ack",
+"Exile": "Exile",
+"BoldStep": "Bold Step",
+"Railblazer": "Rail blazer",
+"StarkyTheSalad": "Starky The Salad",
+"BrianTheBurger": "Brian The Burger",
+"TheFakeFlame": "The Fake Flame",
+"Etzer": "Etzer",
+"SrGuillester": "Sir Guillester",
+"Galzo": "Gal zo",
+"Meccha": "Meh-cha",
+"Alinea": "Ah-lin-ay-uh",
+"RED MIST": "Red Mist",
+"TreblePKGD": "Treble P K G D",
+"WorldGame": "World Game",
+"Yatagarasu": "Yah-tah-gah-rah-soo",
+"TrusTa": "Trusta",
+"PS6SX2": "P S six S X two",
+"JoySystem": "Joy System",
+"PS5": "P S five",
+"gecko": "gecko",
+"Zoink": "Zoynk",
+"wPopoff": "W Pop off",
+"IWGB": "I W G B",
+"Glasgow": "Glass-go",
+"Brookhaven": "Brook haven",
+"Xander556": "Zander 556",
+"Ggb0y": "G G boy",
+"Giron": "Gee-ron",
+"Dolphy": "Dol-fee",
+"Tartarus": "Tar-tar-us",
+"Avernus": "Ah-vur-nus",
+"RicoLP": "Rico L P",
+"Sunix": "Soo-nix",
+"Manix648": "Manix",
+"Cataclysm": "Cat-uh-clizm",
+"Customuse": "Custom use",
+"Flowstate": "Flow state",
+"Iraq": "Ih-rack",
+"UAE": "U A E",
+"Fabrication": "Fab-ri-kay-shun",
+"Bloodlust": "Blood lust",
+"TechCrunch": "Tech Crunch"
+},
+"lines": [
+{
+"t": "Roblox now lets you make a game just by typing.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b78-egg.mp4",
+"start": 5.0
+},
+"big": "MAKE A GAME",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "BY TYPING"
+}
+},
+{
+"t": "Its AI tool, Build, launched in the US on December 8th.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b78-egg.mp4",
+"start": 15.0
+},
+"big": "BUILD",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "LAUNCHED DEC 8"
+}
+},
+{
+"t": "By then, over 1.3 million players had used it.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b78-va.mp4",
+"start": 10.0
+},
+"big": "1.3 MILLION",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "PLAYERS"
+}
+},
+{
+"t": "They made more than 300,000 games, and a worldwide launch is planned for 2027.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b78-va.mp4",
+"start": 25.0
+},
+"big": "300,000",
+"by": 300,
+"bs": 150,
+"ss": 56,
+"sub": "GAMES MADE"
+}
+},
+{
+"t": "Would you try it?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b78-va.mp4",
+"start": 38.0
+},
+"big": "WOULD YOU\nTRY IT?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by New Year's, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b78-va.mp4",
+"start": 48.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "ROBLOX",
+"music_vol": 0.06
+}

@@ -1,0 +1,199 @@
+{
+"preset": "roblox",
+"hdr": "tag",
+"num": 781,
+"slug": "781-gd-nswish-first-to-beat-top-75",
+"file": "781 nSwish Was First to Beat the Geometry Dash Top 75.mp4",
+"target": 0,
+"accent": "#00e5ff",
+"voice": "narrator",
+"speed": 1.08,
+"cap": {
+"font": "LuckiestGuy.ttf",
+"size": 120,
+"mode": "word",
+"fill": "#ffffff",
+"hi": "#ffffff",
+"cy": 1470,
+"stroke": 11
+},
+"pron": {
+"xStep": "X step",
+"Clutterfunk": "Clutter funk",
+"FairsGames": "Fairs Games",
+"MobLand": "Mob Land",
+"Doomsday": "Doomz day",
+"McNibble": "Mac nibble",
+"Suno": "Soo-no",
+"Miriam": "Meer-ee-um",
+"Haaland": "How-land",
+"RoWatcher": "Ro Watcher",
+"Mariah": "Muh-rye-uh",
+"Cunningham": "Cunning-ham",
+"Electrodynamix": "Electro-dynamix",
+"ROLearn": "Ro Learn",
+"CinemaScore": "Cinema Score",
+"Hyper": "Hyper",
+"GTA": "G T A",
+"ReTraY": "Ree Tray",
+"Mefewe": "Meh-few-eh",
+"nSwish": "N Swish",
+"DiMaViKuLov26": "Dee Ma Vee Koo Lov 26",
+"Viprin": "Vip-rin",
+"APTeam": "A P Team",
+"Xanii": "Zan-ee",
+"CORTIS": "Cortis",
+"Circana": "Sir-can-ah",
+"Ocarina": "Ock-uh-ree-nuh",
+"Demonlist": "Demon list",
+"Kenos": "Kay-nos",
+"Zodiac": "Zoh-dee-ack",
+"Exile": "Exile",
+"BoldStep": "Bold Step",
+"Railblazer": "Rail blazer",
+"StarkyTheSalad": "Starky The Salad",
+"BrianTheBurger": "Brian The Burger",
+"TheFakeFlame": "The Fake Flame",
+"Etzer": "Etzer",
+"SrGuillester": "Sir Guillester",
+"Galzo": "Gal zo",
+"Meccha": "Meh-cha",
+"Alinea": "Ah-lin-ay-uh",
+"RED MIST": "Red Mist",
+"TreblePKGD": "Treble P K G D",
+"WorldGame": "World Game",
+"Yatagarasu": "Yah-tah-gah-rah-soo",
+"TrusTa": "Trusta",
+"PS6SX2": "P S six S X two",
+"JoySystem": "Joy System",
+"PS5": "P S five",
+"gecko": "gecko",
+"Zoink": "Zoynk",
+"wPopoff": "W Pop off",
+"IWGB": "I W G B",
+"Glasgow": "Glass-go",
+"Brookhaven": "Brook haven",
+"Xander556": "Zander 556",
+"Ggb0y": "G G boy",
+"Giron": "Gee-ron",
+"Dolphy": "Dol-fee",
+"Tartarus": "Tar-tar-us",
+"Avernus": "Ah-vur-nus",
+"RicoLP": "Rico L P",
+"Sunix": "Soo-nix",
+"Manix648": "Manix",
+"Cataclysm": "Cat-uh-clizm",
+"Customuse": "Custom use",
+"Flowstate": "Flow state",
+"Iraq": "Ih-rack",
+"UAE": "U A E",
+"Fabrication": "Fab-ri-kay-shun",
+"Bloodlust": "Blood lust",
+"TechCrunch": "Tech Crunch"
+},
+"lines": [
+{
+"t": "nSwish was the first player to beat every demon in the top seventy five.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b79-sw.mp4",
+"start": 8.0
+},
+"big": "[NSWISH]\nFIRST TO BEAT TOP 75",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "He finished it in September 2020 by beating Fabrication.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b77-cf.mp4",
+"start": 25.0
+},
+"big": "[SEPT 2020]\nFABRICATION",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "He held that title for only twelve days, until Cold Sweat was added at number seven.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b77-cy.mp4",
+"start": 30.0
+},
+"big": "[12 DAYS]\nCOLD SWEAT",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "He also won Best Player at the 2020 Geometry Dash Awards.",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b79-hm.mp4",
+"start": 32.0
+},
+"big": "[2020]\nBEST PLAYER",
+"by": 250,
+"bs": 74,
+"ss": 50
+}
+},
+{
+"t": "Could you beat the top 75?",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b79-sw.mp4",
+"start": 38.0
+},
+"big": "BEAT THE\nTOP 75?",
+"by": 300,
+"bs": 140,
+"ss": 50,
+"sub": "COMMENT BELOW"
+}
+},
+{
+"t": "Help us hit five thousand subs by New Year's, and five lucky subs win Robux or a Steam gift card!",
+"sc": {
+"bg": "night",
+"ground": "dark",
+"full": {
+"credit": "Clips: the original creators (YouTube)",
+"clip": "b79-sw.mp4",
+"start": 48.0
+},
+"big": "SUBSCRIBE",
+"by": 300,
+"bs": 150,
+"ss": 44,
+"sub": "HIT 5000 = 5 SUBS WIN!"
+}
+}
+],
+"lead": 1.7,
+"tail": 0.5,
+"clip_audio": true,
+"edition": "GEOMETRY DASH",
+"music_vol": 0.06
+}
